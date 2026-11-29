@@ -1,18 +1,18 @@
 {
  "week": "2026-W48",
- "period_start": "2026-11-19",
- "period_end": "2026-11-25",
- "generated_at": "2026-11-25T03:06:54.277883+00:00",
+ "period_start": "2026-11-23",
+ "period_end": "2026-11-29",
+ "generated_at": "2026-11-29T18:29:48.215363+00:00",
  "model": "gemini-3.5-flash-lite",
- "items_analyzed": 622,
+ "items_analyzed": 2670,
  "stories": [
   {
-   "headline": "Nvidia Reinstates Jensen Huang as CEO Following Espionage Scandal",
-   "summary": "Nvidia's board has unanimously voted to reinstate co-founder Jensen Huang as chief executive, less than two weeks after his resignation. Huang had stepped down amid an alleged spy scandal involving a woman suspected of intelligence ties to China. His return followed discussions involving US government officials, including direct contacts by President Donald Trump and White House emissary Vance with the board. The decision drew sharp criticism from US lawmakers and varying international media coverage.",
+   "headline": "Nvidia Reinstates Jensen Huang as CEO Following Intervention",
+   "summary": "Nvidia's board unanimously reinstated co-founder Jensen Huang as chief executive, roughly two weeks after his resignation following an alleged spy scandal involving a woman suspected of intelligence ties to China. The return followed communications involving senior US government officials, with President Trump stating he intervened directly and utilized an emissary to address board concerns. The decision drew bipartisan criticism from US lawmakers.",
    "confidence": "high",
    "key_facts": [
     {
-     "fact": "Nvidia's board reinstated Jensen Huang as chief executive less than two weeks after his resignation.",
+     "fact": "Nvidia's board reinstated Jensen Huang as CEO following his resignation two weeks prior [0, 1, 3, 4, 9, 10].",
      "sources": [
       {
        "outlet": "Africanews",
@@ -27,21 +27,33 @@
        "region": "americas"
       },
       {
+       "outlet": "Euractiv",
+       "title": "Nvidia board reinstates Jensen Huang as CEO",
+       "url": "https://www.rapporteur.com/news/nvidia-board-reinstates-jensen-huang-as-ceo/",
+       "region": "europe_eurasia"
+      },
+      {
        "outlet": "DW",
        "title": "Nvidia reinstates former CEO Jensen Huang despite China espionage scandal",
        "url": "https://www.dw.com/en/nvidia-reinstates-former-ceo-jensen-huang-despite-china-espionage-scandal/a-80021926?maca=en-rss-en-all-1573-rdf",
        "region": "global"
       },
       {
-       "outlet": "Straits Times (World)",
-       "title": "What are the various US federal and state probes faced by Nvidia and Jensen Huang?",
-       "url": "https://www.straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang",
-       "region": "asia_pacific"
+       "outlet": "France 24",
+       "title": "Nvidia reinstates Huang as CEO after Trump intervention",
+       "url": "https://www.france24.com/en/nvidia-reinstates-huang-as-ceo-after-trump-intervention",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Nvidia staff cheer Jensen Huang's return as CEO after spy scandal",
+       "url": "http://www.africanews.com/2026/11/24/nvidia-staff-cheer-jensen-huangs-return-as-ceo-after-spy-scandal/",
+       "region": "africa"
       }
      ]
     },
     {
-     "fact": "Huang had previously resigned amid an alleged spy scandal involving a woman suspected of intelligence ties to China.",
+     "fact": "Huang had previously resigned amid an alleged spy scandal involving a woman suspected of spying for China [0, 3, 4, 9].",
      "sources": [
       {
        "outlet": "Africanews",
@@ -70,42 +82,35 @@
      ]
     },
     {
-     "fact": "President Donald Trump and the White House were involved in contacting or sending an emissary to the Nvidia board to ease concerns about his return.",
+     "fact": "President Trump stated that he directly contacted the company's board and negotiated Huang's return [6, 9].",
      "sources": [
       {
-       "outlet": "MercoPress",
-       "title": "Nvidia reinstates Jensen Huang as CEO after assurances from the US government",
-       "url": "https://en.mercopress.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-after-assurances-from-the-us-government?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "outlet": "NPR World",
+       "title": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
+       "url": "https://www.npr.org/2026/11/24/g-s1-155227/up-first-newsletter-nvidia-jensen-huang-trump-ukraine-russia-jimmy-gomez",
        "region": "americas"
-      },
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Trump tapped Vance as emissary to Nvidia board to ease concerns about reinstating CEO, source says",
-       "url": "https://www.straitstimes.com/world/united-states/trump-tapped-vance-as-emissary-to-nvidia-board-to-ease-concerns-about-reinstating-ceo-source-says",
-       "region": "asia_pacific"
       },
       {
        "outlet": "France 24",
        "title": "Nvidia reinstates Huang as CEO after Trump intervention",
        "url": "https://www.france24.com/en/nvidia-reinstates-huang-as-ceo-after-trump-intervention",
        "region": "global"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Jensen Huang reinstated as Nvidia CEO",
-       "url": "https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Cheers and applause as Jensen Huang returns to Nvidia office",
-       "url": "https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
       }
      ]
     },
     {
-     "fact": "US lawmakers from both parties criticized the decision to reinstate Huang as CEO.",
+     "fact": "The White House used Vance as an emissary to ease the concerns of Nvidia board members [2].",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Trump tapped Vance as emissary to Nvidia board to ease concerns about reinstating CEO, source says",
+       "url": "https://www.straitstimes.com/world/united-states/trump-tapped-vance-as-emissary-to-nvidia-board-to-ease-concerns-about-reinstating-ceo-source-says",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "US lawmakers from both parties criticized Nvidia's decision to reinstate Huang [5].",
      "sources": [
       {
        "outlet": "Daily Maverick",
@@ -118,22 +123,9 @@
    ],
    "framing": [
     {
-     "region": "americas",
-     "region_label": "Americas",
-     "description": "Frames the reinstatement as following assurances from the US government that his return posed no national security risk.",
-     "sources": [
-      {
-       "outlet": "MercoPress",
-       "title": "Nvidia reinstates Jensen Huang as CEO after assurances from the US government",
-       "url": "https://en.mercopress.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-after-assurances-from-the-us-government?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-       "region": "americas"
-      }
-     ]
-    },
-    {
      "region": "africa",
      "region_label": "Africa",
-     "description": "Highlights both the reinstatement and the subsequent bipartisan criticism from US lawmakers regarding advanced AI chip access.",
+     "description": "Focuses on the reinstatement event itself, employee reactions at headquarters, and congressional backlash against the decision.",
      "sources": [
       {
        "outlet": "Africanews",
@@ -146,13 +138,38 @@
        "title": "Update: US legislators criticise Nvidia decision to reinstate Huang as CEO",
        "url": "https://www.dailymaverick.co.za/article/2026-11-24-update-6-us-lawmakers-criticize-nvidia-decision-to-reinstate-huang-as-ceo/",
        "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Nvidia staff cheer Jensen Huang's return as CEO after spy scandal",
+       "url": "http://www.africanews.com/2026/11/24/nvidia-staff-cheer-jensen-huangs-return-as-ceo-after-spy-scandal/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Emphasizes US government assurances, official intervention, and domestic political developments related to the return.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Nvidia reinstates Jensen Huang as CEO after assurances from the US government",
+       "url": "https://en.mercopress.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-after-assurances-from-the-us-government?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
+       "url": "https://www.npr.org/2026/11/24/g-s1-155227/up-first-newsletter-nvidia-jensen-huang-trump-ukraine-russia-jimmy-gomez",
+       "region": "americas"
       }
      ]
     },
     {
      "region": "asia_pacific",
      "region_label": "Asia-Pacific",
-     "description": "Focuses on the timeline, White House involvement via an emissary, Huang's pivotal industry role, and federal probes.",
+     "description": "Highlights the diplomatic and political maneuvering behind the scenes, alongside timelines and descriptions of Huang's role in the tech industry.",
      "sources": [
       {
        "outlet": "Straits Times (World)",
@@ -171,24 +188,30 @@
        "title": "Nvidia’s Jensen Huang - the indispensable godfather of AI",
        "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-the-indispensable-godfather-of-ai",
        "region": "asia_pacific"
-      },
-      {
-       "outlet": "Straits Times (World)",
-       "title": "What are the various US federal and state probes faced by Nvidia and Jensen Huang?",
-       "url": "https://www.straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang",
-       "region": "asia_pacific"
       }
      ]
     },
     {
      "region": "europe_eurasia",
      "region_label": "Europe & Eurasia",
-     "description": "Reports the reinstatement while explicitly emphasizing the espionage scandal and suspected ties to Chinese intelligence.",
+     "description": "Frames the return around the espionage scandal, board unanimity, and broader global economic implications of the market-moving decision.",
      "sources": [
       {
        "outlet": "Euractiv",
        "title": "Nvidia board reinstates Jensen Huang as CEO",
        "url": "https://www.rapporteur.com/news/nvidia-board-reinstates-jensen-huang-as-ceo/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "DW",
+       "title": "Nvidia reinstates former CEO Jensen Huang despite China espionage scandal",
+       "url": "https://www.dw.com/en/nvidia-reinstates-former-ceo-jensen-huang-despite-china-espionage-scandal/a-80021926?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "5 reasons why everyone should care about Jensen Huang’s market-moving return ​",
+       "url": "https://www.politico.eu/article/5-reasons-jensen-huang-nvidia-return/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
        "region": "europe_eurasia"
       }
      ]
@@ -196,7 +219,7 @@
     {
      "region": "global",
      "region_label": "Global / multilateral",
-     "description": "Emphasizes the role of US President Donald Trump's intervention and direct contacts in facilitating the reversal, alongside the espionage context and office reactions.",
+     "description": "Centers on the espionage controversy and the direct intervention by President Trump that facilitated the CEO's reversal.",
      "sources": [
       {
        "outlet": "DW",
@@ -208,18 +231,6 @@
        "outlet": "France 24",
        "title": "Nvidia reinstates Huang as CEO after Trump intervention",
        "url": "https://www.france24.com/en/nvidia-reinstates-huang-as-ceo-after-trump-intervention",
-       "region": "global"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Jensen Huang reinstated as Nvidia CEO",
-       "url": "https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Cheers and applause as Jensen Huang returns to Nvidia office",
-       "url": "https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
        "region": "global"
       }
      ]
@@ -234,12 +245,13 @@
    ],
    "outlets": [
     "Africanews",
-    "BBC World",
     "DW",
     "Daily Maverick",
     "Euractiv",
     "France 24",
     "MercoPress",
+    "NPR World",
+    "Politico Europe",
     "Straits Times (World)"
    ],
    "all_links": [
@@ -280,10 +292,22 @@
      "region": "africa"
     },
     {
+     "outlet": "NPR World",
+     "title": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
+     "url": "https://www.npr.org/2026/11/24/g-s1-155227/up-first-newsletter-nvidia-jensen-huang-trump-ukraine-russia-jimmy-gomez",
+     "region": "americas"
+    },
+    {
      "outlet": "Straits Times (World)",
      "title": "AI, spies and Jensen Huang: A timeline of the Nvidia scandal",
      "url": "https://www.straitstimes.com/world/united-states/ai-spies-and-jensen-huang-a-timeline-of-the-nvidia-scandal",
      "region": "asia_pacific"
+    },
+    {
+     "outlet": "Politico Europe",
+     "title": "5 reasons why everyone should care about Jensen Huang’s market-moving return ​",
+     "url": "https://www.politico.eu/article/5-reasons-jensen-huang-nvidia-return/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "region": "europe_eurasia"
     },
     {
      "outlet": "France 24",
@@ -292,84 +316,149 @@
      "region": "global"
     },
     {
+     "outlet": "Africanews",
+     "title": "Nvidia staff cheer Jensen Huang's return as CEO after spy scandal",
+     "url": "http://www.africanews.com/2026/11/24/nvidia-staff-cheer-jensen-huangs-return-as-ceo-after-spy-scandal/",
+     "region": "africa"
+    },
+    {
      "outlet": "Straits Times (World)",
      "title": "Nvidia’s Jensen Huang - the indispensable godfather of AI",
      "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-the-indispensable-godfather-of-ai",
      "region": "asia_pacific"
-    },
-    {
-     "outlet": "France 24",
-     "title": "Jensen Huang reinstated as Nvidia CEO",
-     "url": "https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo",
-     "region": "global"
-    },
-    {
-     "outlet": "Straits Times (World)",
-     "title": "What are the various US federal and state probes faced by Nvidia and Jensen Huang?",
-     "url": "https://www.straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "Cheers and applause as Jensen Huang returns to Nvidia office",
-     "url": "https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
     }
    ]
   },
   {
-   "headline": "Russian Strikes and Ukrainian Attacks Expand the Conflict Beyond Borders",
-   "summary": "Russian strikes in the Kyiv region and across Ukraine have resulted in fatalities and targeted bridges [0, 1, 3]. Meanwhile, Ukraine has claimed responsibility for targeting Russian vessels in Libya and the Baltic Sea, raising questions about the international spread of the conflict [2, 4].",
+   "headline": "Trump Says He Urged Putin to Halt Military Aggression in Europe",
+   "summary": "U.S. President Donald Trump stated that he asked Russian leader Vladimir Putin to pull back military aggression across Europe during conversations in China. Trump expressed hope this could lead to a quick settlement or a deal concerning the war in Ukraine. Meanwhile, Ukrainian President Zelenskyy urged the U.S. to apply more pressure on Russia and questioned Trump previously referring to Putin as a friend.",
    "confidence": "high",
    "key_facts": [
     {
-     "fact": "Russian strikes caused fatalities and targeted bridges in the Kyiv region and across Ukraine [0, 1, 3].",
+     "fact": "U.S. President Donald Trump said he asked Russian leader Vladimir Putin to pull back military aggression across Europe.",
      "sources": [
       {
-       "outlet": "The Hindu (International)",
-       "title": "Ukraine says Russian strikes kill 15 in Kyiv region",
-       "url": "https://www.thehindu.com/news/international/ukraine-says-russian-strikes-kill-several-in-kyiv-region/article71733677.ece",
+       "outlet": "Daily Maverick",
+       "title": "Trump says he asked Putin to ‘pull back’ military aggression throughout Europe",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-27-trump-says-he-asked-putin-to-pull-back-military-aggression-throughout-europe/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Trump urges Russia’s Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.straitstimes.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-in-europe",
        "region": "asia_pacific"
       },
       {
-       "outlet": "The Moscow Times",
-       "title": "8 Killed Across Ukraine as Russia Strikes Bridges in Kyiv",
-       "url": "https://www.themoscowtimes.com/2026/11/20/3-killed-in-bridge-strikes-on-kyiv-mayor-says-a94324",
+       "outlet": "Kyiv Independent",
+       "title": "Trump tells Putin to 'pull back all military aggression' across Europe",
+       "url": "https://kyivindependent.com/trump-tells-putin-to-pull-back-all-military-aggression-across-europe/",
        "region": "europe_eurasia"
       },
       {
-       "outlet": "The Moscow Times",
-       "title": "From Crimea to Kyiv, Bridges Become Targets in Russia’s War on Ukraine",
-       "url": "https://www.themoscowtimes.com/2026/11/21/from-crimea-to-kyiv-bridges-become-targets-in-russias-war-on-ukraine-a94335",
-       "region": "europe_eurasia"
+       "outlet": "DW",
+       "title": "Trump says he urged Putin to 'pull back' military aggression in Europe",
+       "url": "https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Trump calls on Putin to end military aggression across Europe",
+       "url": "https://www.dailysabah.com/world/americas/trump-calls-on-putin-to-end-military-aggression-across-europe",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says he urged Putin to pull back ‘all military aggression’ in Europe",
+       "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Trump urges Putin to end 'military aggression' in Europe",
+       "url": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Trump claims he urged Putin to halt military aggression across Europe",
+       "url": "https://www.dailysabah.com/world/americas/trump-claims-he-urged-putin-to-halt-military-aggression-across-europe",
+       "region": "mena"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+       "region": "asia_pacific"
       }
      ]
     },
     {
-     "fact": "Ukraine claimed responsibility for sinking a Russian warship and a cargo vessel in the Libyan port of Benghazi [2, 4].",
+     "fact": "The discussions between Trump and Putin took place in China.",
      "sources": [
       {
+       "outlet": "Kyiv Independent",
+       "title": "Trump tells Putin to 'pull back all military aggression' across Europe",
+       "url": "https://kyivindependent.com/trump-tells-putin-to-pull-back-all-military-aggression-across-europe/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Trump calls on Putin to end military aggression across Europe",
+       "url": "https://www.dailysabah.com/world/americas/trump-calls-on-putin-to-end-military-aggression-across-europe",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says he urged Putin to pull back ‘all military aggression’ in Europe",
+       "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe",
+       "region": "asia_pacific"
+      },
+      {
        "outlet": "France 24",
-       "title": "How far will Ukraine war spread? Kyiv targets Russian vessels in Libya",
-       "url": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya",
+       "title": "Trump urges Putin to end 'military aggression' in Europe",
+       "url": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe",
        "region": "global"
       },
       {
-       "outlet": "BBC World",
-       "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-       "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
+       "outlet": "The Hindu (International)",
+       "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+       "region": "asia_pacific"
       }
      ]
     },
     {
-     "fact": "A sanctioned ship was struck in the Baltic Sea and subsequently strayed into Finland's waters [2].",
+     "fact": "Trump expressed hope that the request could lead to a quick settlement or a deal to end the war in Ukraine.",
      "sources": [
       {
-       "outlet": "France 24",
-       "title": "How far will Ukraine war spread? Kyiv targets Russian vessels in Libya",
-       "url": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya",
+       "outlet": "Daily Maverick",
+       "title": "Trump says he asked Putin to ‘pull back’ military aggression throughout Europe",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-27-trump-says-he-asked-putin-to-pull-back-military-aggression-throughout-europe/",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "Trump says he urged Putin to 'pull back' military aggression in Europe",
+       "url": "https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf",
        "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Ukrainian President Zelenskyy urged the U.S. to pressure Russia and questioned Trump calling Putin a friend.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+       "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
+       "region": "asia_pacific"
       }
      ]
     }
@@ -378,509 +467,238 @@
     {
      "region": "asia_pacific",
      "region_label": "Asia-Pacific",
-     "description": "The outlet emphasizes Russian strikes killing people in the Kyiv region while noting ongoing nightly aerial barrages and the war's duration.",
+     "description": "Outlets highlight Trump's request for Putin to end military aggression following their meeting in China, noting a shift in tone and including reactions from Ukraine.",
      "sources": [
       {
+       "outlet": "Straits Times (World)",
+       "title": "Trump urges Russia’s Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.straitstimes.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-in-europe",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says he urged Putin to pull back ‘all military aggression’ in Europe",
+       "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe",
+       "region": "asia_pacific"
+      },
+      {
        "outlet": "The Hindu (International)",
-       "title": "Ukraine says Russian strikes kill 15 in Kyiv region",
-       "url": "https://www.thehindu.com/news/international/ukraine-says-russian-strikes-kill-several-in-kyiv-region/article71733677.ece",
+       "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+       "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+       "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
        "region": "asia_pacific"
       }
      ]
-    },
-    {
-     "region": "europe_eurasia",
-     "region_label": "Europe & Eurasia",
-     "description": "The outlet frames the conflict through regional casualties, infrastructure attacks, and bridges becoming targets for both sides.",
-     "sources": [
-      {
-       "outlet": "The Moscow Times",
-       "title": "8 Killed Across Ukraine as Russia Strikes Bridges in Kyiv",
-       "url": "https://www.themoscowtimes.com/2026/11/20/3-killed-in-bridge-strikes-on-kyiv-mayor-says-a94324",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "The Moscow Times",
-       "title": "From Crimea to Kyiv, Bridges Become Targets in Russia’s War on Ukraine",
-       "url": "https://www.themoscowtimes.com/2026/11/21/from-crimea-to-kyiv-bridges-become-targets-in-russias-war-on-ukraine-a94335",
-       "region": "europe_eurasia"
-      }
-     ]
-    },
-    {
-     "region": "global",
-     "region_label": "Global / multilateral",
-     "description": "These outlets focus on the international spillover of the war, highlighting Ukrainian operations against Russian vessels in Libya and the Baltic Sea.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "How far will Ukraine war spread? Kyiv targets Russian vessels in Libya",
-       "url": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-       "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      }
-     ]
     }
    ],
    "regions": [
+    "africa",
     "asia_pacific",
-    "europe_eurasia",
-    "global"
-   ],
-   "outlets": [
-    "BBC World",
-    "France 24",
-    "The Hindu (International)",
-    "The Moscow Times"
-   ],
-   "all_links": [
-    {
-     "outlet": "The Hindu (International)",
-     "title": "Ukraine says Russian strikes kill 15 in Kyiv region",
-     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-strikes-kill-several-in-kyiv-region/article71733677.ece",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "The Moscow Times",
-     "title": "8 Killed Across Ukraine as Russia Strikes Bridges in Kyiv",
-     "url": "https://www.themoscowtimes.com/2026/11/20/3-killed-in-bridge-strikes-on-kyiv-mayor-says-a94324",
-     "region": "europe_eurasia"
-    },
-    {
-     "outlet": "France 24",
-     "title": "How far will Ukraine war spread? Kyiv targets Russian vessels in Libya",
-     "url": "https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya",
-     "region": "global"
-    },
-    {
-     "outlet": "The Moscow Times",
-     "title": "From Crimea to Kyiv, Bridges Become Targets in Russia’s War on Ukraine",
-     "url": "https://www.themoscowtimes.com/2026/11/21/from-crimea-to-kyiv-bridges-become-targets-in-russias-war-on-ukraine-a94335",
-     "region": "europe_eurasia"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-     "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
-    }
-   ]
-  },
-  {
-   "headline": "Ukraine reports sinking Russian warship and hitting cargo vessel off Libya",
-   "summary": "Ukraine claims responsibility for drone attacks off the Libyan coast near Benghazi that sank a Russian warship and hit a cargo ship [0, 1, 2, 3]. The event drew threats from Moscow and condemnation from Libyan authorities, raising concerns about the conflict's expanding reach [2]. Media reports also estimate the Russian war death toll near 700,000 [0].",
-   "confidence": "high",
-   "key_facts": [
-    {
-     "fact": "Ukraine claimed responsibility for strikes on Russian vessels off the Libyan coast, which sank a warship and hit a cargo ship.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "Ukraine war latest: Russian warship sinks off Libyan coast following 'exemplary' Ukrainian drone attack",
-       "url": "https://kyivindependent.com/ukraine-war-latest-russian-warship-sinks-off-libyan-coast-following-exemplary-ukrainian-drone-attack/",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Ukraine shares video of strikes on Russian ships off Libya",
-       "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      },
-      {
-       "outlet": "Daily Sabah",
-       "title": "Ukraine sinking Russian warship off Libya raises risk of wider war",
-       "url": "https://www.dailysabah.com/world/europe/ukraine-sinking-russian-warship-off-libya-raises-risk-of-wider-war",
-       "region": "mena"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Ukraine claims it sank Russian warship off Libya",
-       "url": "https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya",
-       "region": "global"
-      }
-     ]
-    },
-    {
-     "fact": "The attacks occurred near the Libyan port of Benghazi.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "Ukraine claims it sank Russian warship off Libya",
-       "url": "https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya",
-       "region": "global"
-      }
-     ]
-    },
-    {
-     "fact": "The reported attacks drew threats from Moscow and condemnation from Libyan authorities.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Ukraine sinking Russian warship off Libya raises risk of wider war",
-       "url": "https://www.dailysabah.com/world/europe/ukraine-sinking-russian-warship-off-libya-raises-risk-of-wider-war",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Media reports indicate the Russian war death toll is likely near 700,000 based on leaked government data.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "Ukraine war latest: Russian warship sinks off Libyan coast following 'exemplary' Ukrainian drone attack",
-       "url": "https://kyivindependent.com/ukraine-war-latest-russian-warship-sinks-off-libyan-coast-following-exemplary-ukrainian-drone-attack/",
-       "region": "europe_eurasia"
-      }
-     ]
-    }
-   ],
-   "framing": [
-    {
-     "region": "europe_eurasia",
-     "region_label": "Europe & Eurasia",
-     "description": "Frames the event as an exemplary Ukrainian drone attack that sank a Russian corvette, while also noting high Russian war casualties and potential nuclear developments.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "Ukraine war latest: Russian warship sinks off Libyan coast following 'exemplary' Ukrainian drone attack",
-       "url": "https://kyivindependent.com/ukraine-war-latest-russian-warship-sinks-off-libyan-coast-following-exemplary-ukrainian-drone-attack/",
-       "region": "europe_eurasia"
-      }
-     ]
-    },
-    {
-     "region": "global",
-     "region_label": "Global / multilateral",
-     "description": "Presents the story by sharing video evidence and reporting claims from Ukrainian officials about the sinking of a warship and hitting of a cargo ship.",
-     "sources": [
-      {
-       "outlet": "BBC World",
-       "title": "Ukraine shares video of strikes on Russian ships off Libya",
-       "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Ukraine claims it sank Russian warship off Libya",
-       "url": "https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya",
-       "region": "global"
-      }
-     ]
-    },
-    {
-     "region": "mena",
-     "region_label": "Middle East & North Africa",
-     "description": "Emphasizes the risks of a wider war, highlighting Moscow's threats and condemnation from Libyan authorities regarding the expanding reach of the conflict.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Ukraine sinking Russian warship off Libya raises risk of wider war",
-       "url": "https://www.dailysabah.com/world/europe/ukraine-sinking-russian-warship-off-libya-raises-risk-of-wider-war",
-       "region": "mena"
-      }
-     ]
-    }
-   ],
-   "regions": [
     "europe_eurasia",
     "global",
     "mena"
    ],
    "outlets": [
-    "BBC World",
+    "DW",
+    "Daily Maverick",
     "Daily Sabah",
     "France 24",
-    "Kyiv Independent"
-   ],
-   "all_links": [
-    {
-     "outlet": "Kyiv Independent",
-     "title": "Ukraine war latest: Russian warship sinks off Libyan coast following 'exemplary' Ukrainian drone attack",
-     "url": "https://kyivindependent.com/ukraine-war-latest-russian-warship-sinks-off-libyan-coast-following-exemplary-ukrainian-drone-attack/",
-     "region": "europe_eurasia"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "Ukraine shares video of strikes on Russian ships off Libya",
-     "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
-    },
-    {
-     "outlet": "Daily Sabah",
-     "title": "Ukraine sinking Russian warship off Libya raises risk of wider war",
-     "url": "https://www.dailysabah.com/world/europe/ukraine-sinking-russian-warship-off-libya-raises-risk-of-wider-war",
-     "region": "mena"
-    },
-    {
-     "outlet": "France 24",
-     "title": "Ukraine claims it sank Russian warship off Libya",
-     "url": "https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya",
-     "region": "global"
-    }
-   ]
-  },
-  {
-   "headline": "Russian attack on Zaporizhzhia kills two people",
-   "summary": "A Russian attack on the Ukrainian city of Zaporizhzhia killed two people overnight, according to regional governor Mykhailo Semikin [0, 2, 3]. Reports vary on the number of wounded, ranging from dozens to 44 injured, with residential buildings and infrastructure damaged [1, 2, 3].",
-   "confidence": "high",
-   "key_facts": [
-    {
-     "fact": "A Russian attack in Zaporizhzhia killed two people.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Russian attack kills 2 people in Ukraine's Zaporizhzhia, governor says",
-       "url": "https://www.straitstimes.com/world/europe/russian-attack-kills-2-people-wounds-22-in-ukraines-zaporizhzhia-official-says",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "Kyiv Independent",
-       "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-       "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Live: Russian strikes on Ukraine’s Zaporizhzhia kill two people and wound dozens more",
-       "url": "https://www.france24.com/en/europe/20261124-live-tripoli-demands-explanation-from-kyiv-for-striking-russian-ships-in-libyan-waters",
-       "region": "global"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "fact": "Regional governor Mykhailo Semikin reported the attack.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Russian attack kills 2 people in Ukraine's Zaporizhzhia, governor says",
-       "url": "https://www.straitstimes.com/world/europe/russian-attack-kills-2-people-wounds-22-in-ukraines-zaporizhzhia-official-says",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "Kyiv Independent",
-       "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-       "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Live: Russian strikes on Ukraine’s Zaporizhzhia kill two people and wound dozens more",
-       "url": "https://www.france24.com/en/europe/20261124-live-tripoli-demands-explanation-from-kyiv-for-striking-russian-ships-in-libyan-waters",
-       "region": "global"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "fact": "Reports on the number of wounded vary, including figures of 22, about 40, and 44 injured.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-       "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "France 24",
-       "title": "Live: Russian strikes on Ukraine’s Zaporizhzhia kill two people and wound dozens more",
-       "url": "https://www.france24.com/en/europe/20261124-live-tripoli-demands-explanation-from-kyiv-for-striking-russian-ships-in-libyan-waters",
-       "region": "global"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "fact": "The strike damaged residential buildings, including a five-story building, apartments, and infrastructure.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-       "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
-       "region": "europe_eurasia"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    }
-   ],
-   "framing": [
-    {
-     "region": "asia_pacific",
-     "region_label": "Asia-Pacific",
-     "description": "Outlets from the region focus on the death toll, wounded numbers, and infrastructure damage reported by officials.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Russian attack kills 2 people in Ukraine's Zaporizhzhia, governor says",
-       "url": "https://www.straitstimes.com/world/europe/russian-attack-kills-2-people-wounds-22-in-ukraines-zaporizhzhia-official-says",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "region": "europe_eurasia",
-     "region_label": "Europe & Eurasia",
-     "description": "The outlet emphasizes the specific impact on a residential building and the higher count of injured individuals.",
-     "sources": [
-      {
-       "outlet": "Kyiv Independent",
-       "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-       "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
-       "region": "europe_eurasia"
-      }
-     ]
-    },
-    {
-     "region": "global",
-     "region_label": "Global / multilateral",
-     "description": "The outlet frames the event through a live updates format focusing on the overnight casualties and dozens of wounded.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "Live: Russian strikes on Ukraine’s Zaporizhzhia kill two people and wound dozens more",
-       "url": "https://www.france24.com/en/europe/20261124-live-tripoli-demands-explanation-from-kyiv-for-striking-russian-ships-in-libyan-waters",
-       "region": "global"
-      }
-     ]
-    }
-   ],
-   "regions": [
-    "asia_pacific",
-    "europe_eurasia",
-    "global"
-   ],
-   "outlets": [
-    "France 24",
     "Kyiv Independent",
+    "South China Morning Post",
     "Straits Times (World)",
     "The Hindu (International)"
    ],
    "all_links": [
     {
+     "outlet": "Daily Maverick",
+     "title": "Trump says he asked Putin to ‘pull back’ military aggression throughout Europe",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-27-trump-says-he-asked-putin-to-pull-back-military-aggression-throughout-europe/",
+     "region": "africa"
+    },
+    {
      "outlet": "Straits Times (World)",
-     "title": "Russian attack kills 2 people in Ukraine's Zaporizhzhia, governor says",
-     "url": "https://www.straitstimes.com/world/europe/russian-attack-kills-2-people-wounds-22-in-ukraines-zaporizhzhia-official-says",
+     "title": "Trump urges Russia’s Putin to end ‘military aggression’ in Europe",
+     "url": "https://www.straitstimes.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-in-europe",
      "region": "asia_pacific"
     },
     {
      "outlet": "Kyiv Independent",
-     "title": "2 killed, 44 injured in Russian attack on residential building in Zaporizhzhia",
-     "url": "https://kyivindependent.com/2-killed-22-injured-in-russian-attack-on-residential-building-in-zaporizhzhia/",
+     "title": "Trump tells Putin to 'pull back all military aggression' across Europe",
+     "url": "https://kyivindependent.com/trump-tells-putin-to-pull-back-all-military-aggression-across-europe/",
      "region": "europe_eurasia"
     },
     {
-     "outlet": "France 24",
-     "title": "Live: Russian strikes on Ukraine’s Zaporizhzhia kill two people and wound dozens more",
-     "url": "https://www.france24.com/en/europe/20261124-live-tripoli-demands-explanation-from-kyiv-for-striking-russian-ships-in-libyan-waters",
+     "outlet": "DW",
+     "title": "Trump says he urged Putin to 'pull back' military aggression in Europe",
+     "url": "https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf",
      "region": "global"
     },
     {
+     "outlet": "Daily Sabah",
+     "title": "Trump calls on Putin to end military aggression across Europe",
+     "url": "https://www.dailysabah.com/world/americas/trump-calls-on-putin-to-end-military-aggression-across-europe",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Trump says he urged Putin to pull back ‘all military aggression’ in Europe",
+     "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Trump urges Putin to end 'military aggression' in Europe",
+     "url": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Trump claims he urged Putin to halt military aggression across Europe",
+     "url": "https://www.dailysabah.com/world/americas/trump-claims-he-urged-putin-to-halt-military-aggression-across-europe",
+     "region": "mena"
+    },
+    {
      "outlet": "The Hindu (International)",
-     "title": "Russian attack kills two people, wounds 22 in Ukraine's Zaporizhzhia, official says",
-     "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
+     "title": "Donald Trump urges Vladimir Putin to end ‘military aggression’ in Europe",
+     "url": "https://www.thehindu.com/news/international/donald-trump-urges-vladimir-putin-to-end-military-aggression-in-europe/article71749343.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+     "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
      "region": "asia_pacific"
     }
    ]
   },
   {
-   "headline": "COP31 Climate Summit Ends Without Agreement Amid Fossil Fuel Divisions",
-   "summary": "The COP31 climate summit in Antalya concluded without a major political agreement due to deep divisions over fossil fuels and finance [0, 1, 2]. UN climate chief Simon Stiell expressed disappointment over the outcome [0]. Approximately 130 parties, including the EU and Panama, rejected the consensus text over fossil fuel language, while India, China, and Saudi Arabia were on the opposing side [2].",
-   "confidence": "high",
+   "headline": "Israeli Strikes in Gaza Kill Hamas Security Official and Civilians",
+   "summary": "Recent Israeli airstrikes in the Gaza Strip have killed a senior Hamas security official along with family members and other Palestinians. Reports differ on specific casualty figures, dates, and locations, with some outlets describing strikes on apartments and food delivery vehicles. While the Israeli military stated it targeted a senior figure, Hamas and other officials reported multiple deaths, prompting calls for mediator action.",
+   "confidence": "medium",
    "key_facts": [
     {
-     "fact": "The COP31 climate summit ended without a major agreement due to divisions over fossil fuels and finance.",
+     "fact": "An Israeli airstrike killed a senior Hamas security official along with his wife and children in Gaza.",
      "sources": [
       {
-       "outlet": "Africanews",
-       "title": "COP31 ends without agreement as divisions deepen over fossil fuels",
-       "url": "http://www.africanews.com/2026/11/23/cop31-ends-without-agreement-as-divisions-deepen-over-fossil-fuels/",
+       "outlet": "Daily Maverick",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-25-israeli-strike-kills-hamas-official-his-wife-and-children/",
        "region": "africa"
       },
       {
-       "outlet": "MercoPress",
-       "title": "COP31 ends without a major climate deal amid divisions over fossil fuels",
-       "url": "https://en.mercopress.com/2026/11/23/cop31-ends-without-a-major-climate-deal-amid-divisions-over-fossil-fuels?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-       "region": "americas"
+       "outlet": "BBC World",
+       "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+       "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Hamas security chief killed in Israeli air strike on Gaza City",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375657/hamas-security-chief-killed-israeli-air-strike-gaza-city",
+       "region": "asia_pacific"
       },
       {
        "outlet": "The Hindu (International)",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop31-fails-to-agree-on-climate-deal-in-chaotic-finale/article71731651.ece",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.thehindu.com/news/international/israeli-strike-kills-hamas-official-his-wife-and-children/article71743893.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
+       "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli strike kills Hamas official, wife and daughters",
+       "url": "https://www.dawn.com/news/2047123/israeli-strike-kills-hamas-official-wife-and-daughters",
        "region": "asia_pacific"
       }
      ]
     },
     {
-     "fact": "UN climate chief Simon Stiell expressed disappointment with the summit's outcome.",
+     "fact": "Some reports state that separate strikes killed three Palestinians in a vehicle carrying food.",
      "sources": [
       {
-       "outlet": "Africanews",
-       "title": "COP31 ends without agreement as divisions deepen over fossil fuels",
-       "url": "http://www.africanews.com/2026/11/23/cop31-ends-without-agreement-as-divisions-deepen-over-fossil-fuels/",
+       "outlet": "Daily Sabah",
+       "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
+       "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
+       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Casualty numbers and precise locations vary across reports, including mentions of southern Gaza, Gaza City, and a refugee camp.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-25-israeli-strike-kills-hamas-official-his-wife-and-children/",
        "region": "africa"
-      }
-     ]
-    },
-    {
-     "fact": "The summit took place in Antalya, Turkey, and ended on Sunday.",
-     "sources": [
+      },
       {
-       "outlet": "MercoPress",
-       "title": "COP31 ends without a major climate deal amid divisions over fossil fuels",
-       "url": "https://en.mercopress.com/2026/11/23/cop31-ends-without-a-major-climate-deal-amid-divisions-over-fossil-fuels?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-       "region": "americas"
-      }
-     ]
-    },
-    {
-     "fact": "Around 130 parties, including the EU and Panama, rejected the cover text, alleging it greenwashes fossil fuels.",
-     "sources": [
-      {
-       "outlet": "The Hindu (International)",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop31-fails-to-agree-on-climate-deal-in-chaotic-finale/article71731651.ece",
+       "outlet": "Straits Times (World)",
+       "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
        "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+       "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
+       "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
+       "region": "mena"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Israeli strike kills four people in Gaza",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israeli strike kills at least three Palestinians in southern Gaza",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
+       "region": "mena"
       }
      ]
     },
     {
-     "fact": "India, China, and Saudi Arabia were positioned on the other side of the divide.",
+     "fact": "The Israeli military confirmed targeting a senior Hamas figure, while Hamas urged mediator action following strikes.",
      "sources": [
       {
+       "outlet": "South China Morning Post",
+       "title": "Hamas security chief killed in Israeli air strike on Gaza City",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375657/hamas-security-chief-killed-israeli-air-strike-gaza-city",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
+       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
+       "region": "mena"
+      },
+      {
        "outlet": "The Hindu (International)",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop31-fails-to-agree-on-climate-deal-in-chaotic-finale/article71731651.ece",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.thehindu.com/news/international/israeli-strike-kills-hamas-official-his-wife-and-children/article71743893.ece",
        "region": "asia_pacific"
       }
      ]
@@ -890,38 +708,68 @@
     {
      "region": "africa",
      "region_label": "Africa",
-     "description": "The African outlet emphasizes the failure to reach an agreement on fossil fuels and highlights the UN climate chief's warning about the outcome.",
+     "description": "Focuses directly on the targeted killing of the Hamas official, his wife, and children by an Israeli strike.",
      "sources": [
       {
-       "outlet": "Africanews",
-       "title": "COP31 ends without agreement as divisions deepen over fossil fuels",
-       "url": "http://www.africanews.com/2026/11/23/cop31-ends-without-agreement-as-divisions-deepen-over-fossil-fuels/",
+       "outlet": "Daily Maverick",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-25-israeli-strike-kills-hamas-official-his-wife-and-children/",
        "region": "africa"
       }
      ]
     },
     {
-     "region": "americas",
-     "region_label": "Americas",
-     "description": "The outlet from the americas frames the conclusion around the lack of a major climate deal in Antalya, noting divisions over fossil fuels and finance for the poorest as well as comparisons to the 2009 Copenhagen summit.",
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Emphasizes casualties resulting from attacks on aid missions and vehicles, and highlights Hamas's calls for mediator action.",
      "sources": [
       {
-       "outlet": "MercoPress",
-       "title": "COP31 ends without a major climate deal amid divisions over fossil fuels",
-       "url": "https://en.mercopress.com/2026/11/23/cop31-ends-without-a-major-climate-deal-amid-divisions-over-fossil-fuels?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-       "region": "americas"
+       "outlet": "Daily Sabah",
+       "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
+       "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
+       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israeli strike kills at least three Palestinians in southern Gaza",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
+       "region": "mena"
       }
      ]
     },
     {
      "region": "asia_pacific",
      "region_label": "Asia-Pacific",
-     "description": "The Asia-Pacific outlet details the specific factions in the negotiations, focusing on the rejection of the consensus text by the EU and other parties over fossil fuel language versus the opposing stance of nations like India, China, and Saudi Arabia.",
+     "description": "Highlights the military confirmation of the target alongside broader regional contexts, such as mentions of ceasefires, UN warnings, and Amnesty statements.",
      "sources": [
       {
+       "outlet": "Straits Times (World)",
+       "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Hamas security chief killed in Israeli air strike on Gaza City",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375657/hamas-security-chief-killed-israeli-air-strike-gaza-city",
+       "region": "asia_pacific"
+      },
+      {
        "outlet": "The Hindu (International)",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop31-fails-to-agree-on-climate-deal-in-chaotic-finale/article71731651.ece",
+       "title": "Israeli strike kills Hamas official, his wife and children",
+       "url": "https://www.thehindu.com/news/international/israeli-strike-kills-hamas-official-his-wife-and-children/article71743893.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli strike kills Hamas official, wife and daughters",
+       "url": "https://www.dawn.com/news/2047123/israeli-strike-kills-hamas-official-wife-and-daughters",
        "region": "asia_pacific"
       }
      ]
@@ -929,42 +777,1255 @@
    ],
    "regions": [
     "africa",
-    "americas",
-    "asia_pacific"
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "Daily Maverick",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "Middle East Eye",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Israeli strike kills Hamas official, his wife and children",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-25-israeli-strike-kills-hamas-official-his-wife-and-children/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
+     "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Hamas security chief killed in Israeli air strike on Gaza City",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3375657/hamas-security-chief-killed-israeli-air-strike-gaza-city",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israeli strike kills four people in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
+     "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israeli strike kills Hamas official, his wife and children",
+     "url": "https://www.thehindu.com/news/international/israeli-strike-kills-hamas-official-his-wife-and-children/article71743893.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
+     "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Israeli strike kills at least three Palestinians in southern Gaza",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Israeli strike kills Hamas official, wife and daughters",
+     "url": "https://www.dawn.com/news/2047123/israeli-strike-kills-hamas-official-wife-and-daughters",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Iran denies involvement in Kuwait drone strike that killed two Italians",
+   "summary": "A drone strike in Kuwait killed two Italian technicians working for Rheinmetall and injured two others. Italian Foreign Minister Antonio Tajani stated that the strike involved Iranian-made drones targeting military installations, and reports indicate Italy and Kuwait blamed Iran. Iranian Foreign Minister Abbas Araghchi rejected involvement, calling the incident suspicious and a pre-cooked recipe for war.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A drone strike in Kuwait killed two Italian technicians and injured two other people.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Iran denies involvement in Kuwait strike that killed two Italians",
+       "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "Iranian drone kills 2 Italian workers in Kuwait, Meloni says",
+       "url": "https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Araghchi says Iran not behind drone attack that killed two in Kuwait",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-behind-drone-attack-killed-two-kuwait",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Iran denies role in drone attack that killed Italians in Kuwait",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375970/iran-denies-launching-drone-attack-killed-italians-kuwait",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The victims were working as technicians for the German arms manufacturer Rheinmetall.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Iranian drone kills 2 Italian workers in Kuwait, Meloni says",
+       "url": "https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Two Italians killed in drone attack in Kuwait",
+       "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+       "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Italian Foreign Minister Antonio Tajani stated that the drones were Iranian-made and targeted Kuwaiti military installations.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Two Italians killed in drone attack in Kuwait",
+       "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Drone that killed two Italians in Kuwait was Iranian-made, says Italy's foreign minister",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-killed-two-italians-kuwait-was-iranian-made-says-italys-foreign",
+       "region": "mena"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Iranian Foreign Minister Abbas Araghchi denied Tehran's involvement and called the incident suspicious.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Iran denies involvement in Kuwait strike that killed two Italians",
+       "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Araghchi says Iran not behind drone attack that killed two in Kuwait",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-behind-drone-attack-killed-two-kuwait",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Iran denies role in drone attack that killed Italians in Kuwait",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375970/iran-denies-launching-drone-attack-killed-italians-kuwait",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Highlights Iran's denial of responsibility for the strike that killed two Italian nationals in Kuwait.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Iran denies involvement in Kuwait strike that killed two Italians",
+       "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Emphasizes the details of the fatal attack, including the victims' occupations, the Iranian origin of the drones, and conflicting stances between Iran and officials blaming Tehran.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Iranian drone strike kills two Italians in Kuwait",
+       "url": "https://www.straitstimes.com/world/middle-east/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Two Italians killed in drone attack in Kuwait",
+       "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Iran denies role in drone attack that killed Italians in Kuwait",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3375970/iran-denies-launching-drone-attack-killed-italians-kuwait",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Focuses on the deaths of the Rheinmetall technicians, statements from Italian officials regarding Iranian-made drones, and Iran's rejection of responsibility and characterization of the event as suspicious.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Iranian drone kills 2 Italian workers in Kuwait, Meloni says",
+       "url": "https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+       "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Centers on statements by Iran's foreign minister rejecting claims of involvement and Italy's attribution of the drone's origin.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Araghchi says Iran not behind drone attack that killed two in Kuwait",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-behind-drone-attack-killed-two-kuwait",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Drone that killed two Italians in Kuwait was Iranian-made, says Italy's foreign minister",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-killed-two-italians-kuwait-was-iranian-made-says-italys-foreign",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "global",
+    "mena"
    ],
    "outlets": [
     "Africanews",
-    "MercoPress",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Middle East Eye",
+    "South China Morning Post",
+    "Straits Times (World)",
     "The Hindu (International)"
    ],
    "all_links": [
     {
      "outlet": "Africanews",
-     "title": "COP31 ends without agreement as divisions deepen over fossil fuels",
-     "url": "http://www.africanews.com/2026/11/23/cop31-ends-without-agreement-as-divisions-deepen-over-fossil-fuels/",
+     "title": "Iran denies involvement in Kuwait strike that killed two Italians",
+     "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
      "region": "africa"
     },
     {
-     "outlet": "MercoPress",
-     "title": "COP31 ends without a major climate deal amid divisions over fossil fuels",
-     "url": "https://en.mercopress.com/2026/11/23/cop31-ends-without-a-major-climate-deal-amid-divisions-over-fossil-fuels?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "region": "americas"
+     "outlet": "Straits Times (World)",
+     "title": "Iranian drone strike kills two Italians in Kuwait",
+     "url": "https://www.straitstimes.com/world/middle-east/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Iranian drone kills 2 Italian workers in Kuwait, Meloni says",
+     "url": "https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Araghchi says Iran not behind drone attack that killed two in Kuwait",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-behind-drone-attack-killed-two-kuwait",
+     "region": "mena"
     },
     {
      "outlet": "The Hindu (International)",
-     "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/cop31-fails-to-agree-on-climate-deal-in-chaotic-finale/article71731651.ece",
+     "title": "Two Italians killed in drone attack in Kuwait",
+     "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+     "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Drone that killed two Italians in Kuwait was Iranian-made, says Italy's foreign minister",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-killed-two-italians-kuwait-was-iranian-made-says-italys-foreign",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Iran denies role in drone attack that killed Italians in Kuwait",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3375970/iran-denies-launching-drone-attack-killed-italians-kuwait",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Explosion Near Afghanistan School Causes Casualties",
+   "summary": "An explosion near a school in Afghanistan's Kunar province resulted in casualties, with varying reports on the death toll ranging from seven to ten and injuries between 99 and 110. Reports from local officials and a Taliban interior ministry spokesperson indicate the blast originated at a nearby explosives depot, potentially linked to mining materials and attributed to carelessness or negligence. An investigation is underway.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "An explosion occurred near a school in Kunar province, Afghanistan.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Afghanistan school explosion kills 10, injures 110, mostly children",
+       "url": "https://www.dailysabah.com/world/asia-pacific/afghanistan-school-explosion-kills-10-injures-110-mostly-children",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Afghanistan school blast kills 7 students, injures up to 99",
+       "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Afghanistan: Several killed in blast near middle school",
+       "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Reports on casualties differ, with some sources stating 10 dead and over 100 injured, while others state seven students killed and up to 99 injured.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Afghanistan school explosion kills 10, injures 110, mostly children",
+       "url": "https://www.dailysabah.com/world/asia-pacific/afghanistan-school-explosion-kills-10-injures-110-mostly-children",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Afghanistan school blast kills 7 students, injures up to 99",
+       "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Afghanistan: Several killed in blast near middle school",
+       "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Officials indicated the blast originated from a nearby depot storing explosives, with some attributing it to negligence or carelessness.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Afghanistan school blast kills 7 students, injures up to 99",
+       "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Afghanistan: Several killed in blast near middle school",
+       "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from this region emphasize a specific casualty count of seven students dead and up to 99 injured, citing a Taliban interior ministry spokesperson or local directors.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Afghanistan school blast kills 7 students, injures up to 99",
+       "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+       "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The outlet reports a higher casualty toll of 10 dead and 110 wounded, noting the blast originated in a neighboring mining explosives depot.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "International public outlets report differing casualty figures between 10 dead and 100-plus injured, highlighting negligence at a nearby mining or explosives depot.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Afghanistan: Several killed in blast near middle school",
+       "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The outlet emphasizes that the 10 dead and 110 injured victims were mostly children.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Afghanistan school explosion kills 10, injures 110, mostly children",
+       "url": "https://www.dailysabah.com/world/asia-pacific/afghanistan-school-explosion-kills-10-injures-110-mostly-children",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "NPR World",
+    "South China Morning Post",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Afghanistan school explosion kills 10, injures 110, mostly children",
+     "url": "https://www.dailysabah.com/world/asia-pacific/afghanistan-school-explosion-kills-10-injures-110-mostly-children",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Afghanistan school blast kills 7 students, injures up to 99",
+     "url": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Afghanistan: Several killed in blast near middle school",
+     "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+     "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+     "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
      "region": "asia_pacific"
     }
    ]
   },
   {
-   "headline": "Ukraine President Confirms Attack on Russian Warship in Libya",
-   "summary": "Ukrainian President Volodymyr Zelenskyy stated that Ukraine conducted a surprise attack using sea drones against a Russian warship moored at a naval base in port in Libya [0, 1, 2]. Zelenskyy reported that the corvette Merkury and a Russian combat helicopter were destroyed in the weekend operation [2]. Reports noted the location was approximately 2,400 kilometers from the front line in Ukraine [1].",
+   "headline": "Kenyan cult leader Paul Mackenzie convicted on new charges",
+   "summary": "Kenyan cult leader Paul Mackenzie, already serving a 200-year prison sentence, has faced additional convictions. Outlets report various verdicts including radicalisation, terrorism-related offenses, cruelty to children, assault, and manslaughter for 123 followers. The sources disagree on the exact nature of the latest convictions, mentioning both terrorism-related offenses and manslaughter alongside his prior prison sentence.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "Paul Mackenzie is a Kenyan cult leader already serving a 200-year prison sentence.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Kenyan starvation cult leader convicted of radicalisation",
+       "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200-year murder sentence convicted of new charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-year-murder-sentence-convicted-of-new-charges",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200 years for murder convicted of terrorism-related charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-years-for-murder-convicted-of-terrorism-related-charges",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+       "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+       "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "He was convicted of radicalisation and organised criminal activity.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Kenyan starvation cult leader convicted of radicalisation",
+       "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Reports note convictions for cruelty to children, assault, and terrorism-related offenses.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200-year murder sentence convicted of new charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-year-murder-sentence-convicted-of-new-charges",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kenyan cult leader convicted of terrorism over Shakahola massacre",
+       "url": "https://www.dailysabah.com/world/africa/kenyan-cult-leader-convicted-of-terrorism-over-shakahola-massacre",
+       "region": "mena"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200 years for murder convicted of terrorism-related charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-years-for-murder-convicted-of-terrorism-related-charges",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "He was found guilty of manslaughter regarding 123 followers.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+       "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction",
+       "url": "https://www.straitstimes.com/world/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+       "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "He was convicted alongside 29 followers, including his wife.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+       "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from the region emphasize the sequence of events, highlighting that an already imprisoned cult leader received new convictions for terrorism-related charges, cruelty, assault, or manslaughter.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200-year murder sentence convicted of new charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-year-murder-sentence-convicted-of-new-charges",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan cult leader serving 200 years for murder convicted of terrorism-related charges",
+       "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-years-for-murder-convicted-of-terrorism-related-charges",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction",
+       "url": "https://www.straitstimes.com/world/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+       "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "Daily Sabah",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Kenyan starvation cult leader convicted of radicalisation",
+     "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Kenyan cult leader serving 200-year murder sentence convicted of new charges",
+     "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-year-murder-sentence-convicted-of-new-charges",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Kenyan cult leader convicted of terrorism over Shakahola massacre",
+     "url": "https://www.dailysabah.com/world/africa/kenyan-cult-leader-convicted-of-terrorism-over-shakahola-massacre",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Kenyan cult leader serving 200 years for murder convicted of terrorism-related charges",
+     "url": "https://www.straitstimes.com/world/kenyan-cult-leader-serving-200-years-for-murder-convicted-of-terrorism-related-charges",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+     "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction",
+     "url": "https://www.straitstimes.com/world/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+     "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Thanksgiving storms disrupt power and travel across the United States",
+   "summary": "Severe storms on Thanksgiving Day battered the United States, leaving hundreds of thousands of customers without power and disrupting holiday travel with flight cancellations. Clean-up efforts and gradual power restoration followed the storms, which impacted the East Coast and other areas, leading to the postponement of New York's Macy's parade.",
    "confidence": "high",
    "key_facts": [
     {
-     "fact": "Ukraine carried out an attack on a Russian warship moored in Libya using sea drones.",
+     "fact": "Storms on Thanksgiving left over 836,000 to 840,000 customers without power.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Storms on both US coasts leave 840,000 without power and disrupt Thanksgiving travel",
+       "url": "https://en.mercopress.com/2026/11/26/storms-on-both-us-coasts-leave-840-000-without-power-and-disrupt-thanksgiving-travel?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+       "url": "https://www.straitstimes.com/world/united-states/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds of thousands out of power in US after Thanksgiving storm",
+       "url": "https://www.straitstimes.com/world/united-states/hundreds-of-thousands-out-of-power-in-us-after-thanksgiving-storm",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The storms disrupted travel, resulting in flight cancellations.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Storms on both US coasts leave 840,000 without power and disrupt Thanksgiving travel",
+       "url": "https://en.mercopress.com/2026/11/26/storms-on-both-us-coasts-leave-840-000-without-power-and-disrupt-thanksgiving-travel?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+       "url": "https://www.straitstimes.com/world/united-states/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Major storm batters US on Thanksgiving holiday, disrupting flights and power",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375968/major-storm-batters-us-thanksgiving-holiday-disrupting-flights-and-power",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Major storm batters U.S. on Thanksgiving holiday; 400 flights cancelled",
+       "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "New York's Macy's parade was postponed.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Storms on both US coasts leave 840,000 without power and disrupt Thanksgiving travel",
+       "url": "https://en.mercopress.com/2026/11/26/storms-on-both-us-coasts-leave-840-000-without-power-and-disrupt-thanksgiving-travel?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Major storm batters US on Thanksgiving holiday, disrupting flights and power",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375968/major-storm-batters-us-thanksgiving-holiday-disrupting-flights-and-power",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Major storm batters U.S. on Thanksgiving holiday; 400 flights cancelled",
+       "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Cleanup efforts and gradual power restoration followed the storms.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
+       "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Arab News",
+       "title": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
+       "url": "https://www.arabnews.com/world/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast-3014327",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from this region focus on the storm's impact on Thanksgiving travel, power outages, and the historic postponement of the Macy's parade.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+       "url": "https://www.straitstimes.com/world/united-states/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Major storm batters US on Thanksgiving holiday, disrupting flights and power",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375968/major-storm-batters-us-thanksgiving-holiday-disrupting-flights-and-power",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Major storm batters U.S. on Thanksgiving holiday; 400 flights cancelled",
+       "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds of thousands out of power in US after Thanksgiving storm",
+       "url": "https://www.straitstimes.com/world/united-states/hundreds-of-thousands-out-of-power-in-us-after-thanksgiving-storm",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "Arab News",
+    "MercoPress",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "MercoPress",
+     "title": "Storms on both US coasts leave 840,000 without power and disrupt Thanksgiving travel",
+     "url": "https://en.mercopress.com/2026/11/26/storms-on-both-us-coasts-leave-840-000-without-power-and-disrupt-thanksgiving-travel?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+     "url": "https://www.straitstimes.com/world/united-states/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
+     "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Arab News",
+     "title": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
+     "url": "https://www.arabnews.com/world/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast-3014327",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Major storm batters US on Thanksgiving holiday, disrupting flights and power",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3375968/major-storm-batters-us-thanksgiving-holiday-disrupting-flights-and-power",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Major storm batters U.S. on Thanksgiving holiday; 400 flights cancelled",
+     "url": "https://www.thehindu.com/news/international/major-storm-batters-us-on-thanksgiving-holiday-400-flights-cancelled/article71749233.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Hundreds of thousands out of power in US after Thanksgiving storm",
+     "url": "https://www.straitstimes.com/world/united-states/hundreds-of-thousands-out-of-power-in-us-after-thanksgiving-storm",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Russian attacks across multiple regions cause casualties and damage",
+   "summary": "Recent Russian strikes across various locations in Ukraine and Russia have resulted in multiple casualties and infrastructure damage. Reports on death tolls and specific targets vary by source, citing incidents in the Kyiv region, Zaporizhzhia, Odesa Oblast, Kursk, Bryansk, and St. Petersburg.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "A regional governor reported an attack on Dymer in the Kyiv region killed 11 people after a body was pulled from the rubble.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Russian attack on Ukraine’s Dymer in Kyiv region kills 11, official says",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-23-russian-attack-on-ukraines-dymer-in-kyiv-region-kills-11-official-says/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "President Volodymyr Zelensky and local officials stated that at least four people were killed in Russian drone attacks on the Kyiv region.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "At Least 4 Killed in Russian Drone Attacks on Kyiv Region, Officials Say",
+       "url": "https://www.themoscowtimes.com/2026/11/22/at-least-4-killed-in-russian-drone-attacks-on-kyiv-region-officials-say-a94345",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "A nighttime attack on Zaporizhzhia killed two civilians and wounded 48 others, including four children.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "A Russian strike on Ukraine kills two, wounds 48 as Kyiv explains its attack in Libya",
+       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "A strike on Odesa Oblast killed two people, including a teenager, and injured one other.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian attacks kill 2 in Odesa Oblast, including child, injure more in Kyiv",
+       "url": "https://kyivindependent.com/russian-attacks-kill-2-in-odesa-oblast-including-child-injure-more-in-kyiv/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Drone strikes and falling debris caused casualties and damage in Kursk, Bryansk, and St. Petersburg.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Drone Strikes Kill 2 in Kursk and Bryansk Regions Amid Overnight Attacks",
+       "url": "https://www.themoscowtimes.com/2026/11/27/drone-strikes-kill-2-in-kursk-and-bryansk-regions-amid-overnight-attacks-a812391",
+       "region": "europe_eurasia"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "The African outlet emphasizes the high death toll from a specific regional attack in Dymer based on official statements.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Russian attack on Ukraine’s Dymer in Kyiv region kills 11, official says",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-23-russian-attack-on-ukraines-dymer-in-kyiv-region-kills-11-official-says/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The Asia-Pacific outlet highlights civilian casualties in Zaporizhzhia alongside separate developments involving Kyiv.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "A Russian strike on Ukraine kills two, wounds 48 as Kyiv explains its attack in Libya",
+       "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "European-Eurasian outlets report on multiple concurrent drone attacks and casualties across various Ukrainian and Russian regions, with varying figures.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "At Least 4 Killed in Russian Drone Attacks on Kyiv Region, Officials Say",
+       "url": "https://www.themoscowtimes.com/2026/11/22/at-least-4-killed-in-russian-drone-attacks-on-kyiv-region-officials-say-a94345",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian attacks kill 2 in Odesa Oblast, including child, injure more in Kyiv",
+       "url": "https://kyivindependent.com/russian-attacks-kill-2-in-odesa-oblast-including-child-injure-more-in-kyiv/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Drone Strikes Kill 2 in Kursk and Bryansk Regions Amid Overnight Attacks",
+       "url": "https://www.themoscowtimes.com/2026/11/27/drone-strikes-kill-2-in-kursk-and-bryansk-regions-amid-overnight-attacks-a812391",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "The global outlet frames the mutual energy infrastructure strikes as part of increasingly regular and hybrid attacks near the invasion anniversary.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "europe_eurasia",
+    "global"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "Daily Maverick",
+    "Kyiv Independent",
+    "The Hindu (International)",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Russian attack on Ukraine’s Dymer in Kyiv region kills 11, official says",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-23-russian-attack-on-ukraines-dymer-in-kyiv-region-kills-11-official-says/",
+     "region": "africa"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "A Russian strike on Ukraine kills two, wounds 48 as Kyiv explains its attack in Libya",
+     "url": "https://www.thehindu.com/news/international/russian-attack-kills-two-people-wounds-22-in-ukraines-zaporizhzhia-official-says/article71737237.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "At Least 4 Killed in Russian Drone Attacks on Kyiv Region, Officials Say",
+     "url": "https://www.themoscowtimes.com/2026/11/22/at-least-4-killed-in-russian-drone-attacks-on-kyiv-region-officials-say-a94345",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Russian attacks kill 2 in Odesa Oblast, including child, injure more in Kyiv",
+     "url": "https://kyivindependent.com/russian-attacks-kill-2-in-odesa-oblast-including-child-injure-more-in-kyiv/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Drone Strikes Kill 2 in Kursk and Bryansk Regions Amid Overnight Attacks",
+     "url": "https://www.themoscowtimes.com/2026/11/27/drone-strikes-kill-2-in-kursk-and-bryansk-regions-amid-overnight-attacks-a812391",
+     "region": "europe_eurasia"
+    }
+   ]
+  },
+  {
+   "headline": "Ukraine Conducts Attacks on Russian Vessels",
+   "summary": "Ukrainian President Volodymyr Zelenskyy confirmed attacks by Ukrainian forces using sea drones against Russian vessels. Reports note incidents involving a Russian warship and combat helicopter in Libya, as well as a cargo ship in the Gulf of Finland. While Ukrainian officials framed the actions as self-defense and legitimate targets, the reports contain conflicting locations for the strikes, with some sources citing Libya and others citing the Gulf of Finland.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "President Volodymyr Zelenskyy confirmed a Ukrainian drone attack on a Russian warship docked in Libya, which also reportedly destroyed a combat helicopter.",
      "sources": [
       {
        "outlet": "NPR World",
@@ -987,30 +2048,36 @@
      ]
     },
     {
-     "fact": "President Volodymyr Zelenskyy confirmed the operation and stated that a Russian combat helicopter and the corvette Merkury were destroyed over the weekend.",
+     "fact": "Ukraine's foreign minister stated the drone attack on a Russian military vessel and cargo ship in Libyan waters was self-defense.",
      "sources": [
       {
-       "outlet": "NPR World",
-       "title": "Zelenskyy hails Ukraine's attack on a Russian warship docked at a naval base in Libya",
-       "url": "https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-warship-libya",
-       "region": "americas"
-      },
-      {
-       "outlet": "The Moscow Times",
-       "title": "Zelensky Confirms Attack Against Russian Warship in Libya",
-       "url": "https://www.themoscowtimes.com/2026/11/23/zelensky-confirms-attack-against-russian-warship-in-libya-a94346",
-       "region": "europe_eurasia"
+       "outlet": "Daily Sabah",
+       "title": "Ukraine calls Libya drone attack on Russian vessels self-defense",
+       "url": "https://www.dailysabah.com/world/europe/ukraine-calls-libya-drone-attack-on-russian-vessels-self-defense",
+       "region": "mena"
       }
      ]
     },
     {
-     "fact": "The operation took place approximately 2,400 kilometres from the front line in Ukraine.",
+     "fact": "Reports also mention a Ukrainian drone attack on a Russian cargo ship in the Gulf of Finland, with Zelenskyy stating vessels with a Russian flag are legitimate targets.",
      "sources": [
       {
-       "outlet": "The Hindu (International)",
-       "title": "Zelenskyy hails Ukraine's attack on a Russian warship in Libya",
-       "url": "https://www.thehindu.com/news/international/zelenskyy-hails-ukraines-attack-on-a-russian-warship-in-libya/article71735901.ece",
-       "region": "asia_pacific"
+       "outlet": "Kyiv Independent",
+       "title": "Zelensky confirms Ukrainian attack on Russian ship in Gulf of Finland",
+       "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+       "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-a94364",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+       "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-of-finland-a94364",
+       "region": "europe_eurasia"
       }
      ]
     }
@@ -1019,7 +2086,7 @@
     {
      "region": "americas",
      "region_label": "Americas",
-     "description": "The Americas outlet highlights President Zelenskyy's praise for the surprise sea drone assault that sank a Russian warship at a Libyan naval base.",
+     "description": "Outlets from the Americas focus on Zelenskyy praising the surprise sea drone attack that sank a Russian navy vessel in Libya [0].",
      "sources": [
       {
        "outlet": "NPR World",
@@ -1032,7 +2099,7 @@
     {
      "region": "asia_pacific",
      "region_label": "Asia-Pacific",
-     "description": "The Asia-Pacific outlet emphasizes the geographical distance of the operation, describing it as a daring long-range assault conducted far from the front lines.",
+     "description": "Outlets from the Asia-Pacific region emphasize the operation as a daring long-range assault conducted far from the front lines [1].",
      "sources": [
       {
        "outlet": "The Hindu (International)",
@@ -1045,13 +2112,44 @@
     {
      "region": "europe_eurasia",
      "region_label": "Europe & Eurasia",
-     "description": "The Europe-Eurasia outlet frames the report around Zelensky's confirmation of the attack, specifically naming the corvette Merkury and the destruction of a combat helicopter.",
+     "description": "Outlets from Europe/Eurasia present conflicting locations for the strikes, mentioning both an attack in Libya and attacks in the Gulf of Finland while noting potential concerns raised among allies [2, 4, 5, 6].",
      "sources": [
       {
        "outlet": "The Moscow Times",
        "title": "Zelensky Confirms Attack Against Russian Warship in Libya",
        "url": "https://www.themoscowtimes.com/2026/11/23/zelensky-confirms-attack-against-russian-warship-in-libya-a94346",
        "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Zelensky confirms Ukrainian attack on Russian ship in Gulf of Finland",
+       "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+       "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-a94364",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+       "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-of-finland-a94364",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "MENA outlets emphasize Ukraine's justification of the drone attack in Libyan waters as a legitimate act of self-defense [3].",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ukraine calls Libya drone attack on Russian vessels self-defense",
+       "url": "https://www.dailysabah.com/world/europe/ukraine-calls-libya-drone-attack-on-russian-vessels-self-defense",
+       "region": "mena"
       }
      ]
     }
@@ -1059,9 +2157,12 @@
    "regions": [
     "americas",
     "asia_pacific",
-    "europe_eurasia"
+    "europe_eurasia",
+    "mena"
    ],
    "outlets": [
+    "Daily Sabah",
+    "Kyiv Independent",
     "NPR World",
     "The Hindu (International)",
     "The Moscow Times"
@@ -1084,84 +2185,130 @@
      "title": "Zelensky Confirms Attack Against Russian Warship in Libya",
      "url": "https://www.themoscowtimes.com/2026/11/23/zelensky-confirms-attack-against-russian-warship-in-libya-a94346",
      "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Ukraine calls Libya drone attack on Russian vessels self-defense",
+     "url": "https://www.dailysabah.com/world/europe/ukraine-calls-libya-drone-attack-on-russian-vessels-self-defense",
+     "region": "mena"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Zelensky confirms Ukrainian attack on Russian ship in Gulf of Finland",
+     "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+     "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-a94364",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland",
+     "url": "https://www.themoscowtimes.com/2026/11/24/zelensky-confirms-ukraine-was-behind-drone-attack-on-russian-cargo-ship-in-gulf-of-finland-a94364",
+     "region": "europe_eurasia"
     }
    ]
   },
   {
-   "headline": "Ousted Bangladesh Prime Minister Sheikh Hasina Plans December Return from Exile",
-   "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return to Bangladesh from exile in India on December 16 [0, 3, 4, 5]. Hasina's spokesperson stated she aims to return on a state carrier [0, 5], while the Bangladeshi government maintains she can only return through extradition [0, 5] and vows to arrest her [2]. Hasina was sentenced to death in absentia last year [3] following a 15-year rule that ended after a student-led uprising [4].",
+   "headline": "Bombings and Attacks Reported in Colombia and Riyadh",
+   "summary": "Recent violence includes a car bomb attack in Villavicencio, Colombia, injuring between 23 and 25 people and damaging government buildings, alongside a separate attack in Riyadh attributed to Houthi militia that injured 11 people, including at least two Indian nationals. The Colombian blasts coincide with armed violence and the anniversary of a peace accord, while Saudi authorities described the Riyadh strike as a terrorist attack.",
    "confidence": "high",
    "key_facts": [
     {
-     "fact": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh from exile in India on December 16.",
+     "fact": "A bombing in Villavicencio, Colombia, injured 25 people according to one report and 23 according to others.",
      "sources": [
       {
-       "outlet": "Dawn (Pakistan)",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-       "url": "https://www.dawn.com/news/2046735/sheikh-hasina-seeks-to-return-to-bangladesh-on-december-16-on-state-carrier",
-       "region": "asia_pacific"
+       "outlet": "Africanews",
+       "title": "Colombia: At least 25 injured in bombing as armed violence resurges",
+       "url": "http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "23 injured in car bomb blast in Colombia",
+       "url": "https://www.dailysabah.com/world/americas/23-injured-in-car-bomb-blast-in-colombia",
+       "region": "mena"
       },
       {
        "outlet": "DW",
-       "title": "Exiled leader Sheikh Hasina plans to return to Bangladesh on Dec. 16",
-       "url": "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083?maca=en-rss-en-all-1573-rdf",
-       "region": "global"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16, spokesperson says",
-       "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-return-to-bangladesh/article71737182.ece",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "Al Jazeera English",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-       "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
+       "title": "Colombia: Car bomb attack injures at least 23",
+       "url": "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956?maca=en-rss-en-all-1573-rdf",
        "region": "global"
       }
      ]
     },
     {
-     "fact": "The Bangladeshi government states that Hasina can only return through extradition and vows to arrest her.",
+     "fact": "The Colombia bombing damaged government buildings, businesses, and vehicles near regional offices in Meta.",
      "sources": [
       {
-       "outlet": "Dawn (Pakistan)",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-       "url": "https://www.dawn.com/news/2046735/sheikh-hasina-seeks-to-return-to-bangladesh-on-december-16-on-state-carrier",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Bangladesh vows to arrest ex-PM Hasina if she returns from India",
-       "url": "https://www.thehindu.com/news/international/bangladesh-vows-to-arrest-ex-pm-hasina-if-she-returns-from-india/article71734092.ece",
-       "region": "asia_pacific"
+       "outlet": "Africanews",
+       "title": "Colombia: At least 25 injured in bombing as armed violence resurges",
+       "url": "http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/",
+       "region": "africa"
       },
       {
        "outlet": "Al Jazeera English",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-       "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
+       "title": "Car bomb strikes governor’s office in Meta, Colombia",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/car-bomb-strikes-governors-office-in-meta-colombia?traffic_source=rss",
        "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "23 injured in car bomb blast in Colombia",
+       "url": "https://www.dailysabah.com/world/americas/23-injured-in-car-bomb-blast-in-colombia",
+       "region": "mena"
       }
      ]
     },
     {
-     "fact": "Hasina was sentenced to death in absentia last year over a crackdown involving hundreds of deaths.",
+     "fact": "Residents in Cúcuta marched with candles following a separate attack amid rising armed violence.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Colombia: At least 25 injured in bombing as armed violence resurges",
+       "url": "http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "The explosion in Colombia coincides with the tenth anniversary of the peace accord with FARC guerrillas.",
      "sources": [
       {
        "outlet": "DW",
-       "title": "Exiled leader Sheikh Hasina plans to return to Bangladesh on Dec. 16",
-       "url": "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083?maca=en-rss-en-all-1573-rdf",
+       "title": "Colombia: Car bomb attack injures at least 23",
+       "url": "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956?maca=en-rss-en-all-1573-rdf",
        "region": "global"
       }
      ]
     },
     {
-     "fact": "Hasina went into exile in India on August 5, 2024, following a student-led uprising that ended her 15-year rule.",
+     "fact": "A Houthi attack in Riyadh, Saudi Arabia, injured 11 people, including at least two Indians.",
      "sources": [
       {
        "outlet": "The Hindu (International)",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16, spokesperson says",
-       "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-return-to-bangladesh/article71737182.ece",
+       "title": "At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike",
+       "url": "https://www.thehindu.com/news/national/houthi-attack-in-saudi-capital-riyadh-indians-injured/article71740914.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "At least 11 injured in Houthi attack on Riyadh's tallest skyscraper",
+       "url": "https://www.dailysabah.com/world/mid-east/at-least-11-injured-in-houthi-attack-on-riyadhs-tallest-skyscraper",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Saudi Arabia's Civil Defence described the Riyadh skyscraper strike as a terrorist attack.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike",
+       "url": "https://www.thehindu.com/news/national/houthi-attack-in-saudi-capital-riyadh-indians-injured/article71740914.ece",
        "region": "asia_pacific"
       }
      ]
@@ -1169,26 +2316,27 @@
    ],
    "framing": [
     {
-     "region": "asia_pacific",
-     "region_label": "Asia-Pacific",
-     "description": "Outlets emphasize the political tension, street violence, and the government's stance that Hasina must face an extradition treaty and arrest upon arrival.",
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Africanews emphasizes the broader resurgence of armed violence in Colombia alongside the specific injuries and protests.",
      "sources": [
       {
-       "outlet": "Dawn (Pakistan)",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-       "url": "https://www.dawn.com/news/2046735/sheikh-hasina-seeks-to-return-to-bangladesh-on-december-16-on-state-carrier",
-       "region": "asia_pacific"
-      },
+       "outlet": "Africanews",
+       "title": "Colombia: At least 25 injured in bombing as armed violence resurges",
+       "url": "http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The Hindu focuses on the impact on Indian citizens and New Delhi's official condemnation of the Houthi strike.",
+     "sources": [
       {
        "outlet": "The Hindu (International)",
-       "title": "Bangladesh vows to arrest ex-PM Hasina if she returns from India",
-       "url": "https://www.thehindu.com/news/international/bangladesh-vows-to-arrest-ex-pm-hasina-if-she-returns-from-india/article71734092.ece",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16, spokesperson says",
-       "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-return-to-bangladesh/article71737182.ece",
+       "title": "At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike",
+       "url": "https://www.thehindu.com/news/national/houthi-attack-in-saudi-capital-riyadh-indians-injured/article71740914.ece",
        "region": "asia_pacific"
       }
      ]
@@ -1196,537 +2344,185 @@
     {
      "region": "global",
      "region_label": "Global / multilateral",
-     "description": "Outlets focus on Hasina setting a specific return date after two years of exile, her past sentencing, and the clash between her desire to use a state carrier and Dhaka's extradition requirements.",
+     "description": "Al Jazeera and DW report on the factual details of the Colombian car bomb, with DW specifically linking the timing to the FARC peace accord anniversary.",
      "sources": [
       {
-       "outlet": "BBC World",
-       "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-       "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
+       "outlet": "Al Jazeera English",
+       "title": "Car bomb strikes governor’s office in Meta, Colombia",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/car-bomb-strikes-governors-office-in-meta-colombia?traffic_source=rss",
        "region": "global"
       },
       {
        "outlet": "DW",
-       "title": "Exiled leader Sheikh Hasina plans to return to Bangladesh on Dec. 16",
-       "url": "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083?maca=en-rss-en-all-1573-rdf",
-       "region": "global"
-      },
-      {
-       "outlet": "Al Jazeera English",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-       "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-       "region": "global"
-      }
-     ]
-    }
-   ],
-   "regions": [
-    "asia_pacific",
-    "global"
-   ],
-   "outlets": [
-    "Al Jazeera English",
-    "BBC World",
-    "DW",
-    "Dawn (Pakistan)",
-    "The Hindu (International)"
-   ],
-   "all_links": [
-    {
-     "outlet": "Dawn (Pakistan)",
-     "title": "Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-     "url": "https://www.dawn.com/news/2046735/sheikh-hasina-seeks-to-return-to-bangladesh-on-december-16-on-state-carrier",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-     "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
-    },
-    {
-     "outlet": "The Hindu (International)",
-     "title": "Bangladesh vows to arrest ex-PM Hasina if she returns from India",
-     "url": "https://www.thehindu.com/news/international/bangladesh-vows-to-arrest-ex-pm-hasina-if-she-returns-from-india/article71734092.ece",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "DW",
-     "title": "Exiled leader Sheikh Hasina plans to return to Bangladesh on Dec. 16",
-     "url": "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083?maca=en-rss-en-all-1573-rdf",
-     "region": "global"
-    },
-    {
-     "outlet": "The Hindu (International)",
-     "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16, spokesperson says",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-return-to-bangladesh/article71737182.ece",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "Al Jazeera English",
-     "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-     "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-     "region": "global"
-    }
-   ]
-  },
-  {
-   "headline": "International Court of Justice Finds Myanmar Guilty of Rohingya Genocide",
-   "summary": "The International Court of Justice delivered a judgment finding Myanmar responsible for genocide against the Rohingya ethnic group [0]. Following the ruling, the UK and several other nations imposed sanctions on top Myanmar military leaders [3].",
-   "confidence": "high",
-   "key_facts": [
-    {
-     "fact": "The International Court of Justice delivered a judgment finding Myanmar responsible for genocide against the Rohingya.",
-     "sources": [
-      {
-       "outlet": "UN News",
-       "title": "World’s top court finds Myanmar guilty of genocide against Rohingya",
-       "url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
-       "region": "global"
-      },
-      {
-       "outlet": "Daily Sabah",
-       "title": "Myanmar committed genocide against Rohingya: World court",
-       "url": "https://www.dailysabah.com/world/asia-pacific/myanmar-committed-genocide-against-rohingya-world-court",
-       "region": "mena"
-      },
-      {
-       "outlet": "International Crisis Group",
-       "title": "World Court Finds Myanmar Committed Genocide against the Rohingya",
-       "url": "https://www.crisisgroup.org/qna/asia-pacific/myanmar/world-court-finds-myanmar-committed-genocide-against-rohingya",
+       "title": "Colombia: Car bomb attack injures at least 23",
+       "url": "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956?maca=en-rss-en-all-1573-rdf",
        "region": "global"
       }
      ]
     },
-    {
-     "fact": "The UK and several other nations sanctioned top Myanmar military leaders following the ruling.",
-     "sources": [
-      {
-       "outlet": "BBC World",
-       "title": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-       "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      }
-     ]
-    }
-   ],
-   "framing": [
     {
      "region": "mena",
      "region_label": "Middle East & North Africa",
-     "description": "The outlet emphasizes the historic nature of the verdict and specifies that the Rohingya are a Muslim minority.",
+     "description": "Daily Sabah covers both the Colombian car bomb injuries and details the Houthi attack on Riyadh's tallest skyscraper.",
      "sources": [
       {
        "outlet": "Daily Sabah",
-       "title": "Myanmar committed genocide against Rohingya: World court",
-       "url": "https://www.dailysabah.com/world/asia-pacific/myanmar-committed-genocide-against-rohingya-world-court",
+       "title": "23 injured in car bomb blast in Colombia",
+       "url": "https://www.dailysabah.com/world/americas/23-injured-in-car-bomb-blast-in-colombia",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "At least 11 injured in Houthi attack on Riyadh's tallest skyscraper",
+       "url": "https://www.dailysabah.com/world/mid-east/at-least-11-injured-in-houthi-attack-on-riyadhs-tallest-skyscraper",
        "region": "mena"
       }
      ]
     }
    ],
    "regions": [
+    "africa",
+    "asia_pacific",
     "global",
     "mena"
    ],
    "outlets": [
-    "BBC World",
+    "Africanews",
+    "Al Jazeera English",
+    "DW",
     "Daily Sabah",
-    "International Crisis Group",
-    "UN News"
-   ],
-   "all_links": [
-    {
-     "outlet": "UN News",
-     "title": "World’s top court finds Myanmar guilty of genocide against Rohingya",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
-     "region": "global"
-    },
-    {
-     "outlet": "Daily Sabah",
-     "title": "Myanmar committed genocide against Rohingya: World court",
-     "url": "https://www.dailysabah.com/world/asia-pacific/myanmar-committed-genocide-against-rohingya-world-court",
-     "region": "mena"
-    },
-    {
-     "outlet": "International Crisis Group",
-     "title": "World Court Finds Myanmar Committed Genocide against the Rohingya",
-     "url": "https://www.crisisgroup.org/qna/asia-pacific/myanmar/world-court-finds-myanmar-committed-genocide-against-rohingya",
-     "region": "global"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
-    }
-   ]
-  },
-  {
-   "headline": "Israeli air strike kills three Palestinians in Gaza",
-   "summary": "An Israeli air strike killed at least three Palestinians and wounded five others [0]. Reports differ on the location and context of the attack: some sources state it occurred in southern Gaza's Khan Younis near a police station [3, 4], while others report it happened in Gaza City while victims traveled in a food delivery vehicle bearing World Central Kitchen logos [1, 2]. Following the strike, Hamas urged mediators to take action [2].",
-   "confidence": "medium",
-   "key_facts": [
-    {
-     "fact": "An Israeli air strike killed at least three Palestinians and wounded five others.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
-       "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Israeli strike kills at least three Palestinians in southern Gaza",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Watch: Three people killed in Israeli strike near police station in Gaza’s Khan Younis",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-three-people-killed-israeli-strike-near-police-outpost-gazas-khan",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Some reports state the strike occurred near a police station in Khan Younis, southern Gaza.",
-     "sources": [
-      {
-       "outlet": "Middle East Eye",
-       "title": "Israeli strike kills at least three Palestinians in southern Gaza",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Watch: Three people killed in Israeli strike near police station in Gaza’s Khan Younis",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-three-people-killed-israeli-strike-near-police-outpost-gazas-khan",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Other reports state the strike hit a food delivery vehicle in Gaza City carrying World Central Kitchen logos.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
-       "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
-       "region": "mena"
-      },
-      {
-       "outlet": "Daily Sabah",
-       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
-       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Hamas called for urgent action from mediators following the strike.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
-       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
-       "region": "mena"
-      }
-     ]
-    }
-   ],
-   "framing": [
-    {
-     "region": "asia_pacific",
-     "region_label": "Asia-Pacific",
-     "description": "Outlets from this region report on the casualties citing medics without specifying the exact vehicle details mentioned elsewhere.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
-       "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "region": "mena",
-     "region_label": "Middle East & North Africa",
-     "description": "Outlets from this region emphasize specific details such as the targeted vehicle's connection to World Central Kitchen, the location near a police station, and subsequent political reactions from Hamas.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
-       "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
-       "region": "mena"
-      },
-      {
-       "outlet": "Daily Sabah",
-       "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
-       "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Israeli strike kills at least three Palestinians in southern Gaza",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Watch: Three people killed in Israeli strike near police station in Gaza’s Khan Younis",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-three-people-killed-israeli-strike-near-police-outpost-gazas-khan",
-       "region": "mena"
-      }
-     ]
-    }
-   ],
-   "regions": [
-    "asia_pacific",
-    "mena"
-   ],
-   "outlets": [
-    "Daily Sabah",
-    "Middle East Eye",
-    "Straits Times (World)"
-   ],
-   "all_links": [
-    {
-     "outlet": "Straits Times (World)",
-     "title": "Israeli air strike kills at least three Palestinians in southern Gaza, medics say",
-     "url": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-at-least-three-palestinians-in-southern-gaza-medics-say",
-     "region": "asia_pacific"
-    },
-    {
-     "outlet": "Daily Sabah",
-     "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
-     "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
-     "region": "mena"
-    },
-    {
-     "outlet": "Daily Sabah",
-     "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
-     "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
-     "region": "mena"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "title": "Israeli strike kills at least three Palestinians in southern Gaza",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza",
-     "region": "mena"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "title": "Watch: Three people killed in Israeli strike near police station in Gaza’s Khan Younis",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-three-people-killed-israeli-strike-near-police-outpost-gazas-khan",
-     "region": "mena"
-    }
-   ]
-  },
-  {
-   "headline": "Iran vows to use all means to counter U.S. blockade",
-   "summary": "Iran has stated it will use all available means and tools to counter a U.S. naval blockade and sanctions, while warning against American aggression. Reports note differing details regarding the conflict's origins and specific demands, including conditions regarding the Strait of Hormuz and oil exports.",
-   "confidence": "medium",
-   "key_facts": [
-    {
-     "fact": "Iran stated it will use all available means or tools to counter the U.S. naval blockade.",
-     "sources": [
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Will use 'all available means' to counter U.S. blockade: Iran",
-       "url": "https://www.thehindu.com/news/international/will-use-all-available-means-to-counter-us-blockade-iran/article71735993.ece",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "Daily Sabah",
-       "title": "Iran vows to use all available means to counter US naval blockade",
-       "url": "https://www.dailysabah.com/world/mid-east/iran-vows-to-use-all-available-means-to-counter-us-naval-blockade",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Iran vows to use 'all avaliable tools' to confront US naval blockade",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-vows-use-all-avaliable-tools-confront-us-naval-blockade",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Line 0 reports that war broke out on February 28 when U.S.-Israeli strikes killed Supreme Leader Ayatollah Ali Khamenei.",
-     "sources": [
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Will use 'all available means' to counter U.S. blockade: Iran",
-       "url": "https://www.thehindu.com/news/international/will-use-all-available-means-to-counter-us-blockade-iran/article71735993.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "fact": "Line 1 mentions sanctions and states that reopening the Strait of Hormuz depends on Washington meeting certain conditions.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Iran vows to use all available means to counter US naval blockade",
-       "url": "https://www.dailysabah.com/world/mid-east/iran-vows-to-use-all-available-means-to-counter-us-naval-blockade",
-       "region": "mena"
-      }
-     ]
-    },
-    {
-     "fact": "Line 2 notes a warning against the blockade of Iranian oil exports and quotes Foreign Ministry spokesperson Esmaeil Baqaei rejecting American aggression.",
-     "sources": [
-      {
-       "outlet": "Middle East Eye",
-       "title": "Iran vows to use 'all avaliable tools' to confront US naval blockade",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-vows-use-all-avaliable-tools-confront-us-naval-blockade",
-       "region": "mena"
-      }
-     ]
-    }
-   ],
-   "framing": [
-    {
-     "region": "asia_pacific",
-     "region_label": "Asia-Pacific",
-     "description": "The Asia-Pacific outlet frames the statement in the context of an ongoing war that began with U.S.-Israeli strikes killing Iran's supreme leader.",
-     "sources": [
-      {
-       "outlet": "The Hindu (International)",
-       "title": "Will use 'all available means' to counter U.S. blockade: Iran",
-       "url": "https://www.thehindu.com/news/international/will-use-all-available-means-to-counter-us-blockade-iran/article71735993.ece",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "region": "mena",
-     "region_label": "Middle East & North Africa",
-     "description": "Middle Eastern outlets focus specifically on Iran's vow to counter a naval blockade and sanctions, mentioning conditions on the Strait of Hormuz and opposition to the blockade of oil exports.",
-     "sources": [
-      {
-       "outlet": "Daily Sabah",
-       "title": "Iran vows to use all available means to counter US naval blockade",
-       "url": "https://www.dailysabah.com/world/mid-east/iran-vows-to-use-all-available-means-to-counter-us-naval-blockade",
-       "region": "mena"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "title": "Iran vows to use 'all avaliable tools' to confront US naval blockade",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-vows-use-all-avaliable-tools-confront-us-naval-blockade",
-       "region": "mena"
-      }
-     ]
-    }
-   ],
-   "regions": [
-    "asia_pacific",
-    "mena"
-   ],
-   "outlets": [
-    "Daily Sabah",
-    "Middle East Eye",
     "The Hindu (International)"
    ],
    "all_links": [
     {
+     "outlet": "Africanews",
+     "title": "Colombia: At least 25 injured in bombing as armed violence resurges",
+     "url": "http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/",
+     "region": "africa"
+    },
+    {
      "outlet": "The Hindu (International)",
-     "title": "Will use 'all available means' to counter U.S. blockade: Iran",
-     "url": "https://www.thehindu.com/news/international/will-use-all-available-means-to-counter-us-blockade-iran/article71735993.ece",
+     "title": "At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike",
+     "url": "https://www.thehindu.com/news/national/houthi-attack-in-saudi-capital-riyadh-indians-injured/article71740914.ece",
      "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Car bomb strikes governor’s office in Meta, Colombia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/car-bomb-strikes-governors-office-in-meta-colombia?traffic_source=rss",
+     "region": "global"
     },
     {
      "outlet": "Daily Sabah",
-     "title": "Iran vows to use all available means to counter US naval blockade",
-     "url": "https://www.dailysabah.com/world/mid-east/iran-vows-to-use-all-available-means-to-counter-us-naval-blockade",
+     "title": "23 injured in car bomb blast in Colombia",
+     "url": "https://www.dailysabah.com/world/americas/23-injured-in-car-bomb-blast-in-colombia",
      "region": "mena"
     },
     {
-     "outlet": "Middle East Eye",
-     "title": "Iran vows to use 'all avaliable tools' to confront US naval blockade",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-vows-use-all-avaliable-tools-confront-us-naval-blockade",
+     "outlet": "DW",
+     "title": "Colombia: Car bomb attack injures at least 23",
+     "url": "https://www.dw.com/en/colombia-car-bomb-attack-injures-at-least-23/a-80033956?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "At least 11 injured in Houthi attack on Riyadh's tallest skyscraper",
+     "url": "https://www.dailysabah.com/world/mid-east/at-least-11-injured-in-houthi-attack-on-riyadhs-tallest-skyscraper",
      "region": "mena"
     }
    ]
   },
   {
-   "headline": "Gisèle Pelicot to sue publisher over nude photos in book campaign",
-   "summary": "Gisèle Pelicot expressed shock and humiliation after a publisher used unauthorized nude images of her to promote a book about coercive control. Pelicot announced plans to pursue legal action against the publisher and author, while the publisher issued an apology for the communication.",
+   "headline": "Yemen's Houthis Threaten Saudi Red Sea Ports Amid Escalating Strikes",
+   "summary": "Yemen's Houthi forces have stated they will target Jeddah and other Saudi Red Sea ports if Saudi Arabia attacks the Yemeni port of Hodeidah. Reports also note an explosion in Sanaa following missile interceptions, Houthi advances toward Aden, and the role of Hodeidah as a vital supply route.",
    "confidence": "high",
    "key_facts": [
     {
-     "fact": "Gisèle Pelicot announced she will pursue legal action against Tinbad publishing house and the author [0], or a publisher [1].",
+     "fact": "Yemen's Houthis threatened to target Jeddah and other Saudi Red Sea ports if Saudi Arabia carries out threats against the Yemeni port of Hodeidah.",
      "sources": [
       {
+       "outlet": "Daily Maverick",
+       "title": "Yemen’s Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-25-yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/",
+       "region": "africa"
+      },
+      {
        "outlet": "Straits Times (World)",
-       "title": "Gisele Pelicot ‘shocked’ after publisher uses nude images in book campaign",
-       "url": "https://www.straitstimes.com/world/europe/gisele-pelicot-shocked-after-publisher-uses-nude-images-in-book-campaign",
+       "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports",
        "region": "asia_pacific"
       },
       {
-       "outlet": "France 24",
-       "title": "'Deeply shocked': Gisèle Pelicot to sue publisher after nude photos used in book campaign",
-       "url": "https://www.france24.com/en/france/20261123-deeply-shocked-gis%C3%A8le-pelicot-sue-publisher-nude-photos-used-book-campaign",
-       "region": "global"
-      }
-     ]
-    },
-    {
-     "fact": "Pelicot stated she was shocked [0] or deeply shocked [1] and humiliated [2] after nude images were used in a book campaign [0, 1] and sent to media [2].",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "Gisele Pelicot ‘shocked’ after publisher uses nude images in book campaign",
-       "url": "https://www.straitstimes.com/world/europe/gisele-pelicot-shocked-after-publisher-uses-nude-images-in-book-campaign",
+       "outlet": "The Hindu (International)",
+       "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/article71741023.ece",
        "region": "asia_pacific"
-      },
+      }
+     ]
+    },
+    {
+     "fact": "An explosion was reported in Sanaa after Saudi air defenses intercepted ballistic missiles targeting Riyadh.",
+     "sources": [
       {
-       "outlet": "France 24",
-       "title": "'Deeply shocked': Gisèle Pelicot to sue publisher after nude photos used in book campaign",
-       "url": "https://www.france24.com/en/france/20261123-deeply-shocked-gis%C3%A8le-pelicot-sue-publisher-nude-photos-used-book-campaign",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-       "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
+       "outlet": "Al Jazeera English",
+       "title": "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate",
+       "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate?traffic_source=rss",
        "region": "global"
       }
      ]
     },
     {
-     "fact": "The publisher of an essay on coercive control apologized for an inappropriate communication [2].",
+     "fact": "Iran-backed Houthi rebels advanced toward Aden, the southern port city serving as the seat of Yemen's internationally recognized government.",
      "sources": [
       {
-       "outlet": "BBC World",
-       "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-       "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-       "region": "global"
+       "outlet": "Daily Sabah",
+       "title": "Houthi rebels advance toward Aden, threaten Saudi Red Sea ports",
+       "url": "https://www.dailysabah.com/world/mid-east/houthi-rebels-advance-toward-aden-threaten-saudi-red-sea-ports",
+       "region": "mena"
       }
      ]
     },
     {
-     "fact": "France 24 identifies Pelicot as a French feminist icon and worldwide symbol against sexual violence from 2024 rape trials involving her husband and other men [1].",
+     "fact": "Hodeidah is the main port through which food and essential supplies enter Houthi-controlled northern Yemen.",
      "sources": [
       {
-       "outlet": "France 24",
-       "title": "'Deeply shocked': Gisèle Pelicot to sue publisher after nude photos used in book campaign",
-       "url": "https://www.france24.com/en/france/20261123-deeply-shocked-gis%C3%A8le-pelicot-sue-publisher-nude-photos-used-book-campaign",
-       "region": "global"
+       "outlet": "The Hindu (International)",
+       "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/article71741023.ece",
+       "region": "asia_pacific"
       }
      ]
     }
    ],
    "framing": [
     {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "The outlet reports the Houthi threats against Saudi Red Sea ports as a direct conditional response to potential Saudi attacks on Hodeidah.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Yemen’s Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-25-yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
      "region": "asia_pacific",
      "region_label": "Asia-Pacific",
-     "description": "The Asia-Pacific outlet reports primarily on Pelicot's shock and her direct intention to pursue legal action against the publisher and author [0].",
+     "description": "Outlets focus on the Houthi threats to Saudi ports and highlight Hodeidah's role as a critical supply route for Houthi-controlled northern Yemen.",
      "sources": [
       {
        "outlet": "Straits Times (World)",
-       "title": "Gisele Pelicot ‘shocked’ after publisher uses nude images in book campaign",
-       "url": "https://www.straitstimes.com/world/europe/gisele-pelicot-shocked-after-publisher-uses-nude-images-in-book-campaign",
+       "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/article71741023.ece",
        "region": "asia_pacific"
       }
      ]
@@ -1734,168 +2530,81 @@
     {
      "region": "global",
      "region_label": "Global / multilateral",
-     "description": "Global outlets emphasize her emotional reaction of being shocked or humiliated, her status as a feminist icon from the 2024 trials, and the publisher's subsequent apology [1, 2].",
+     "description": "The outlet frames the situation around Houthi targeting of Saudi ports alongside escalating strikes and missile interceptions over Riyadh and Sanaa.",
      "sources": [
       {
-       "outlet": "France 24",
-       "title": "'Deeply shocked': Gisèle Pelicot to sue publisher after nude photos used in book campaign",
-       "url": "https://www.france24.com/en/france/20261123-deeply-shocked-gis%C3%A8le-pelicot-sue-publisher-nude-photos-used-book-campaign",
+       "outlet": "Al Jazeera English",
+       "title": "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate",
+       "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate?traffic_source=rss",
        "region": "global"
-      },
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The outlet emphasizes the broader military context, including Houthi advances toward Aden alongside the threats to Saudi ports and labeling the group as Iran-backed.",
+     "sources": [
       {
-       "outlet": "BBC World",
-       "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-       "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-       "region": "global"
+       "outlet": "Daily Sabah",
+       "title": "Houthi rebels advance toward Aden, threaten Saudi Red Sea ports",
+       "url": "https://www.dailysabah.com/world/mid-east/houthi-rebels-advance-toward-aden-threaten-saudi-red-sea-ports",
+       "region": "mena"
       }
      ]
     }
    ],
    "regions": [
+    "africa",
     "asia_pacific",
-    "global"
+    "global",
+    "mena"
    ],
    "outlets": [
-    "BBC World",
-    "France 24",
-    "Straits Times (World)"
+    "Al Jazeera English",
+    "Daily Maverick",
+    "Daily Sabah",
+    "Straits Times (World)",
+    "The Hindu (International)"
    ],
    "all_links": [
     {
+     "outlet": "Daily Maverick",
+     "title": "Yemen’s Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-25-yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/",
+     "region": "africa"
+    },
+    {
      "outlet": "Straits Times (World)",
-     "title": "Gisele Pelicot ‘shocked’ after publisher uses nude images in book campaign",
-     "url": "https://www.straitstimes.com/world/europe/gisele-pelicot-shocked-after-publisher-uses-nude-images-in-book-campaign",
+     "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports",
      "region": "asia_pacific"
     },
     {
-     "outlet": "France 24",
-     "title": "'Deeply shocked': Gisèle Pelicot to sue publisher after nude photos used in book campaign",
-     "url": "https://www.france24.com/en/france/20261123-deeply-shocked-gis%C3%A8le-pelicot-sue-publisher-nude-photos-used-book-campaign",
+     "outlet": "Al Jazeera English",
+     "title": "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate",
+     "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate?traffic_source=rss",
      "region": "global"
     },
     {
-     "outlet": "BBC World",
-     "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-     "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-     "region": "global"
-    }
-   ]
-  },
-  {
-   "headline": "NATO Vows Space Defense Following Reports of Russian Nuclear Satellite",
-   "summary": "NATO chief Mark Rutte stated that the alliance will defend against space threats in response to German media reports that Russia plans to launch a satellite equipped with a nuclear warhead in the coming weeks. The media reports cite unnamed German military and BND spy agency sources.",
-   "confidence": "high",
-   "key_facts": [
-    {
-     "fact": "NATO chief Mark Rutte stated the alliance would defend against threats in space.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "NATO vows space defence after Russia nuclear satellite report",
-       "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-       "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      }
-     ]
+     "outlet": "Daily Sabah",
+     "title": "Houthi rebels advance toward Aden, threaten Saudi Red Sea ports",
+     "url": "https://www.dailysabah.com/world/mid-east/houthi-rebels-advance-toward-aden-threaten-saudi-red-sea-ports",
+     "region": "mena"
     },
     {
-     "fact": "German media reported that Russia plans to launch a satellite, dubbed “Sputnik-S,” equipped with a nuclear warhead in the coming weeks.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "NATO vows space defence after Russia nuclear satellite report",
-       "url": "https://www.straitstimes.com/world/europe/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-       "region": "asia_pacific"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-       "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      }
-     ]
-    },
-    {
-     "fact": "The media reports cited unnamed German military and BND spy agency sources.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "NATO vows space defence after Russia nuclear satellite report",
-       "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-       "region": "global"
-      }
-     ]
-    }
-   ],
-   "framing": [
-    {
-     "region": "asia_pacific",
-     "region_label": "Asia-Pacific",
-     "description": "The outlet reports the NATO vow and the German media claims regarding the planned nuclear satellite launch without mentioning specific NATO leadership figures.",
-     "sources": [
-      {
-       "outlet": "Straits Times (World)",
-       "title": "NATO vows space defence after Russia nuclear satellite report",
-       "url": "https://www.straitstimes.com/world/europe/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-       "region": "asia_pacific"
-      }
-     ]
-    },
-    {
-     "region": "global",
-     "region_label": "Global / multilateral",
-     "description": "The outlets emphasize NATO chief Mark Rutte's direct response alongside the German media reports detailing the planned launch and intelligence sources.",
-     "sources": [
-      {
-       "outlet": "France 24",
-       "title": "NATO vows space defence after Russia nuclear satellite report",
-       "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-       "region": "global"
-      },
-      {
-       "outlet": "BBC World",
-       "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-       "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-       "region": "global"
-      }
-     ]
-    }
-   ],
-   "regions": [
-    "asia_pacific",
-    "global"
-   ],
-   "outlets": [
-    "BBC World",
-    "France 24",
-    "Straits Times (World)"
-   ],
-   "all_links": [
-    {
-     "outlet": "Straits Times (World)",
-     "title": "NATO vows space defence after Russia nuclear satellite report",
-     "url": "https://www.straitstimes.com/world/europe/nato-vows-space-defence-after-russia-nuclear-satellite-report",
+     "outlet": "The Hindu (International)",
+     "title": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/article71741023.ece",
      "region": "asia_pacific"
-    },
-    {
-     "outlet": "France 24",
-     "title": "NATO vows space defence after Russia nuclear satellite report",
-     "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-     "region": "global"
-    },
-    {
-     "outlet": "BBC World",
-     "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-     "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-     "region": "global"
     }
    ]
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "story": 37,
+   "error": "no key fact with a valid citation"
+  }
+ ]
 }

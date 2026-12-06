@@ -1,0 +1,3800 @@
+{
+ "week": "2026-W49",
+ "period_start": "2026-11-30",
+ "period_end": "2026-12-06",
+ "generated_at": "2026-12-06T18:32:04.766097+00:00",
+ "model": "gemini-3.5-flash-lite",
+ "items_analyzed": 3038,
+ "stories": [
+  {
+   "headline": "North Korean Leader Kim Jong Un Visits China for Summit",
+   "summary": "North Korean leader Kim Jong Un visited Beijing for a state visit at the invitation of Chinese President Xi Jinping. Both countries announced the trip, which focused on expanding cooperation, cementing economic ties, and deepening relations between the two nations.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "North Korean leader Kim Jong Un visited Beijing at the invitation of Chinese President Xi Jinping.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "North Korean leader Kim makes first state visit to China after 15 years in",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "North Korean leader Kim Jong-un to visit China, Beijing says",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "North Korean leader Kim Jong Un to visit China, says state media",
+       "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+       "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Chinese President Xi Jinping pledged steadfast support during talks at the Great Hall of the People.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Xi pledges 'steadfast support' during Kim's 1st state visit to China",
+       "url": "https://www.dailysabah.com/world/asia-pacific/xi-pledges-steadfast-support-during-kims-1st-state-visit-to-china",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Kim Jong Un stated that Pyongyang's primary strategic task was boosting ties between the two countries.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Outlets disagree on whether this is Kim's first state visit to China since taking office or his seventh visit overall.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "North Korean leader Kim makes first state visit to China after 15 years in",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in/",
+       "region": "africa"
+      },
+      {
+       "outlet": "France 24",
+       "title": "North Korean leader Kim Jong Un to visit China, says state media",
+       "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Xi pledges 'steadfast support' during Kim's 1st state visit to China",
+       "url": "https://www.dailysabah.com/world/asia-pacific/xi-pledges-steadfast-support-during-kims-1st-state-visit-to-china",
+       "region": "mena"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
+       "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "African outlets emphasize the strategic importance of the visit, noting Kim's status alongside superpower leaders, his reception in Beijing, and his focus on economic and diplomatic ties.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "North Korean leader Kim makes first state visit to China after 15 years in",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+       "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Americas media focus on the official announcements of the visit and the deepening cooperation between China and North Korea.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-Pacific outlets report on official state media announcements regarding the visit schedule, arrival details, and historical context of Kim's trips to China.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "North Korean leader Kim Jong-un to visit China, Beijing says",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
+       "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Kim Jong-un arrives in Beijing for first state visit by North Korean leader in 44 years",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global public outlets highlight state media reports about the upcoming or ongoing meetings between Kim and Xi to expand cooperation.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "North Korean leader Kim Jong Un to visit China, says state media",
+       "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Kim Jong Un to visit China, says state media",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Middle Eastern outlets emphasize Xi's pledge of steadfast support and frame the visit around deepening ties with North Korea's top trading partner.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Xi pledges 'steadfast support' during Kim's 1st state visit to China",
+       "url": "https://www.dailysabah.com/world/asia-pacific/xi-pledges-steadfast-support-during-kims-1st-state-visit-to-china",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "N. Korea leader Kim rolls into Beijing for 1st state visit to China",
+       "url": "https://www.dailysabah.com/world/asia-pacific/n-korea-leader-kim-rolls-into-beijing-for-1st-state-visit-to-china",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "BBC World",
+    "Daily Maverick",
+    "Daily Sabah",
+    "France 24",
+    "NPR World",
+    "South China Morning Post",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "North Korean leader Kim makes first state visit to China after 15 years in",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "North Korean leader Kim Jong-un to visit China, Beijing says",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "North Korean leader Kim Jong Un to visit China, says state media",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Xi pledges 'steadfast support' during Kim's 1st state visit to China",
+     "url": "https://www.dailysabah.com/world/asia-pacific/xi-pledges-steadfast-support-during-kims-1st-state-visit-to-china",
+     "region": "mena"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+     "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
+     "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "N. Korea leader Kim rolls into Beijing for 1st state visit to China",
+     "url": "https://www.dailysabah.com/world/asia-pacific/n-korea-leader-kim-rolls-into-beijing-for-1st-state-visit-to-china",
+     "region": "mena"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "title": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/",
+     "region": "africa"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Kim Jong-un arrives in Beijing for first state visit by North Korean leader in 44 years",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "US Judge and Appeals Court Issue Conflicting Rulings on Fort Hood Shooter's Execution",
+   "summary": "Outlets report conflicting developments regarding the scheduled execution of Nidal Hasan, the former US Army major convicted of killing 13 people at Fort Hood in 2009. While some reports state a federal judge temporarily halted the firing squad execution to allow time for legal petitions, other reports state an appeals court allowed the execution to proceed, and some report that the execution ultimately took place.",
+   "confidence": "low",
+   "key_facts": [
+    {
+     "fact": "Nidal Hasan is a former US Army major and psychiatrist convicted of killing 13 people at Fort Hood, Texas, in 2009.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Judge halts firing squad execution of Fort Hood gunman",
+       "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US judge pauses Fort Hood shooter's firing squad execution",
+       "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-executes-former-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "A US federal judge temporarily halted a scheduled execution to allow time for legal petitions.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Judge halts firing squad execution of Fort Hood gunman",
+       "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+       "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US judge pauses Fort Hood shooter's firing squad execution",
+       "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "US judge pauses execution of Fort Hood shooter",
+       "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "A federal appeals court subsequently allowed the execution plans to proceed.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+       "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Some reports state the US military executed Nidal Hasan by firing squad.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-executes-former-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets report on the initial legal delay ordered by a federal judge as well as the subsequent appeals court decision allowing the execution to proceed.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets focus on the federal judge halting the firing squad execution to permit a habeas corpus petition.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Judge halts firing squad execution of Fort Hood gunman",
+       "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets cover the judicial pauses, the appeals court decisions, and provide background context regarding the timeline and potential Supreme Court involvement.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+       "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+       "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Explainer-What to know about Fort Hood shooter Nidal Hasan's execution in US",
+       "url": "https://www.straitstimes.com/world/explainer-what-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets emphasize the temporary judicial pause on the firing squad execution to enable the convict to appeal.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "US judge pauses Fort Hood shooter's firing squad execution",
+       "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "US judge pauses execution of Fort Hood shooter",
+       "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets directly report that the US military executed the former army major by firing squad, marking the first such execution in decades.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US military executes former army major Nidal Hasan by firing squad",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-executes-former-army-major-nidal-hasan-firing-squad",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "DW",
+    "Daily Maverick",
+    "Dawn (Pakistan)",
+    "France 24",
+    "MercoPress",
+    "Middle East Eye",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Judge halts firing squad execution of Fort Hood gunman",
+     "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+     "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "US judge pauses Fort Hood shooter's firing squad execution",
+     "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "US military executes former army major Nidal Hasan by firing squad",
+     "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+     "region": "mena"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "US judge pauses execution of Fort Hood shooter",
+     "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "US military executes former army major Nidal Hasan by firing squad",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-executes-former-army-major-nidal-hasan-firing-squad",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+     "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Explainer-What to know about Fort Hood shooter Nidal Hasan's execution in US",
+     "url": "https://www.straitstimes.com/world/explainer-what-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "US F-16 crashes near Strait of Hormuz and pilot rescued",
+   "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued. US President Donald Trump stated the pilot is in great shape. The cause of the crash remains under investigation, with conflicting claims including mechanical failure, enemy fire, and friendly fire.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+       "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-goes-down-near-iran-pilot-rescued-drone-boat-wsj-reports",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+       "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+       "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The pilot was rescued and is reported to be in good condition or great shape.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US F-16 fighter jet goes down near Iran, Trump says pilot ‘in great shape’",
+       "url": "https://www.straitstimes.com/world/united-states/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-in-great-shape",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Trump says pilot rescued after F-16 lost near Iran",
+       "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "US F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-goes-down-near-iran-pilot-rescued-drone-boat-wsj-reports",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Trump says F-16 pilot in 'great shape' as Pentagon 'believes' Iranian missile downed plane",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+       "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Iran's military initially stated it shot down the jet and later claimed it was downed by friendly fire.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+       "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+       "region": "africa"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+       "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The US is investigating the incident, with uncertainty regarding whether it was caused by mechanical issues, enemy fire, or friendly fire.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Trump says pilot rescued after F-16 lost near Iran",
+       "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "DW",
+       "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+       "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+       "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+       "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Reports note that the war with Iran has stretched past nine months into its 10th month.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+       "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Africa-based reporting highlights statements from Iran's military command regarding the crash and friendly fire.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+       "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-Pacific outlets emphasize President Trump's remarks on the pilot's condition while noting ongoing uncertainty over the cause and the context of the Iran conflict.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US F-16 fighter jet goes down near Iran, Trump says pilot ‘in great shape’",
+       "url": "https://www.straitstimes.com/world/united-states/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-in-great-shape",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+       "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+       "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Middle Eastern outlets focus on the rescue by a US drone boat and Pentagon assessments involving Iranian missiles alongside Trump's comments.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "US F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-goes-down-near-iran-pilot-rescued-drone-boat-wsj-reports",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Trump says F-16 pilot in 'great shape' as Pentagon 'believes' Iranian missile downed plane",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets report on the pilot's rescue and Trump's statements while highlighting ongoing investigations into whether the plane experienced mechanical failure or was shot down.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Trump says pilot rescued after F-16 lost near Iran",
+       "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "DW",
+       "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+       "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+       "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+       "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Dawn (Pakistan)",
+    "Euractiv",
+    "France 24",
+    "Middle East Eye",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+     "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "US F-16 fighter jet goes down near Iran, Trump says pilot ‘in great shape’",
+     "url": "https://www.straitstimes.com/world/united-states/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-in-great-shape",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Trump says pilot rescued after F-16 lost near Iran",
+     "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "DW",
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "US F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-goes-down-near-iran-pilot-rescued-drone-boat-wsj-reports",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Trump says F-16 pilot in 'great shape' as Pentagon 'believes' Iranian missile downed plane",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+     "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+     "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+     "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Israeli politicians meet to discuss potential unity government options",
+   "summary": "Gadi Eisenkot, leader of the centre-right Yashar party, and Israeli Prime Minister Benjamin Netanyahu held a two-hour meeting in Tel Aviv on Sunday to discuss a possible national unity government. While some sources report the two sides sought to bridge differences or discussed forming an alliance, multiple reports indicate Eisenkot played down the prospects of a unity government. Meanwhile, reports also mention coalition efforts involving Avigdor Lieberman and a December 6 deadline.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Gadi Eisenkot and Benjamin Netanyahu held a two-hour meeting in Tel Aviv on Sunday.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The meeting involved discussions regarding a national unity government.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+       "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot appeared to play down the prospects of forming a unity government with Netanyahu.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+       "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "A joint statement mentioned that both sides sought to bridge substantial differences.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "fact": "Netanyahu offered to temporarily relinquish power in a unity government.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+       "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot reached an agreement with Avigdor Lieberman in a bid to form a government.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel’s Eisenkot clinches first coalition agreement in bid to form government",
+       "url": "https://www.thehindu.com/news/international/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government/article71740200.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot is pushing to meet an initial December 6 deadline to inform President Isaac Herzog.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Israel's Eiskenkot reaches agreement to form coalition government",
+       "url": "http://www.africanews.com/2026/12/02/israels-eiskenkot-reaches-agreement-to-form-coalition-government/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot and potential partners won 48 seats in the election, falling short of a majority in the 120-seat parliament.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Africa-based outlets present the story differently, with one focusing on Eisenkot playing down the unity government option after meeting Netanyahu, and another reporting that an agreement was reached to form a coalition government ahead of a deadline.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Israel's Eiskenkot reaches agreement to form coalition government",
+       "url": "http://www.africanews.com/2026/12/02/israels-eiskenkot-reaches-agreement-to-form-coalition-government/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets from the americas emphasize the discussion of forming a national unity government and note that both sides sought to bridge substantial differences.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-pacific outlets heavily emphasize that Eisenkot downplayed the prospects of a unity government after the meeting, while also detailing parliamentary seat counts, coalition agreements with Avigdor Lieberman, and the opposition leader's actions.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+       "url": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel’s Eisenkot clinches first coalition agreement in bid to form government",
+       "url": "https://www.thehindu.com/news/international/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government/article71740200.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The MENA region outlet frames the event as a meeting between the caretaker prime minister and his main rival to discuss a possible national unity government following an offer.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets focus on Eisenkot playing down the unity government prospects, highlighting a businesslike meeting and Netanyahu's offer to temporarily relinquish power.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+       "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+       "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "Daily Maverick",
+    "Dawn (Pakistan)",
+    "France 24",
+    "Middle East Eye",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+     "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government",
+     "region": "mena"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Israel's Eiskenkot reaches agreement to form coalition government",
+     "url": "http://www.africanews.com/2026/12/02/israels-eiskenkot-reaches-agreement-to-form-coalition-government/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+     "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Eisenkot plays down prospects of Israel unity government with Netanyahu",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israel’s Eisenkot clinches first coalition agreement in bid to form government",
+     "url": "https://www.thehindu.com/news/international/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government/article71740200.ece",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Spain's Conservatives and Far-Right Win Parliamentary Majority",
+   "summary": "Spain's center-right People's Party won Sunday's general election and is expected to form a coalition government with the far-right Vox party, ending the leadership of Prime Minister Pedro Sanchez. The right-wing alliance secured a parliamentary majority, bringing the far right into the central government for the first time since the 20th-century dictatorship. The outcome prompted celebrations from the US, Israel, and European far-right leaders.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Spain's center-right People's Party won the general election held on Sunday/Nov. 29.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Spain’s conservatives win election, expected to rule with far right",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
+       "url": "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Conservatives, far-right set to form government in Spain following election victory",
+       "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Spain's right-wing parties win election to end Sanchez era",
+       "url": "https://www.dailysabah.com/world/europe/spains-right-wing-parties-win-election-to-end-sanchez-era",
+       "region": "mena"
+      },
+      {
+       "outlet": "DW",
+       "title": "Spain's conservatives and far-right win general election",
+       "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The People's Party is expected to form a majority coalition with the far-right Vox party, securing 186 seats.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Spain’s conservatives win election, expected to rule with far right",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "People’s Party and Vox | Return of the far-right in Spain",
+       "url": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Conservatives, far-right set to form government in Spain following election victory",
+       "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Spain's right-wing parties win election to end Sanchez era",
+       "url": "https://www.dailysabah.com/world/europe/spains-right-wing-parties-win-election-to-end-sanchez-era",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "The election victory ends the leadership of Prime Minister Pedro Sanchez.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "People’s Party and Vox | Return of the far-right in Spain",
+       "url": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+       "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Spain's conservatives and far-right win general election",
+       "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The outcome brings the far right into Spain's central government for the first time since the 20th-century dictator Francisco Franco.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Spain’s conservatives win election, expected to rule with far right",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Spain's right-wing parties win election to end Sanchez era",
+       "url": "https://www.dailysabah.com/world/europe/spains-right-wing-parties-win-election-to-end-sanchez-era",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "The US, Israel, and European far-right leaders celebrated the election results.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "US, Israel celebrate Spain’s right-wing, conservative win in general elections",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections",
+       "region": "mena"
+      },
+      {
+       "outlet": "France 24",
+       "title": "European far-right leaders cheer Spain's swing away from socialists",
+       "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Frames the outcome by emphasizing the historic return of the far right to central government for the first time since Franco.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Spain’s conservatives win election, expected to rule with far right",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Highlights the specific seat count and details of the outgoing administration's policies.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "People’s Party and Vox | Return of the far-right in Spain",
+       "url": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Focuses on the parliamentary victory of the conservatives and far-right, and the formation of a new government led by Alberto Nunez Feijoo.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
+       "url": "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Conservatives, far-right set to form government in Spain following election victory",
+       "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "DW",
+       "title": "Spain's conservatives and far-right win general election",
+       "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Reports on the electoral swing, the end of the Sanchez era, and reactions from international and European far-right leaders.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+       "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+       "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Spain's conservatives and far-right win general election",
+       "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "European far-right leaders cheer Spain's swing away from socialists",
+       "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Emphasizes the end of the Sanchez era and highlights international reactions, specifically celebrations from the US and Israel.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "US, Israel celebrate Spain’s right-wing, conservative win in general elections",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Spain's right-wing parties win election to end Sanchez era",
+       "url": "https://www.dailysabah.com/world/europe/spains-right-wing-parties-win-election-to-end-sanchez-era",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "DW",
+    "Daily Maverick",
+    "Daily Sabah",
+    "Euractiv",
+    "France 24",
+    "Kyiv Independent",
+    "Middle East Eye",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Spain’s conservatives win election, expected to rule with far right",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+     "region": "africa"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "People’s Party and Vox | Return of the far-right in Spain",
+     "url": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
+     "url": "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+     "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "US, Israel celebrate Spain’s right-wing, conservative win in general elections",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections",
+     "region": "mena"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Conservatives, far-right set to form government in Spain following election victory",
+     "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Spain's right-wing parties win election to end Sanchez era",
+     "url": "https://www.dailysabah.com/world/europe/spains-right-wing-parties-win-election-to-end-sanchez-era",
+     "region": "mena"
+    },
+    {
+     "outlet": "DW",
+     "title": "Spain's conservatives and far-right win general election",
+     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "France 24",
+     "title": "European far-right leaders cheer Spain's swing away from socialists",
+     "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "West Bank Churches Targeted in Recent Israeli Settler Attacks",
+   "summary": "Recent attacks by Israeli settlers on churches in the occupied West Bank have sparked condemnation and investigations. Outlets report varying details regarding the number of targeted churches and structures, ranging from one to three churches, alongside a monastery and outposts. The violence prompted rare rebukes from Israeli officials, condemnation from the US ambassador, and police investigations into both church arsons and the assault of European journalists.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Israeli settlers set fire to churches in the West Bank, causing damage but no reported injuries.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+       "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "2 Catholic churches attacked in the West Bank as Israeli settler violence surges",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-settlers-set-fire-to-church-in-palestinian-christian-village",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "'Religious War': Israeli terrorists torch churches in West Bank",
+       "url": "https://www.dailysabah.com/world/mid-east/religious-war-israeli-terrorists-torch-churches-in-west-bank",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Israeli settler terrorists torch churches in occupied West Bank",
+       "url": "https://www.dailysabah.com/world/mid-east/israeli-settler-terrorists-torch-churches-in-occupied-west-bank",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli settler attacks on West Bank churches spark outcry",
+       "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Jewish settlers set fire to church in occupied West Bank’s last entirely Christian village",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-settlers-set-fire-church-occupied-west-banks-last-entirely",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "The village of Taybeh inaugurated its Christmas celebrations days after a church attack.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+       "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Israeli police opened investigations after European journalists were assaulted by settlers near Jericho.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Israeli Prime Minister Benjamin Netanyahu called for law enforcement to track down those responsible.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israeli settler attacks on West Bank churches spark outcry",
+       "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The US ambassador condemned the attacks on churches in Taybeh and Aboud.",
+     "sources": [
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli settler attacks on West Bank churches spark outcry",
+       "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Israeli settlers target churches in attacks on Palestinian villages",
+       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Israel dismantled six West Bank settler outposts following a wave of attacks that included two churches and a monastery.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks",
+       "url": "https://www.straitstimes.com/world/middle-east/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets frame the events sharply around 'religious war' and characterize the perpetrators explicitly as 'settler terrorists' targeting Palestinian Christian villages.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "'Religious War': Israeli terrorists torch churches in West Bank",
+       "url": "https://www.dailysabah.com/world/mid-east/religious-war-israeli-terrorists-torch-churches-in-west-bank",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Israeli settler terrorists torch churches in occupied West Bank",
+       "url": "https://www.dailysabah.com/world/mid-east/israeli-settler-terrorists-torch-churches-in-occupied-west-bank",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Jewish settlers set fire to church in occupied West Bank’s last entirely Christian village",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-settlers-set-fire-church-occupied-west-banks-last-entirely",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets emphasize the broader surge in violence, official rebukes and condemnations from Israeli politicians and the US ambassador, and government actions such as dismantling outposts.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "2 Catholic churches attacked in the West Bank as Israeli settler violence surges",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-settlers-set-fire-to-church-in-palestinian-christian-village",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israeli settler attacks on West Bank churches spark outcry",
+       "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli settler attacks on West Bank churches spark outcry",
+       "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks",
+       "url": "https://www.straitstimes.com/world/middle-east/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "The outlet focuses locally on the resilience of the Christian village of Taybeh lighting its Christmas tree shortly after the arson attack.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+       "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets report on the specific facts of the church attacks, journalist assaults, and wider trends of rising settler violence and protective efforts by retired generals.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Israeli settlers target churches in attacks on Palestinian villages",
+       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+       "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "France 24",
+    "Middle East Eye",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+     "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "2 Catholic churches attacked in the West Bank as Israeli settler violence surges",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-settlers-set-fire-to-church-in-palestinian-christian-village",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "'Religious War': Israeli terrorists torch churches in West Bank",
+     "url": "https://www.dailysabah.com/world/mid-east/religious-war-israeli-terrorists-torch-churches-in-west-bank",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israeli settler attacks on West Bank churches spark outcry",
+     "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Israeli settler terrorists torch churches in occupied West Bank",
+     "url": "https://www.dailysabah.com/world/mid-east/israeli-settler-terrorists-torch-churches-in-occupied-west-bank",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Israeli settler attacks on West Bank churches spark outcry",
+     "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israeli settlers target churches in attacks on Palestinian villages",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Jewish settlers set fire to church in occupied West Bank’s last entirely Christian village",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-settlers-set-fire-church-occupied-west-banks-last-entirely",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+     "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Venezuelan Opposition Leader Edmundo González Returns From Exile",
+   "summary": "Venezuelan opposition leader Edmundo González Urrutia has returned to Venezuela after 27 months in exile in Spain. González, who challenged Nicolás Maduro's victory in the 2024 election and is viewed by supporters and various outlets as the election winner, was greeted by cheering crowds and opposition figures upon his arrival. Sources disagree on the political status of the country, with one report stating Maduro is gone while another notes an active arrest warrant remains in place.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "Edmundo González Urrutia returned to Venezuela after 27 months or over two years in exile in Spain.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+       "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+       "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Venezuelan opposition leader Gonzalez returning home from Spain",
+       "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+       "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+       "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+       "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+       "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "González is described by supporters and various outlets as the winner or rightful winner of the disputed 2024 presidential election against Nicolás Maduro.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Venezuelan opposition leader Gonzalez returning home from Spain",
+       "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+       "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+       "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+       "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "González left the country previously to avoid arrest.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+       "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "MercoPress reports that an arrest warrant against González has not been announced as revoked.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+       "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "fact": "DW reports that Nicolás Maduro is gone and no election date has been set.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+       "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Focuses on the welcoming crowds and the presence of Nobel Peace Prize laureate María Corina Machado.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+       "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Emphasizes his status as the election winner, his departure from Spain, and the continued existence of an arrest warrant.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+       "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Highlights his role as the widely recognized winner of the 2024 election and his return from exile after avoiding arrest.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Venezuelan opposition leader Gonzalez returning home from Spain",
+       "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+       "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+       "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Depicts the events as rapturous or hero's welcome scenes while noting the disputed nature of the 2024 elections and political transitions.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+       "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+       "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+       "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "France 24",
+    "MercoPress",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Venezuelan opposition leader Gonzalez returning home from Spain",
+     "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+     "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+     "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "DW",
+     "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+     "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Pakistan Deploys Troops to Saudi Arabia Amid Houthi Attacks",
+   "summary": "Pakistan's military has announced the deployment of troops to Saudi Arabia to help strengthen the kingdom's defenses against ongoing attacks by Yemen's Houthi rebels. The deployment follows meetings of the Makkah Defence Alliance involving Saudi Arabia, Pakistan, and Turkey. While the move tests the new defense pact, Pakistani officials state the deployment will not harm relations with Iran.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Pakistan is sending troops to Saudi Arabia to bolster defenses against Houthi attacks.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+       "region": "americas"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+       "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Pakistan sends soldiers to Saudi Arabia to tackle Houthi threat",
+       "url": "https://www.dailysabah.com/world/mid-east/pakistan-sends-soldiers-to-saudi-arabia-to-tackle-houthi-threat",
+       "region": "mena"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+       "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "The deployment is part of the Makkah Defence Alliance involving Saudi Arabia, Pakistan, and Turkey.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+       "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+       "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+       "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan says troop deployment to Saudi will not affect ties with Iran",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-says-troop-deployment-saudi-will-not-affect-ties-iran",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Pakistan's defense minister rejected concerns that the troop deployment would harm relations with Iran.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan says troop deployment to Saudi will not affect ties with Iran",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-says-troop-deployment-saudi-will-not-affect-ties-iran",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Specific details regarding troop numbers and the duration of the deployment were not provided.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+       "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets frame the deployment as a direct response to bolster Saudi defenses against relentless Iran-backed Houthi attacks.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets emphasize alliance mechanisms, historical context of military cooperation, ceremony details, and the strategic balancing act between honoring commitments and managing ties with Iran.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+       "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+       "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+       "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "The implications of Pakistan’s strategic support for Saudi Arabia",
+       "url": "https://www.thehindu.com/news/international/the-implications-of-pakistans-strategic-support-for-saudi-arabia/article71760848.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
+       "url": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets highlight the deployment as a test of the new defense pact and address potential diplomatic implications regarding Iran.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Pakistan sends soldiers to Saudi Arabia to tackle Houthi threat",
+       "url": "https://www.dailysabah.com/world/mid-east/pakistan-sends-soldiers-to-saudi-arabia-to-tackle-houthi-threat",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+       "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Pakistan says troop deployment to Saudi will not affect ties with Iran",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-says-troop-deployment-saudi-will-not-affect-ties-iran",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets present factual summaries of the troop movement under the mutual defense pact amid ongoing Houthi attacks.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+       "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+       "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "DW",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "France 24",
+    "Middle East Eye",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+     "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+     "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Pakistan sends soldiers to Saudi Arabia to tackle Houthi threat",
+     "url": "https://www.dailysabah.com/world/mid-east/pakistan-sends-soldiers-to-saudi-arabia-to-tackle-houthi-threat",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+     "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+     "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+     "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+     "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "The implications of Pakistan’s strategic support for Saudi Arabia",
+     "url": "https://www.thehindu.com/news/international/the-implications-of-pakistans-strategic-support-for-saudi-arabia/article71760848.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Pakistan says troop deployment to Saudi will not affect ties with Iran",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-says-troop-deployment-saudi-will-not-affect-ties-iran",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
+     "url": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Former US National Security Adviser John Bolton Sentenced to Prison",
+   "summary": "Former US national security adviser and Trump critic John Bolton was sentenced to six months in federal prison on Friday for illegally retaining classified information, including diary entries and personal notes used to prepare a memoir. Prosecutors had sought a five-year sentence. Bolton expressed deep remorse in court, and was also fined over $2 million following his guilty plea and conviction.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "John Bolton was sentenced to six months in federal prison on Friday for illegally retaining classified information.",
+     "sources": [
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+       "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ex-US security adviser Bolton sentenced to 6 months in prison",
+       "url": "https://www.dailysabah.com/world/americas/ex-us-security-adviser-bolton-sentenced-to-6-months-in-prison",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+       "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "US prosecutors sought a five-year sentence.",
+     "sources": [
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+       "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Bolton pleaded guilty after sending classified diary entries and personal notes containing classified information.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Former US national security advisor John Bolton sentenced to 6 months in prison",
+       "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ex-US security adviser Bolton sentenced to 6 months in prison",
+       "url": "https://www.dailysabah.com/world/americas/ex-us-security-adviser-bolton-sentenced-to-6-months-in-prison",
+       "region": "mena"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+       "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Bolton expressed deep remorse in court ahead of the sentence.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Bolton was fined more than $2 million.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ex-US security adviser Bolton sentenced to 6 months in prison",
+       "url": "https://www.dailysabah.com/world/americas/ex-us-security-adviser-bolton-sentenced-to-6-months-in-prison",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets highlight Bolton's trajectory from serving as Trump's adviser to becoming a persistent critic, and mention his expression of remorse in court.",
+     "sources": [
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+       "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "The outlet details the specific evidence involved in the conviction, noting he sent over 1,000 pages of diary entries and personal notes via text message.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Former US national security advisor John Bolton sentenced to 6 months in prison",
+       "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The report highlights both the six-month prison sentence and the financial penalty of over $2 million following a guilty plea.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ex-US security adviser Bolton sentenced to 6 months in prison",
+       "url": "https://www.dailysabah.com/world/americas/ex-us-security-adviser-bolton-sentenced-to-6-months-in-prison",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "International and global outlets emphasize his former role under Trump, his subsequent transition into a critic, and the use of classified diaries for his memoir.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+       "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+       "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "France 24",
+    "Kyiv Independent",
+    "South China Morning Post",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+     "url": "https://www.dawn.com/news/2049029/trump-adviser-turned-critic-john-bolton-gets-six-months-in-prison-in-classified-documents-case",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Former US national security advisor John Bolton sentenced to 6 months in prison",
+     "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "DW",
+     "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+     "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Ex-US security adviser Bolton sentenced to 6 months in prison",
+     "url": "https://www.dailysabah.com/world/americas/ex-us-security-adviser-bolton-sentenced-to-6-months-in-prison",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+     "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Nvidia CEO Jensen Huang testifies before US Congress",
+   "summary": "Nvidia CEO Jensen Huang faced questioning by US lawmakers in Washington regarding national security risks, his relationship with President Donald Trump, and his affair with a suspected Chinese intelligence asset. During hearings before House and Senate committees, Huang acknowledged under oath that computers containing Nvidia chips and restricted components are being smuggled into China through supply chain leakages, prompting bipartisan criticism.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Nvidia CEO Jensen Huang appeared before US congressional committees in Washington for questioning.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
+       "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+       "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+       "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Lawmakers questioned Huang regarding national security risks, his ties to President Donald Trump, and his affair with a suspected Chinese intelligence asset.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
+       "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+       "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Nvidia CEO Jensen Huang to face US Congress grilling over spy scandal",
+       "url": "https://www.france24.com/en/americas/20261201-nvidia-ceo-jensen-huang-to-face-us-congress-grilling-over-spy-scandal",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+       "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+       "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Huang acknowledged under oath that computers and restricted Nvidia chips are being smuggled into China via supply chain leakages.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+       "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+       "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators",
+       "url": "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+       "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+       "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Frames the event around the Nvidia CEO facing a US Congress grilling concerning the national security risks of his affairs.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
+       "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Emphasizes Huang's under-oath testimony acknowledging that computers containing Nvidia chips are being smuggled into China.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+       "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Focuses on the bipartisan pressure from US senators, the spy scandal context, and political friction regarding the questioning sessions.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+       "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+       "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+       "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators",
+       "url": "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Nvidia chief Jensen Huang acknowledges chip smuggling in bruising Senate grilling",
+       "url": "https://www.straitstimes.com/world/united-states/nvidia-chief-jensen-huang-acknowledges-chip-smuggling-in-bruising-senate-grilling",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Highlights the explosive nature of the testimony, market impacts from the scandal, potential political complications for Donald Trump, and supply chain leakages.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Nvidia CEO Jensen Huang to face US Congress grilling over spy scandal",
+       "url": "https://www.france24.com/en/americas/20261201-nvidia-ceo-jensen-huang-to-face-us-congress-grilling-over-spy-scandal",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+       "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+       "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+       "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "France 24",
+    "MercoPress",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
+     "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+     "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Nvidia CEO Jensen Huang to face US Congress grilling over spy scandal",
+     "url": "https://www.france24.com/en/americas/20261201-nvidia-ceo-jensen-huang-to-face-us-congress-grilling-over-spy-scandal",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+     "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+     "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators",
+     "url": "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Nvidia chief Jensen Huang acknowledges chip smuggling in bruising Senate grilling",
+     "url": "https://www.straitstimes.com/world/united-states/nvidia-chief-jensen-huang-acknowledges-chip-smuggling-in-bruising-senate-grilling",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Russian Strikes on Kyiv Result in Multiple Casualties",
+   "summary": "Recent Russian missile and drone attacks on Kyiv have resulted in multiple deaths and injuries, with conflicting reports on the exact casualty numbers and specific targets such as residential areas and a shopping center [0, 1, 2, 5, 8]. The strikes occurred amid a wave of ongoing aerial attacks that authorities note followed previous days of violence [2, 3, 6, 7]. Additionally, Russia sought a local truce to repair the power line supplying the Zaporizhzhia nuclear plant [0].",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "Russian missile and drone strikes on Kyiv killed at least five people according to one report, while other reports cite four deaths or two deaths.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian day-time missile strikes on Kyiv kill at least five",
+       "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+       "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+       "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+       "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+       "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+       "url": "https://www.straitstimes.com/world/europe/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Attacks hit locations including a Kyiv shopping center and residential areas in districts such as Obolonskyi and Dniprovskyi.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+       "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+       "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+       "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+       "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+       "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Previous attacks across Ukraine killed 24 civilians the preceding day, with total civilian deaths over three days reaching at least 33 according to some sources.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+       "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+       "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+       "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Russia sought a local truce to repair the sole external power line supplying the Moscow-held Zaporizhzhia nuclear plant.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian day-time missile strikes on Kyiv kill at least five",
+       "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Ukraine also fired hundreds of drones at Russia.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+       "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from this region emphasize the mounting civilian death toll, the ongoing nature of the daytime strikes, and related developments such as the nuclear plant power line.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian day-time missile strikes on Kyiv kill at least five",
+       "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+       "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+       "url": "https://www.straitstimes.com/world/europe/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Outlets from this region focus on specific regional impacts within Kyiv, such as debris hitting residential buildings and ballistic missiles hitting homes.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+       "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+       "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets from this region highlight the direct hit on a Kyiv shopping mall during consecutive days of daytime attacks and the overwhelming of air defenses.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+       "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets from this region report on the shopping center casualties in connection with preceding attacks across Ukraine.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+       "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "Daily Sabah",
+    "France 24",
+    "Kyiv Independent",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Russian day-time missile strikes on Kyiv kill at least five",
+     "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+     "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+     "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+     "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+     "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+     "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+     "url": "https://www.straitstimes.com/world/europe/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Billionaire Investor and Philanthropist Warren Buffett Dies at 96",
+   "summary": "Warren Buffett, the billionaire investor known as the \"Oracle of Omaha,\" has died at the age of 96. Berkshire Hathaway announced his death on Tuesday. Buffett transformed the company into a valuable conglomerate and a multi-billion dollar colossus. Tributes followed from figures including corporate leaders, Obama, and Clinton, noting his investment record, philanthropic promises, and status among the world's richest individuals.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Warren Buffett died at the age of 96 on a Tuesday.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Warren Buffett, the world's most famous investor, dies at 96",
+       "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "DW",
+       "title": "Warren Buffett: Oracle of Omaha dies",
+       "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
+       "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+       "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Berkshire Hathaway announced his death.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Warren Buffett, the world's most famous investor, dies at 96",
+       "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+       "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "He was widely known as the \"Oracle of Omaha.\"",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Warren Buffett, the world's most famous investor, dies at 96",
+       "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Warren Buffett: Oracle of Omaha dies",
+       "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
+       "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+       "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+       "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "He transformed Berkshire Hathaway into a major conglomerate, owning close to 200 businesses and valued at more than $1 trillion.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Warren Buffett, the world's most famous investor, dies at 96",
+       "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "He was awarded the Presidential Medal of Freedom in 2011.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Forbes reported he was the world's seventh-richest man and worth over $100bn when he retired earlier in the year as chairman of Berkshire Hathaway.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+       "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Obama and Clinton led tributes alongside corporate America.",
+     "sources": [
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+       "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets from Africa emphasize his status as a legendary investor, financial historian figure, Wall Street icon, and a low-key billionaire with a no-nonsense strategy.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
+       "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Americas framing highlights him as the world's most famous and successful investor, focusing on his conglomerate transformation and the \"Oracle of Omaha\" moniker.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Warren Buffett, the world's most famous investor, dies at 96",
+       "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-Pacific outlets emphasize his appeal to the masses, his transformation of Berkshire Hathaway into a trillion-dollar colossus, his philanthropic work, and his Presidential Medal of Freedom.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+       "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global public outlets focus on his inspiring quotes, public affection, Forbes wealth ranking, pledges to give away most of his fortune, and high-profile tributes from leaders like Obama and Clinton.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Warren Buffett: Oracle of Omaha dies",
+       "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+       "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "BBC World",
+    "DW",
+    "Daily Maverick",
+    "Dawn (Pakistan)",
+    "France 24",
+    "MercoPress",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-02-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Warren Buffett, the world's most famous investor, dies at 96",
+     "url": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+     "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Warren Buffett: Oracle of Omaha dies",
+     "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Wall Street icon Warren Buffett, the Oracle of Omaha, dies at 96",
+     "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+     "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+     "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+     "region": "global"
+    }
+   ]
+  }
+ ],
+ "errors": []
+}

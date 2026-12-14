@@ -1,0 +1,3722 @@
+{
+ "week": "2026-W51",
+ "period_start": "2026-12-08",
+ "period_end": "2026-12-14",
+ "generated_at": "2026-12-14T01:34:42.994196+00:00",
+ "model": "gemini-3.5-flash-lite",
+ "items_analyzed": 2714,
+ "stories": [
+  {
+   "headline": "Massive Explosions at Serbian Explosives Factory Cause Casualties",
+   "summary": "A series of explosions at an explosives factory near Belgrade, Serbia, caused extensive damage, forced evacuations, and resulted in numerous injuries and deaths. Sources disagree on the exact casualty numbers, reporting figures ranging from several dead to at least 11 deaths, and injuries spanning from hundreds to over 1,700. Authorities have declared a state of emergency, are investigating potential causes including sabotage, and noted the incident occurred during a political transition.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "A series of explosions occurred at an explosives factory near Belgrade, Serbia.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+       "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.straitstimes.com/world/europe/powerful-explosions-rip-through-industrial-area-in-serbia",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+       "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+       "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+       "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Serbia live: Blasts tear through explosives factory, several killed",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.dawn.com/news/2050759/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Deadly Serbian arms factory blast hits a country with no government",
+       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Sources report varying casualty figures, with deaths ranging from several to at least 11, including a firefighter.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+       "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.straitstimes.com/world/europe/powerful-explosions-rip-through-industrial-area-in-serbia",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+       "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+       "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+       "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.dawn.com/news/2050759/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Deadly Serbian arms factory blast hits a country with no government",
+       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Reported injuries range from hundreds to over 1,700 people.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+       "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.straitstimes.com/world/europe/powerful-explosions-rip-through-industrial-area-in-serbia",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+       "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+       "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+       "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+       "region": "mena"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.dawn.com/news/2050759/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Deadly Serbian arms factory blast hits a country with no government",
+       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "The blasts damaged surrounding residential areas, particularly in the town of Barič, and forced evacuations.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+       "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "region": "americas"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+       "region": "mena"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+       "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Serbia live: Blasts tear through explosives factory, several killed",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Serbian authorities declared a state of emergency and are not ruling out sabotage.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+       "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "The incident occurred while Serbia was navigating a political transition without a government.",
+     "sources": [
+      {
+       "outlet": "Politico Europe",
+       "title": "Deadly Serbian arms factory blast hits a country with no government",
+       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Focuses on the visible damage, evacuations, and official fears of numerous injuries and deaths.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+       "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Emphasizes specific high casualty counts, noting at least 11 deaths and over 1,700 injuries alongside evacuations.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Highlights the nighttime blasts, the location at the Prva Iskra factory in Barič, and unconfirmed death tolls alongside hundreds of injuries.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.straitstimes.com/world/europe/powerful-explosions-rip-through-industrial-area-in-serbia",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+       "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+       "url": "https://www.dawn.com/news/2050759/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Details high casualty statistics while emphasizing institutional contexts such as a state of emergency, potential sabotage, and a lack of government.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+       "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+       "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Deadly Serbian arms factory blast hits a country with no government",
+       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Provides live updates and official confirmations focusing on emergency response efforts, firefighter casualties, and wounded residents.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Serbia live: Blasts tear through explosives factory, several killed",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Reports on the state-owned nature of the factory, specific firefighter fatalities, and varying injury counts between 700 and 1,000.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+       "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "Euractiv",
+    "NPR World",
+    "Politico Europe",
+    "South China Morning Post",
+    "Straits Times (World)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+     "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+     "url": "https://www.straitstimes.com/world/europe/powerful-explosions-rip-through-industrial-area-in-serbia",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
+     "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Explosions at Serbian explosives factory kill firefighter, injure 1,000",
+     "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-1000",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+     "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Politico Europe",
+     "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+     "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbia live: Blasts tear through explosives factory, several killed",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Explosions at Serbian explosives factory kill firefighter, injure 700",
+     "url": "https://www.dailysabah.com/world/europe/explosions-at-serbian-explosives-factory-kill-firefighter-injure-700",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Hundreds injured, many feared dead after blasts at Serbian factory",
+     "url": "https://www.dawn.com/news/2050759/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Politico Europe",
+     "title": "Deadly Serbian arms factory blast hits a country with no government",
+     "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "region": "europe_eurasia"
+    }
+   ]
+  },
+  {
+   "headline": "Gadi Eisenkot forms minority government to replace Benjamin Netanyahu",
+   "summary": "Former army chief and Yashar party leader Gadi Eisenkot has formed a minority government and secured parliamentary approval, ending Benjamin Netanyahu's political dominance. Eisenkot informed President Isaac Herzog of the coalition before winning a narrow confidence vote in the Knesset. Following the vote, US President Donald Trump congratulated Eisenkot on becoming Israel's new prime minister.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Gadi Eisenkot announced he formed a minority government to seek parliamentary approval and replace Benjamin Netanyahu.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+       "url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Israel's Gadi Eisenkot announces formation of government",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+       "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot won a parliamentary confidence vote to become Israel's new prime minister, ousting Netanyahu.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Netanyahu out as Eisenkot wins vote to become Israel's new PM",
+       "url": "https://www.dailysabah.com/world/mid-east/netanyahu-out-as-eisenkot-wins-vote-to-become-israels-new-pm",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Eisenkot wins Knesset confidence vote, sending Netanyahu into opposition",
+       "url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot’s minority government set for confidence vote",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Trump congratulates Israel’s new PM Eisenkot",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-11-trump-congratulates-israels-new-pm-eisenkot/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "US President Donald Trump congratulated Eisenkot on the formation of the new government.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Trump congratulates Israel’s new PM Eisenkot",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-11-trump-congratulates-israels-new-pm-eisenkot/",
+       "region": "africa"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets highlight the replacement of Benjamin Netanyahu by former army chief Gadi Eisenkot through a narrow, brittle minority coalition.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+       "url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Maverick",
+       "title": "Trump congratulates Israel’s new PM Eisenkot",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-11-trump-congratulates-israels-new-pm-eisenkot/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets focus on Eisenkot informing the president of his coalition, winning the Knesset confidence vote, and taking office as prime minister.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israel's Gadi Eisenkot announces formation of government",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+       "region": "americas"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Eisenkot wins Knesset confidence vote, sending Netanyahu into opposition",
+       "url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets discuss the ouster of Netanyahu, Eisenkot's readiness to form a government, and expectations regarding foreign policy relations with the United States.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+       "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?",
+       "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Gadi Eisenkot on course to become Israel PM, ousting Netanyahu",
+       "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets emphasize Netanyahu's ouster following a narrow confidence vote and international reactions, including congratulations from Donald Trump.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Netanyahu out as Eisenkot wins vote to become Israel's new PM",
+       "url": "https://www.dailysabah.com/world/mid-east/netanyahu-out-as-eisenkot-wins-vote-to-become-israels-new-pm",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets profile Eisenkot's political background and steely nerves while noting his minority government's path to a confidence vote.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Israel: Who is Gadi Eisenkot?",
+       "url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Eisenkot’s minority government set for confidence vote",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "Daily Maverick",
+    "Daily Sabah",
+    "France 24",
+    "MercoPress",
+    "Middle East Eye",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Israel's Eisenkot ready to present minority government, seek to broaden it",
+     "url": "http://www.africanews.com/2026/12/07/israels-eisenkot-ready-to-present-minority-government-seek-to-broaden-it/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Israel's Gadi Eisenkot announces formation of government",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+     "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Israel: Who is Gadi Eisenkot?",
+     "url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Netanyahu out as Eisenkot wins vote to become Israel's new PM",
+     "url": "https://www.dailysabah.com/world/mid-east/netanyahu-out-as-eisenkot-wins-vote-to-become-israels-new-pm",
+     "region": "mena"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "title": "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Eisenkot wins Knesset confidence vote, sending Netanyahu into opposition",
+     "url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?",
+     "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot’s minority government set for confidence vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+     "region": "mena"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "title": "Trump congratulates Israel’s new PM Eisenkot",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-11-trump-congratulates-israels-new-pm-eisenkot/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Gadi Eisenkot on course to become Israel PM, ousting Netanyahu",
+     "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Germany's AfD takes power in Saxony-Anhalt state government",
+   "summary": "Ulrich Siegmund of the far-right Alternative for Germany party has been elected and sworn in as state premier of Saxony-Anhalt, marking Germany's first far-right state government since World War II. The development followed a record victory in September, a vote in parliament, and the swearing-in of an eight-member cabinet. The event has prompted protests, resistance from various groups, and debates over Holocaust remembrance.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Ulrich Siegmund of the Alternative for Germany (AfD) party became the state premier of Saxony-Anhalt.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Germany’s AfD bids for first far-right state government since World War Two",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-08-germanys-afd-bids-for-first-far-right-state-government-since-world-war-two/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+       "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+       "region": "americas"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Germany swears in its 1st far-right state govt since World War II",
+       "url": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
+       "region": "mena"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "A far-right party will lead a German state for the first time since the Nazi era",
+       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Who makes up Germany's first far-right state government?",
+       "url": "https://www.straitstimes.com/world/europe/who-makes-up-germanys-first-far-right-state-government",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "How did a far-right party breach the German ‘firewall’? | Explained",
+       "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "This is Germany's first far-right state government since World War II.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Germany’s AfD bids for first far-right state government since World War Two",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-08-germanys-afd-bids-for-first-far-right-state-government-since-world-war-two/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Germany swears in its 1st far-right state govt since World War II",
+       "url": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
+       "region": "mena"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "A far-right party will lead a German state for the first time since the Nazi era",
+       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+       "region": "americas"
+      },
+      {
+       "outlet": "DW",
+       "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+       "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Siegmund named an all-male, eight-member cabinet after being elected in parliament on a Tuesday.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Germany swears in its 1st far-right state govt since World War II",
+       "url": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
+       "region": "mena"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Who makes up Germany's first far-right state government?",
+       "url": "https://www.straitstimes.com/world/europe/who-makes-up-germanys-first-far-right-state-government",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Mass protests took place in Berlin and opposition is mobilizing among immigrants, churches, and minority groups.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+       "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+       "region": "americas"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+       "url": "http://www.africanews.com/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "How did a far-right party breach the German ‘firewall’? | Explained",
+       "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets frame the event as a historical milestone regarding Germany's first far-right state government since World War Two, noting related protests in Berlin.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Germany’s AfD bids for first far-right state government since World War Two",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-08-germanys-afd-bids-for-first-far-right-state-government-since-world-war-two/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+       "url": "http://www.africanews.com/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets focus on the rise of resistance and mobilization among immigrants, churches, and others against the new far-right state leader.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+       "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "A far-right party will lead a German state for the first time since the Nazi era",
+       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets emphasize the defeat of the national government and chancellor, alongside questions regarding how the far-right breached political firewalls.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Far-right party will lead German State for first time since Nazi era",
+       "url": "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Who makes up Germany's first far-right state government?",
+       "url": "https://www.straitstimes.com/world/europe/who-makes-up-germanys-first-far-right-state-government",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "How did a far-right party breach the German ‘firewall’? | Explained",
+       "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Outlets highlight policy clashes between the national leadership and the far-right state premier regarding Ukraine.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Germany’s Merz and far-right state premier clash over Ukraine",
+       "url": "https://www.rapporteur.com/news/germanys-merz-and-far-right-state-premier-clash-over-ukraine/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets focus on the historical context of World War II, the defeat of the Nazis in 1945, and concerns over challenges to Holocaust remembrance culture.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Far-right AfD takes aim at how Germany remembers the Holocaust",
+       "url": "https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Far-right AfD takes aim at Germany's Holocaust remembrance culture",
+       "url": "https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+       "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets report straightforwardly on the swearing-in of the country's first far-right state government since World War II.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Germany swears in its 1st far-right state govt since World War II",
+       "url": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "DW",
+    "Daily Maverick",
+    "Daily Sabah",
+    "Euractiv",
+    "NPR World",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Germany’s AfD bids for first far-right state government since World War Two",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-08-germanys-afd-bids-for-first-far-right-state-government-since-world-war-two/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Far-right party will lead German State for first time since Nazi era",
+     "url": "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Germany’s Merz and far-right state premier clash over Ukraine",
+     "url": "https://www.rapporteur.com/news/germanys-merz-and-far-right-state-premier-clash-over-ukraine/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "DW",
+     "title": "Far-right AfD takes aim at how Germany remembers the Holocaust",
+     "url": "https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Germany swears in its 1st far-right state govt since World War II",
+     "url": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
+     "region": "mena"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+     "url": "http://www.africanews.com/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "A far-right party will lead a German state for the first time since the Nazi era",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Who makes up Germany's first far-right state government?",
+     "url": "https://www.straitstimes.com/world/europe/who-makes-up-germanys-first-far-right-state-government",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Far-right AfD takes aim at Germany's Holocaust remembrance culture",
+     "url": "https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "How did a far-right party breach the German ‘firewall’? | Explained",
+     "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+     "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Houthi Attack Damages Riyadh Skyscraper and Triggers Coalition Strikes",
+   "summary": "A projectile attack by Yemen-based, Iran-backed Houthi rebels struck a skyscraper in Riyadh, injuring at least 13 people following prior evacuation warnings. The incident led to retaliatory Saudi-led coalition strikes in Yemen, with reports of casualties varying between eight and nine deaths. The lines differ on the exact timing of the events, citing various days of the week.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "A skyscraper in Riyadh was hit in an attack claimed by the Houthis, resulting in at least 13 injuries.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-09-saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+       "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+       "region": "americas"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+       "region": "americas"
+      },
+      {
+       "outlet": "DW",
+       "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+       "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The Houthis issued prior warnings or evacuation notices regarding the targeted building.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+       "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Projectile hits Kingdom Tower in Riyadh after Houthi warning",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh",
+       "region": "mena"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Saudi-led coalition air strikes in Yemen followed the skyscraper attack, resulting in reported deaths.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+       "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper",
+       "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets emphasize the damage to the landmark tower and the subsequent Saudi coalition strikes in Yemen.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-09-saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+       "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets frame the event around the Houthi rebel strike on the capital skyscraper and its context within the wider conflict.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+       "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets focus on the specific buildings targeted and the casualties resulting from the subsequent coalition strikes in Yemen.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+       "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
+       "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper",
+       "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets highlight the prior warnings and evacuation notices issued by the Houthis before the projectile hit.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Projectile hits Kingdom Tower in Riyadh after Houthi warning",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets report on the structural target, injuries, and the chronology of the Houthi warnings and attacks.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+       "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Maverick",
+    "Dawn (Pakistan)",
+    "Middle East Eye",
+    "NPR World",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-09-saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+     "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+     "region": "mena"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+     "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Projectile hits Kingdom Tower in Riyadh after Houthi warning",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper",
+     "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Russian President Putin Holds Year-End Press Conference Amid Conflict",
+   "summary": "Russian President Vladimir Putin held a marathon year-end news conference and call-in show, declining to provide a timeline for the end of the conflict in Ukraine while boasting about Russia's nuclear arsenal and battlefield position. Meanwhile, U.S. President Donald Trump announced that Russia and Ukraine agreed to two holiday ceasefires and a prisoner exchange.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Russian President Vladimir Putin held his marathon year-end news conference and call-in show on Thursday.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Putin refuses to give timeline for end of Ukraine invasion",
+       "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "As It Happened: Putin Holds Year-End Press Conference and Call-In Show",
+       "url": "https://www.themoscowtimes.com/2026/12/10/as-it-happened-putin-holds-year-end-press-conference-and-call-in-show-a812494",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Putin holds annual year-end news conference amid Ukraine conflict",
+       "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
+       "region": "global"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Putin Holds Year-End Press Conference and Call-In Show: Follow Live",
+       "url": "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+       "url": "https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Putin declined to provide a timeline for the end of the war in Ukraine.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Putin refuses to give timeline for end of Ukraine invasion",
+       "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+       "url": "https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Putin stated that Russia has more battlefield nuclear weapons than NATO and vowed to bolster defenses in Kaliningrad.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Putin refuses to give timeline for end of Ukraine invasion",
+       "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Putin boasts about Russia’s position in Ukraine and nuclear arsenal",
+       "url": "https://www.straitstimes.com/world/europe/putin-says-russia-will-strengthen-economic-and-military-resilience-of-kaliningrad-exclave",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Putin asserted that Russian forces are making gains and claimed it is inevitable they will take the remaining parts of Donetsk.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+       "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Putin boasts about Russia’s position in Ukraine and nuclear arsenal",
+       "url": "https://www.straitstimes.com/world/europe/putin-says-russia-will-strengthen-economic-and-military-resilience-of-kaliningrad-exclave",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+       "url": "https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "U.S. President Donald Trump stated that Putin agreed to two holiday ceasefires with Ukraine, which Ukraine backed.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+       "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Trump announced an agreement to exchange 3,404 prisoners.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+       "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets from this region emphasize Putin's refusal to set a timeline for the war, alongside hawkish warnings regarding nuclear assets and defenses [0].",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Putin refuses to give timeline for end of Ukraine invasion",
+       "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets from this region emphasize Putin boasting about his nuclear arsenal and military position despite economic tolls [1].",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from this region highlight Putin's claims of battlefield gains, his nuclear stockpile relative to NATO, and U.S.-mediated holiday ceasefires and prisoner exchanges [2, 5, 8, 11].",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+       "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Putin boasts about Russia’s position in Ukraine and nuclear arsenal",
+       "url": "https://www.straitstimes.com/world/europe/putin-says-russia-will-strengthen-economic-and-military-resilience-of-kaliningrad-exclave",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+       "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Outlets from this region focus on live-blogging the marathon press conference, noting the lack of a timeline and Putin's objective to seize Donetsk [3, 6, 9].",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "As It Happened: Putin Holds Year-End Press Conference and Call-In Show",
+       "url": "https://www.themoscowtimes.com/2026/12/10/as-it-happened-putin-holds-year-end-press-conference-and-call-in-show-a812494",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Putin Holds Year-End Press Conference and Call-In Show: Follow Live",
+       "url": "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+       "url": "https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets from this region cover the annual format of the conference alongside developments regarding holiday ceasefires and a car bomb incident in Kyiv [4, 7, 10].",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Putin holds annual year-end news conference amid Ukraine conflict",
+       "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "DW",
+    "Euractiv",
+    "France 24",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Putin refuses to give timeline for end of Ukraine invasion",
+     "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+     "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "As It Happened: Putin Holds Year-End Press Conference and Call-In Show",
+     "url": "https://www.themoscowtimes.com/2026/12/10/as-it-happened-putin-holds-year-end-press-conference-and-call-in-show-a812494",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Putin holds annual year-end news conference amid Ukraine conflict",
+     "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Putin boasts about Russia’s position in Ukraine and nuclear arsenal",
+     "url": "https://www.straitstimes.com/world/europe/putin-says-russia-will-strengthen-economic-and-military-resilience-of-kaliningrad-exclave",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Putin Holds Year-End Press Conference and Call-In Show: Follow Live",
+     "url": "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "DW",
+     "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+     "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+     "url": "https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Four Killed in Central Kyiv Car Explosion During Russian Attacks",
+   "summary": "A car explosion in central Kyiv on Friday killed four people, including a Ukrainian general according to sources, while separate Russian strikes hit multiple Ukrainian regions. While police and the mayor reported the incident occurred during attacks and is under investigation, some outlets noted authorities classified it as a terrorist attack. Reports also mentioned simultaneous Russian strikes resulting in casualties in other regions.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Four people were killed in a car explosion in central Kyiv on Friday.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Ukraine: Four killed in car explosion in central Kyiv",
+       "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+       "region": "africa"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Car explosion kills 4 in central Kyiv",
+       "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+       "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "A Ukrainian general was among those killed in the car bombing.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Car Blast in Kyiv Kills Ukrainian General",
+       "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kyiv car bomb kills general as Russian strikes kill 25 in Zaporizhzhia",
+       "url": "https://www.dailysabah.com/world/europe/kyiv-car-bomb-kills-general-as-russian-strikes-kill-25-in-zaporizhzhia",
+       "region": "mena"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
+       "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+       "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "The incident occurred during Russian air attacks or strikes on Ukraine.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Ukraine: Four killed in car explosion in central Kyiv",
+       "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Car Blast in Kyiv Kills Ukrainian General",
+       "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Ukrainian authorities are investigating the circumstances, with some classifying it as a terrorist attack and Ukraine blaming Russia.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Ukraine: Four killed in car explosion in central Kyiv",
+       "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+       "region": "africa"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Car explosion kills 4 in central Kyiv",
+       "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Car Blast in Kyiv Kills Ukrainian General",
+       "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kyiv car bomb kills general as Russian strikes kill 25 in Zaporizhzhia",
+       "url": "https://www.dailysabah.com/world/europe/kyiv-car-bomb-kills-general-as-russian-strikes-kill-25-in-zaporizhzhia",
+       "region": "mena"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+       "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "African media reports the four deaths from the car explosion in central Kyiv and notes that investigators have not yet established a connection to the ongoing Russian air attack.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Ukraine: Four killed in car explosion in central Kyiv",
+       "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-Pacific coverage focuses on the four deaths from the central Kyiv car explosion, stating that the circumstances are still being established by police and the mayor.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Car explosion kills 4 in central Kyiv",
+       "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "European outlets emphasize that a Ukrainian general and military chiefs were among the dead, noting that authorities classified the blast as a terrorist attack and connecting it to concurrent Russian strikes.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Car Blast in Kyiv Kills Ukrainian General",
+       "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
+       "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+       "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global public outlets report on the four deaths from the Kyiv car explosion while simultaneously covering broader Russian missile and drone strikes across multiple Ukrainian regions.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+       "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Middle Eastern coverage details the death of a Ukrainian general in what it describes as a rare targeted car bomb attack on senior officials, noting Ukraine blamed Russia.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kyiv car bomb kills general as Russian strikes kill 25 in Zaporizhzhia",
+       "url": "https://www.dailysabah.com/world/europe/kyiv-car-bomb-kills-general-as-russian-strikes-kill-25-in-zaporizhzhia",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "BBC World",
+    "Daily Sabah",
+    "France 24",
+    "Kyiv Independent",
+    "Politico Europe",
+    "South China Morning Post",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Ukraine: Four killed in car explosion in central Kyiv",
+     "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+     "region": "africa"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Car explosion kills 4 in central Kyiv",
+     "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Car Blast in Kyiv Kills Ukrainian General",
+     "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+     "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Kyiv car bomb kills general as Russian strikes kill 25 in Zaporizhzhia",
+     "url": "https://www.dailysabah.com/world/europe/kyiv-car-bomb-kills-general-as-russian-strikes-kill-25-in-zaporizhzhia",
+     "region": "mena"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
+     "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Politico Europe",
+     "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+     "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "region": "europe_eurasia"
+    }
+   ]
+  },
+  {
+   "headline": "Gadi Eisenkot Becomes Israel's New Prime Minister",
+   "summary": "Gadi Eisenkot has formed a government, becoming Israel's new prime minister and ousting long-serving leader Benjamin Netanyahu. The 66-year-old former military chief and son of Moroccan-Jewish immigrants faces parliamentary processes and coalition hurdles. International leaders have offered congratulations as Eisenkot begins his term and makes initial appointments.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Gadi Eisenkot has become Israel's new prime minister, ousting Benjamin Netanyahu.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israel's Eisenkot enters prime minister's office",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-enters-prime-ministers-office",
+       "region": "mena"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+       "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot is 66 years old and the son of Moroccan-Jewish immigrants.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Eisenkot could become Israel's first prime minister of non-European descent",
+       "url": "http://www.africanews.com/2026/12/10/eisenkot-could-become-israels-first-prime-minister-of-non-european-descent/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
+       "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
+       "region": "africa"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+       "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot is a former IDF chief and leader of the Yashar party.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+       "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Indian Prime Minister Narendra Modi and UK Prime Minister Andy Burnham congratulated Eisenkot.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+       "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot announced Ron Prosor as the next Israeli ambassador to the United States.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Eisenkot appoints Ron Prosor Israel's next ambassador to US",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-appoints-ron-prosor-israels-next-ambassador-us",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Africanews highlights Eisenkot's potential or actual historic status as Israel's first prime minister of Middle Eastern or North African descent.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Eisenkot could become Israel's first prime minister of non-European descent",
+       "url": "http://www.africanews.com/2026/12/10/eisenkot-could-become-israels-first-prime-minister-of-non-european-descent/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
+       "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "NPR reports on Eisenkot securing support to form a coalition government and oust Benjamin Netanyahu.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The Hindu focuses on bilateral relations and congratulatory messages from international counterparts.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+       "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+       "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global public outlets detail the political hurdles, swearing-in details, and background of the new prime minister.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+       "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+       "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Middle East Eye covers Eisenkot entering the prime minister's office, foreign congratulations, and ambassador appointments.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israel's Eisenkot enters prime minister's office",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-enters-prime-ministers-office",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Eisenkot appoints Ron Prosor Israel's next ambassador to US",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-appoints-ron-prosor-israels-next-ambassador-us",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "BBC World",
+    "DW",
+    "Middle East Eye",
+    "NPR World",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Eisenkot could become Israel's first prime minister of non-European descent",
+     "url": "http://www.africanews.com/2026/12/10/eisenkot-could-become-israels-first-prime-minister-of-non-european-descent/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+     "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Israel's Eisenkot enters prime minister's office",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-enters-prime-ministers-office",
+     "region": "mena"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
+     "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+     "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+     "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel",
+     "region": "mena"
+    },
+    {
+     "outlet": "DW",
+     "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+     "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Eisenkot appoints Ron Prosor Israel's next ambassador to US",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-appoints-ron-prosor-israels-next-ambassador-us",
+     "region": "mena"
+    }
+   ]
+  },
+  {
+   "headline": "Catalan Separatist Leader Carles Puigdemont Returns to Spain",
+   "summary": "Catalan separatist leader Carles Puigdemont has returned to Spain after spending nine years in exile in Belgium. Puigdemont fled in 2017 following an unconstitutional independence referendum and an aborted independence bid. Following an amnesty ruling and a Spanish Supreme Court decision in November, he avoided arrest and returned to renew his call for Catalan independence as a right-wing government takes shape in Madrid.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Carles Puigdemont returned to Spain after nine years in exile.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+       "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Catalan separatist Carles Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+       "url": "https://www.straitstimes.com/world/europe/catalan-separatist-puigdemont-heads-back-to-spain-from-belgian-exile-after-amnesty-ruling",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Puigdemont returns to Spain with Catalan independence back on agenda",
+       "url": "https://www.dailysabah.com/world/europe/puigdemont-returns-to-spain-with-catalan-independence-back-on-agenda",
+       "region": "mena"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+       "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+       "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Puigdemont fled to Belgium in 2017 to avoid arrest following an unconstitutional independence referendum.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+       "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+       "region": "americas"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+       "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "An amnesty ruling and a Spanish Supreme Court decision allowed Puigdemont to return and avoid arrest.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Catalan separatist Carles Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+       "url": "https://www.straitstimes.com/world/europe/catalan-separatist-puigdemont-heads-back-to-spain-from-belgian-exile-after-amnesty-ruling",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+       "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+       "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Upon his return, Puigdemont renewed his call for Catalan independence.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Catalan independence leader renews separatism call",
+       "url": "https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+       "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The outlet highlights Puigdemont's 63-year-old age, his status as a former fugitive, and his departure to Belgium following the 2017 referendum.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+       "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The outlet emphasizes Puigdemont's return following an amnesty ruling as he seeks to rebuild the separatist movement amid a changing Madrid government.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Catalan separatist Carles Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+       "url": "https://www.straitstimes.com/world/europe/catalan-separatist-puigdemont-heads-back-to-spain-from-belgian-exile-after-amnesty-ruling",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "The coverage focuses on the renewal of the separatism call and the strong opposition to Catalan independence from Vox and PP leaders.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Catalan independence leader renews separatism call",
+       "url": "https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The outlet highlights that Puigdemont returned on Saturday to put Catalan independence back on the agenda after the 2017 failed bid.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Puigdemont returns to Spain with Catalan independence back on agenda",
+       "url": "https://www.dailysabah.com/world/europe/puigdemont-returns-to-spain-with-catalan-independence-back-on-agenda",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets detail the homecoming anticipation, the legal background involving rebellion charges and amnesty, and questions regarding the future of the independence movement.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+       "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+       "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+       "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "The Return of the Catalan Separatist",
+       "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "Daily Sabah",
+    "Euractiv",
+    "France 24",
+    "NPR World",
+    "Straits Times (World)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Catalan separatist Carles Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+     "url": "https://www.straitstimes.com/world/europe/catalan-separatist-puigdemont-heads-back-to-spain-from-belgian-exile-after-amnesty-ruling",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Catalan independence leader renews separatism call",
+     "url": "https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+     "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Puigdemont returns to Spain with Catalan independence back on agenda",
+     "url": "https://www.dailysabah.com/world/europe/puigdemont-returns-to-spain-with-catalan-independence-back-on-agenda",
+     "region": "mena"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+     "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+     "region": "global"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+     "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "France 24",
+     "title": "The Return of the Catalan Separatist",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "UK Sets May 2027 Social Media Ban for Under-16s",
+   "summary": "The British government has announced that children under 16 will be banned from accessing social media starting May 26, 2027. Affected platforms will be required to implement highly effective age checks to prevent use by under-16s. Non-compliant platforms face fines of up to 10 percent of qualifying global revenue. The rules apply to platforms such as YouTube, TikTok, Instagram, Facebook, X, Snapchat, and Reddit, while excluding gaming, ecommerce, and music streaming.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "The UK government laid regulations in Parliament to raise the minimum age for social media accounts to 16, taking effect on May 26, 2027.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "UK raises minimum age for social media to 16 from May 2027",
+       "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "UK social media ban for under-16s to begin in May 2027",
+       "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "UK under-16 social media ban kicks in from May 2027",
+       "url": "https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+       "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Platforms in scope must use highly effective age checks to prevent under-16s from accessing them.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "UK raises minimum age for social media to 16 from May 2027",
+       "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "fact": "Non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "UK to enforce under-16 social media ban from May 2027",
+       "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The ban covers platforms including YouTube, X, Facebook, Instagram, Snapchat, TikTok, and Reddit, but excludes gaming, ecommerce, and music streaming.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "UK social media ban for under-16s to begin in May 2027",
+       "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "UK under-16 social media ban kicks in from May 2027",
+       "url": "https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Britain’s social media ban for under-16s set for May 2027",
+       "url": "https://www.straitstimes.com/world/europe/britains-social-media-ban-for-under-16s-set-for-may-2027",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Outlets disagree on whether the government announcement was made on Monday or Tuesday.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "UK raises minimum age for social media to 16 from May 2027",
+       "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "UK social media ban for under-16s to begin in May 2027",
+       "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+       "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from the region frame the policy as part of a global trend where a growing number of countries are moving to curb young people's access to social media platforms.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "UK social media ban for under-16s to begin in May 2027",
+       "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets emphasize the sweeping nature of the ban, upcoming start dates, potential financial penalties for non-compliance, and comparisons to restrictions in other countries.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+       "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "UK to enforce under-16 social media ban from May 2027",
+       "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "UK youth social media ban set to start in May",
+       "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Has Australia's under-16s social media ban worked, one year on?",
+       "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The Americas outlet highlights the regulatory action taken in Parliament and the requirement for highly-effective age checks.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "UK raises minimum age for social media to 16 from May 2027",
+       "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "The European outlet focuses on the specific types of platforms covered by the rules while noting exclusions for gaming, ecommerce, and music streaming.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "UK under-16 social media ban kicks in from May 2027",
+       "url": "https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/",
+       "region": "europe_eurasia"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Euractiv",
+    "France 24",
+    "MercoPress",
+    "South China Morning Post",
+    "Straits Times (World)"
+   ],
+   "all_links": [
+    {
+     "outlet": "MercoPress",
+     "title": "UK raises minimum age for social media to 16 from May 2027",
+     "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "UK social media ban for under-16s to begin in May 2027",
+     "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "UK under-16 social media ban kicks in from May 2027",
+     "url": "https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Britain’s social media ban for under-16s set for May 2027",
+     "url": "https://www.straitstimes.com/world/europe/britains-social-media-ban-for-under-16s-set-for-may-2027",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "UK to enforce under-16 social media ban from May 2027",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "DW",
+     "title": "UK youth social media ban set to start in May",
+     "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Has Australia's under-16s social media ban worked, one year on?",
+     "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Israeli Strikes in Gaza Kill Multiple People, Doctors Deliver Surviving Infant",
+   "summary": "Recent Israeli airstrikes in Gaza have resulted in multiple fatalities, including children, teenagers, and Hamas military figures. Amid the casualties, medical personnel successfully delivered a surviving infant via emergency C-section from a mother killed in a strike. Reports vary on overall death tolls and political developments, such as peace plan efforts and changes in Israeli leadership.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "An Israeli strike killed a Hamas military chief and multiple other Palestinians in Gaza.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israeli strike kills Hamas military chief in Gaza",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+       "region": "americas"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+       "url": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Doctors in Gaza delivered a baby via emergency C-section from a mother killed in an Israeli strike.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+       "url": "https://www.thehindu.com/news/international/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say/article71808630.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+       "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+       "region": "global"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Gaza doctors deliver baby from mother killed in Israeli strike, report says",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-doctors-deliver-baby-mother-killed-israeli-strike-report-says",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Gazan baby born orphaned after Israeli strike kills pregnant mother",
+       "url": "https://www.dailysabah.com/world/mid-east/gazan-baby-born-orphaned-after-israeli-strike-kills-pregnant-mother",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Various Israeli strikes killed additional individuals, including children, teenagers, and displaced people in tents.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+       "url": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
+       "url": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Palestinian killed, several others injured in Israeli strike on Gaza",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-several-others-injured-israeli-strike-gaza",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israeli drone strike on tents sheltering people displaced in Gaza kills two",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israel-strike-tents-sheltering-gaza-displaced-people-rises",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Outlets differ on total casualty figures and political context, such as the Trump administration's Board of Peace and Israel's new prime minister.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israeli strike kills Hamas military chief in Gaza",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+       "region": "americas"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+       "url": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+       "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Focuses on high-level diplomatic efforts involving the Trump administration's peace plan and a documentary by filmmakers regarding the normalization of civilian casualties.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Israeli strike kills Hamas military chief in Gaza",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Emphasizes the human interest angle of the infant delivered by C-section and reported civilian death tolls from Gaza.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+       "url": "https://www.thehindu.com/news/international/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say/article71808630.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Reports on the emergency C-section rescue of the baby while noting broader contexts like cautious optimism surrounding Israel's new prime minister or varied casualty numbers.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+       "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Highlights specific casualty figures, residential and tent strikes targeting displaced persons, and the details of targeted Hamas members and orphaned infants.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+       "url": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
+       "url": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Palestinian killed, several others injured in Israeli strike on Gaza",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-several-others-injured-israeli-strike-gaza",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Israeli drone strike on tents sheltering people displaced in Gaza kills two",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israel-strike-tents-sheltering-gaza-displaced-people-rises",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Gaza doctors deliver baby from mother killed in Israeli strike, report says",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-doctors-deliver-baby-mother-killed-israeli-strike-report-says",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Gazan baby born orphaned after Israeli strike kills pregnant mother",
+       "url": "https://www.dailysabah.com/world/mid-east/gazan-baby-born-orphaned-after-israeli-strike-kills-pregnant-mother",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "Daily Sabah",
+    "France 24",
+    "Middle East Eye",
+    "NPR World",
+    "South China Morning Post",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+     "url": "https://www.thehindu.com/news/international/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say/article71808630.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+     "url": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+     "region": "mena"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+     "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
+     "url": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
+     "region": "mena"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Palestinian killed, several others injured in Israeli strike on Gaza",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-several-others-injured-israeli-strike-gaza",
+     "region": "mena"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Israeli drone strike on tents sheltering people displaced in Gaza kills two",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israel-strike-tents-sheltering-gaza-displaced-people-rises",
+     "region": "mena"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Gaza doctors deliver baby from mother killed in Israeli strike, report says",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-doctors-deliver-baby-mother-killed-israeli-strike-report-says",
+     "region": "mena"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Gazan baby born orphaned after Israeli strike kills pregnant mother",
+     "url": "https://www.dailysabah.com/world/mid-east/gazan-baby-born-orphaned-after-israeli-strike-kills-pregnant-mother",
+     "region": "mena"
+    }
+   ]
+  },
+  {
+   "headline": "Potential US Government Shutdown Threatens Ukraine Aid and Troop Deployments",
+   "summary": "The US Department of Defense has drafted an order, or President Donald Trump has threatened, to suspend Ukraine aid and withdraw troops from Europe and other regions if a government shutdown occurs. Outlets report differing deadlines for avoiding a shutdown, including Friday, December 11, and December 12. The potential cuts are described as a pressure tactic amid ongoing budget disagreements between Republicans and Democrats.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "The Pentagon has drafted an order to suspend aid to Ukraine and withdraw troops from Europe if the government shuts down.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
+       "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "President Donald Trump threatened to halt Ukraine aid and pull US troops overseas or from Asia and Europe.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+       "url": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+       "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+       "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+       "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Reports mention differing dates and deadlines regarding the government shutdown, including Friday, December 11, and December 12.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
+       "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+       "url": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+       "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "DW",
+       "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+       "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Republicans and Democrats remain at odds over a government spending plan.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+       "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The americas outlet frames the story around internal Pentagon actions, reporting that the Department of Defense has drafted orders regarding troop withdrawals and aid suspensions [0].",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
+       "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The asia_pacific outlet frames the report around a direct threat from Trump regarding troop and aid cuts linked to a specific spending measure deadline [1].",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+       "url": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "The europe_eurasia outlet attributes the warning directly to Trump regarding halting aid and withdrawing overseas troops ahead of a funding deadline [2].",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+       "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets frame the situation as a threat by Trump or a Pentagon preparation to pull troops and cut aid to pressure lawmakers into reaching a budget agreement before the deadline [3, 4, 5].",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+       "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+       "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global"
+   ],
+   "outlets": [
+    "BBC World",
+    "DW",
+    "France 24",
+    "Kyiv Independent",
+    "MercoPress",
+    "Straits Times (World)"
+   ],
+   "all_links": [
+    {
+     "outlet": "MercoPress",
+     "title": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
+     "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+     "url": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+     "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+     "region": "global"
+    },
+    {
+     "outlet": "DW",
+     "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+     "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Israeli Parliament to Vote on Government Led by Gadi Eisenkot",
+   "summary": "The Israeli parliament is set to hold a confidence vote on a new government led by opposition figure Gadi Eisenkot, which could unseat long-serving Prime Minister Benjamin Netanyahu. Eisenkot finalized a deal with an ultra-Orthodox party to support his new minority coalition. Meanwhile, Netanyahu called for protests against the move, leading to demonstrations and rallies by supporters and opponents of both leaders.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Gadi Eisenkot is seeking to form a new government to replace Prime Minister Benjamin Netanyahu.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel",
+       "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+       "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+       "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Knesset to vote on Eisenkot govt that will likely end Netanyahu era",
+       "url": "https://www.dailysabah.com/world/mid-east/knesset-to-vote-on-eisenkot-govt-that-will-likely-end-netanyahu-era",
+       "region": "mena"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+       "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Eisenkot finalized a deal with an ultra-Orthodox party to bolster his coalition.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel",
+       "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+       "url": "https://www.middleeasteye.net/news/ben-gvir-vows-protests-steroids-eisenkot-nears-netanyahu-ouster",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Benjamin Netanyahu called for protests against the new government.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel",
+       "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Netanyahu calls for anti-Eisenkot protest outside Knesset on Wednesday",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-calls-anti-eisenkot-protest-outside-knesset-wednesday",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Rallies and demonstrations were held by supporters of both Eisenkot and Netanyahu.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+       "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Israelis hold rallies for and against Eisenkot’s new government",
+       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets frame the event as a pivotal moment marking the potential end of Netanyahu's long tenure through an upcoming parliamentary vote on a new coalition.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel",
+       "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign",
+       "url": "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+       "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets focus on the mechanics of the transition of power, the expected parliamentary vote, and subsequent public demonstrations and clashes.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+       "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+       "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+       "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Israelis hold rallies for and against Eisenkot’s new government",
+       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets emphasize the political maneuvers surrounding the coalition deal, opposition warnings, and Netanyahu's call for protests.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Netanyahu calls for anti-Eisenkot protest outside Knesset on Wednesday",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-calls-anti-eisenkot-protest-outside-knesset-wednesday",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Knesset to vote on Eisenkot govt that will likely end Netanyahu era",
+       "url": "https://www.dailysabah.com/world/mid-east/knesset-to-vote-on-eisenkot-govt-that-will-likely-end-netanyahu-era",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+       "url": "https://www.middleeasteye.net/news/ben-gvir-vows-protests-steroids-eisenkot-nears-netanyahu-ouster",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "Daily Sabah",
+    "Dawn (Pakistan)",
+    "France 24",
+    "Middle East Eye",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel",
+     "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+     "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Netanyahu calls for anti-Eisenkot protest outside Knesset on Wednesday",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-calls-anti-eisenkot-protest-outside-knesset-wednesday",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign",
+     "url": "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Knesset to vote on Eisenkot govt that will likely end Netanyahu era",
+     "url": "https://www.dailysabah.com/world/mid-east/knesset-to-vote-on-eisenkot-govt-that-will-likely-end-netanyahu-era",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+     "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+     "url": "https://www.middleeasteye.net/news/ben-gvir-vows-protests-steroids-eisenkot-nears-netanyahu-ouster",
+     "region": "mena"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+     "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israelis hold rallies for and against Eisenkot’s new government",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+     "region": "mena"
+    }
+   ]
+  }
+ ],
+ "errors": []
+}

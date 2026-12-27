@@ -1,0 +1,3293 @@
+{
+ "week": "2026-W52",
+ "period_start": "2026-12-21",
+ "period_end": "2026-12-27",
+ "generated_at": "2026-12-27T16:48:46.990604+00:00",
+ "model": "gemini-3.5-flash-lite",
+ "items_analyzed": 2738,
+ "stories": [
+  {
+   "headline": "US and China Agree to Six-Month Trade Truce Extension",
+   "summary": "The United States and China have agreed to extend their trade truce by six months, maintaining low tariff rates and easing export restrictions until July 10, 2027. The agreement follows a meeting between US President Donald Trump and Chinese leader Xi Jinping. However, tensions persist as the US considers new restrictions on advanced artificial intelligence chips and Beijing weighs potential retaliatory measures, including possible rare earth export curbs.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "The US and China agreed to a six-month extension of their trade truce.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+       "region": "africa"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "U.S. and China agree to extend their trade truce for 6 months",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "China and US agree to extend trade truce by six months",
+       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US, China agree to extend trade truce for six months until July 10",
+       "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US and China extend trade truce by six months, freezing tariffs until July",
+       "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+       "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "US, China extend trade truce by six months amid AI chip tensions",
+       "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "US, China agree to extend trade truce for six months despite chip tensions",
+       "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "US and China agree to extend trade truce by six months",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S., China agree to extend their trade truce for 6 months until July",
+       "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The extended truce lasts until July 10, 2027.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "US and China extend trade truce by 6 months, Trump administration says",
+       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US, China agree to extend trade truce for six months until July 10",
+       "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+       "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S., China agree to extend their trade truce for 6 months until July",
+       "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The agreement follows a meeting between US President Donald Trump and Chinese leader Xi Jinping.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Tensions remain over potential US restrictions on advanced AI chips and possible Chinese retaliation or rare earth curbs.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "US, China extend trade truce by six months amid AI chip tensions",
+       "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "US, China agree to extend trade truce for six months despite chip tensions",
+       "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "US and China agree to extend trade truce by six months",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets highlight the temporary nature of the agreement, framing it as a brief reprieve while noting that potential US chip restrictions and Beijing's consideration of rare earth export curbs threaten future stability.",
+     "sources": [
+      {
+       "outlet": "Daily Maverick",
+       "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "China and US agree to extend trade truce by six months",
+       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The public outlet frames the extension around the maintenance of low tariff rates and the easing of export restrictions on critical elements used in manufacturing.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "U.S. and China agree to extend their trade truce for 6 months",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets emphasize the timeline until July 2027, the announcement details from officials and President Trump following his meeting with Xi Jinping, and ongoing friction regarding chip tensions and potential retaliation.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US, China agree to extend trade truce for six months until July 10",
+       "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+       "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Dawn (Pakistan)",
+       "title": "US, China agree to extend trade truce for six months despite chip tensions",
+       "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S., China agree to extend their trade truce for 6 months until July",
+       "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "International outlets frame the move as an effort to freeze tariffs and avert escalation between the world's two largest economies, while noting that the agreement remains fragile due to ongoing AI chip tensions.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "US and China extend trade truce by 6 months, Trump administration says",
+       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US and China extend trade truce by six months, freezing tariffs until July",
+       "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "US, China extend trade truce by six months amid AI chip tensions",
+       "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "US and China agree to extend trade truce by six months",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Maverick",
+    "Dawn (Pakistan)",
+    "France 24",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "Daily Maverick",
+     "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "China and US agree to extend trade truce by six months",
+     "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+     "region": "africa"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "US, China agree to extend trade truce for six months until July 10",
+     "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "US, China extend trade truce by six months amid AI chip tensions",
+     "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Dawn (Pakistan)",
+     "title": "US, China agree to extend trade truce for six months despite chip tensions",
+     "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Hezbollah Protests and Unrest Escalate in Beirut",
+   "summary": "Thousands of Hezbollah supporters staged mass anti-government demonstrations in Beirut amid a escalating power struggle over government efforts to disarm the group. Protesters blocked roads leading to the city's airport. Reports regarding casualties vary, with health ministry officials citing one person killed and several wounded by gunfire, while other reports mention two killed.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Thousands of Hezbollah supporters held anti-government protests in Beirut.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+       "region": "americas"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 killed as Hezbollah stages massive anti-govt rally in Beirut",
+       "url": "https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut",
+       "region": "mena"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The protests are tied to a stand-off and government efforts to disarm Hezbollah.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+       "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+       "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Supporters blocked roads leading to Beirut's airport.",
+     "sources": [
+      {
+       "outlet": "Middle East Eye",
+       "title": "Hezbollah supporters block Beirut airport roads as protests resume",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume",
+       "region": "mena"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+       "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+       "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Hezbollah supporters block Beirut airport road as protests resume",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Reports on casualties differ, with sources citing one death and several injuries, or two deaths.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+       "url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+       "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 killed as Hezbollah stages massive anti-govt rally in Beirut",
+       "url": "https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut",
+       "region": "mena"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Focuses on the scale of the protest and the intensifying power struggle between Hezbollah and the government.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Emphasizes the deadly shooting incidents following the rallies alongside the disruption of airport access and governmental refusal to reverse decisions.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+       "url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+       "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+       "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+       "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Highlights the scale of the demonstrations, the stand-off regarding disarmament, and airport disruptions.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+       "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Hezbollah supporters block Beirut airport road as protests resume",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Details specific casualty figures, the location of the rallies outside government headquarters, and the blocking of airport roads.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "2 killed as Hezbollah stages massive anti-govt rally in Beirut",
+       "url": "https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut",
+       "region": "mena"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "title": "Hezbollah supporters block Beirut airport roads as protests resume",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "Middle East Eye",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "2 killed as Hezbollah stages massive anti-govt rally in Beirut",
+     "url": "https://www.dailysabah.com/world/mid-east/2-killed-as-hezbollah-stages-massive-anti-govt-rally-in-beirut",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "title": "Hezbollah supporters block Beirut airport roads as protests resume",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hezbollah supporters block Beirut airport road as protests resume",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Russia and Ukraine Trade Blame as Holiday Ceasefire Begins and Expires",
+   "summary": "A U.S.-brokered 48-hour Christmas ceasefire between Russia and Ukraine took effect following heavy missile and drone strikes that killed multiple people and targeted bridges and cities. While cities were largely spared air strikes during the pause, both sides traded accusations of battlefield violations. The truce expired, with additional temporary pauses planned for New Year's and Orthodox Christmas as Ukraine and Europe pressed for a longer extension.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A U.S.-brokered 48-hour Christmas ceasefire began at 11:01 p.m. Wednesday and expired at 9:01 p.m. GMT Friday.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ukraine, Europe press for extension as truce with Russia holds",
+       "url": "https://www.dailysabah.com/world/europe/ukraine-europe-press-for-extension-as-truce-with-russia-holds",
+       "region": "mena"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+       "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Russia-Ukraine Christmas cease-fire ends",
+       "url": "https://www.dailysabah.com/world/europe/russia-ukraine-christmas-cease-fire-ends",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Prior to the truce, Russian missile and drone barrages killed people in locations including Kyiv and Zaporizhzhia.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+       "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Russia reported intercepting hundreds of Ukrainian drones overnight across multiple regions and annexed Crimea.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+       "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Russia and Ukraine accused each other of violating the ceasefire.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kyiv, Moscow trade blame as Christmas truce begins on shaky ground",
+       "url": "https://www.dailysabah.com/world/europe/kyiv-moscow-trade-blame-as-christmas-truce-begins-on-shaky-ground",
+       "region": "mena"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+       "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+       "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Two more temporary holidays truces are scheduled for New Year's and Orthodox Christmas.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+       "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Russia-Ukraine Christmas cease-fire ends",
+       "url": "https://www.dailysabah.com/world/europe/russia-ukraine-christmas-cease-fire-ends",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets emphasize the diplomatic brokerage by the U.S., the schedule of multiple holiday pauses, and mutual accusations of violations between the two nations.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+       "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+       "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Outlets focus heavily on the ongoing mass attacks, air strikes, and drone interceptions occurring immediately before and during the start of the holiday truce.",
+     "sources": [
+      {
+       "outlet": "The Moscow Times",
+       "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+       "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+       "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+       "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets highlight the timing of intense pre-truce strikes on Ukrainian cities alongside the initiation of the ceasefire.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+       "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "Outlets center on the status of the truce holding on shaky ground, trading blame, and calls from Kyiv and Europe for a longer extension.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Ukraine, Europe press for extension as truce with Russia holds",
+       "url": "https://www.dailysabah.com/world/europe/ukraine-europe-press-for-extension-as-truce-with-russia-holds",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kyiv, Moscow trade blame as Christmas truce begins on shaky ground",
+       "url": "https://www.dailysabah.com/world/europe/kyiv-moscow-trade-blame-as-christmas-truce-begins-on-shaky-ground",
+       "region": "mena"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Russia-Ukraine Christmas cease-fire ends",
+       "url": "https://www.dailysabah.com/world/europe/russia-ukraine-christmas-cease-fire-ends",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "Kyiv Independent",
+    "Straits Times (World)",
+    "The Hindu (International)",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Ukraine, Europe press for extension as truce with Russia holds",
+     "url": "https://www.dailysabah.com/world/europe/ukraine-europe-press-for-extension-as-truce-with-russia-holds",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "DW",
+     "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+     "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Kyiv, Moscow trade blame as Christmas truce begins on shaky ground",
+     "url": "https://www.dailysabah.com/world/europe/kyiv-moscow-trade-blame-as-christmas-truce-begins-on-shaky-ground",
+     "region": "mena"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+     "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Russia-Ukraine Christmas cease-fire ends",
+     "url": "https://www.dailysabah.com/world/europe/russia-ukraine-christmas-cease-fire-ends",
+     "region": "mena"
+    }
+   ]
+  },
+  {
+   "headline": "Russian attacks precede Christmas ceasefire in Ukraine",
+   "summary": "Russian strikes killed varying numbers of people across Ukraine hours before a negotiated Christmas ceasefire was set to begin. The truce, scheduled from Wednesday to Friday, is the first of three planned 48-hour ceasefires covering the festive period. Outlets report differing casualty figures from the pre-ceasefire attacks, while officials note subsequent violations and U.S. monitoring of the situation.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Russian attacks occurred hours before a scheduled Christmas ceasefire.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+       "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
+       "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+       "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+       "url": "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+       "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Three 48-hour ceasefires are planned for Christmas, New Year's, and Orthodox Christmas.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+       "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Euractiv",
+       "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
+       "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+       "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+       "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Reported death tolls from the attacks prior to the ceasefire vary across sources, ranging from 2 to at least 20 people.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+       "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+       "url": "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+       "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The U.S. negotiated and launched a monitoring mechanism for the Christmas ceasefire.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+       "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+       "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Subsequent attacks and violations were reported after the ceasefire took effect.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "region": "americas"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+       "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+       "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+       "region": "europe_eurasia"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "NPR highlights that Moscow and Kyiv traded accusations regarding ceasefire violations alongside the initial casualty reports.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asian outlets emphasize high casualty figures and the large scale of Russian missile and drone launches occurring immediately before the truce.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+       "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+       "url": "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+       "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "European and Ukrainian sources focus on official condemnations, U.S. involvement in monitoring, and immediate reported violations of the ceasefire.",
+     "sources": [
+      {
+       "outlet": "Euractiv",
+       "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
+       "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+       "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+       "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+       "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets report on the widespread strikes, mounting tensions, and specific diplomatic incidents such as the summoning of Moscow's ambassador by Canada.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+       "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "europe_eurasia",
+    "global"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "Euractiv",
+    "France 24",
+    "Kyiv Independent",
+    "NPR World",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Euractiv",
+     "title": "Zelenskyy slams Russian attacks hours before Christmas ceasefire",
+     "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+     "region": "global"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+     "url": "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+     "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
+     "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+     "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+     "region": "europe_eurasia"
+    }
+   ]
+  },
+  {
+   "headline": "Security Council recommends Catherine Pollard as interim UN leader",
+   "summary": "The UN Security Council recommended Catherine Pollard as interim UN secretary-general for a two-month period following a deadlock over a permanent successor to António Guterres, whose term ends on December 31. The General Assembly approved the recommendation, making Pollard the first female and first interim leader in decades.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "The UN Security Council recommended Catherine Pollard as interim or caretaker secretary-general.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Security Council picks top official Pollard as interim UN chief",
+       "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+       "region": "africa"
+      },
+      {
+       "outlet": "MercoPress",
+       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+       "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "UN News",
+       "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+       "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+       "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Security Council picks top official Pollard as interim UN chief",
+       "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the UN’s interim chief?",
+       "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "UN Security Council taps first interim secretary-general in 65 years",
+       "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The interim appointment is for a two-month duration.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+       "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "fact": "Outgoing Secretary-General António Guterres's term ends on December 31.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+       "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
+       "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the UN’s interim chief?",
+       "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The General Assembly approved the recommendation.",
+     "sources": [
+      {
+       "outlet": "UN News",
+       "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+       "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "Pollard is from Guyana.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "France 24",
+       "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+       "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the UN’s interim chief?",
+       "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "UN Security Council taps first interim secretary-general in 65 years",
+       "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Pollard becomes the first female UN secretary-general, serving temporarily.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+       "region": "americas"
+      },
+      {
+       "outlet": "DW",
+       "title": "UN Security Council taps first interim secretary-general in 65 years",
+       "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "Outlets emphasize the Security Council's vote and the subsequent swearing-in by the General Assembly following an inability to choose a permanent chief.",
+     "sources": [
+      {
+       "outlet": "Africanews",
+       "title": "Security Council picks top official Pollard as interim UN chief",
+       "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "Outlets highlight Pollard's nationality, the specific two-month duration of the interim role, and her status as the first female UN leader.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+       "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets focus on the UNSC recommendation following a deadlock or inconclusive meetings among permanent members, and examine Pollard's background.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+       "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+       "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
+       "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Who is Catherine Pollard, the UN’s interim chief?",
+       "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets present the caretaker appointment as a historic first interim leader in decades due to an ongoing selection process and lack of a permanent successor.",
+     "sources": [
+      {
+       "outlet": "UN News",
+       "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+       "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+       "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Security Council picks top official Pollard as interim UN chief",
+       "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "UN Security Council taps first interim secretary-general in 65 years",
+       "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Africanews",
+    "DW",
+    "France 24",
+    "MercoPress",
+    "NPR World",
+    "Straits Times (World)",
+    "The Hindu (International)",
+    "UN News"
+   ],
+   "all_links": [
+    {
+     "outlet": "Africanews",
+     "title": "Security Council picks top official Pollard as interim UN chief",
+     "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+     "region": "africa"
+    },
+    {
+     "outlet": "MercoPress",
+     "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+     "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "UN News",
+     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+     "region": "global"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+     "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+     "region": "africa"
+    },
+    {
+     "outlet": "NPR World",
+     "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+     "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Who is Catherine Pollard, the new interim Secretary General of UN",
+     "url": "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Security Council picks top official Pollard as interim UN chief",
+     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Who is Catherine Pollard, the UN’s interim chief?",
+     "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "UN Security Council taps first interim secretary-general in 65 years",
+     "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Kenya Declares End to Ebola Outbreak",
+   "summary": "Kenya's health ministry has declared the country's Ebola outbreak over following 42 consecutive days without new infections and the discharge of the last patient on November 11. The outbreak, which began in October after a traveller arrived from the Democratic Republic of Congo, resulted in nine total cases and two deaths. Meanwhile, the outbreak continues in the Democratic Republic of Congo, and the Africa CDC commended Kenya's response.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Kenya's health ministry declared the Ebola outbreak over after 42 days without new infections.",
+     "sources": [
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+       "url": "https://allafrica.com/stories/202612230139.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kenya declares Ebola outbreak over after 42 days without new cases",
+       "url": "https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases",
+       "region": "mena"
+      },
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Declares End to Ebola Outbreak After 42 Days Without New Cases",
+       "url": "https://allafrica.com/stories/202612230378.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Kenya declared Ebola-free after 42 days with no new infections",
+       "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "The countdown to Ebola-free status began when the last patient was discharged on November 11.",
+     "sources": [
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+       "url": "https://allafrica.com/stories/202612230139.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "Kenya: Ebola outbreak over, says Health Ministry",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Kenya declared Ebola-free after 42 days with no new infections",
+       "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+       "region": "africa"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+       "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Kenya recorded its first-ever or Bundibugyo Ebola case in October from a traveller coming from the Democratic Republic of Congo.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya officially Ebola-free: health ministry",
+       "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+       "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+       "region": "global"
+      },
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response",
+       "url": "https://allafrica.com/stories/202612240181.html",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "The country recorded a total of nine cases and two deaths.",
+     "sources": [
+      {
+       "outlet": "BBC World",
+       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response",
+       "url": "https://allafrica.com/stories/202612240181.html",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "The Africa CDC commended Kenya's response and efforts to interrupt transmission.",
+     "sources": [
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response",
+       "url": "https://allafrica.com/stories/202612240181.html",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "fact": "The Ebola outbreak continues in the Democratic Republic of Congo.",
+     "sources": [
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+       "url": "https://allafrica.com/stories/202612230139.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "DW",
+       "title": "Kenya: Ebola outbreak over, says Health Ministry",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kenya declares Ebola outbreak over after 42 days without new cases",
+       "url": "https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "africa",
+     "region_label": "Africa",
+     "description": "African outlets emphasize the official health ministry declarations, regional timelines such as Nigeria's prior declaration, and commendations from the Africa CDC regarding the containment of the specific Bundibugyo strain.",
+     "sources": [
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+       "url": "https://allafrica.com/stories/202612230139.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Declares End to Ebola Outbreak After 42 Days Without New Cases",
+       "url": "https://allafrica.com/stories/202612230378.html",
+       "region": "africa"
+      },
+      {
+       "outlet": "Africanews",
+       "title": "Kenya declared Ebola-free after 42 days with no new infections",
+       "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+       "region": "africa"
+      },
+      {
+       "outlet": "allAfrica",
+       "title": "Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response",
+       "url": "https://allafrica.com/stories/202612240181.html",
+       "region": "africa"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets focus on the chronological milestone of 42 virus-free days, total case and death figures, and the epidemiological origin linked to the Democratic Republic of Congo.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Kenya: Ebola outbreak over, says Health Ministry",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+       "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The Asia-Pacific outlet reports on the official health ministry status and highlights the country's first-ever recorded case originating from a traveler.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Kenya officially Ebola-free: health ministry",
+       "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The Middle Eastern outlet emphasizes the 42-day threshold without new infections alongside the ongoing spread in the neighboring Democratic Republic of Congo.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Kenya declares Ebola outbreak over after 42 days without new cases",
+       "url": "https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "africa",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Africanews",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "France 24",
+    "The Hindu (International)",
+    "allAfrica"
+   ],
+   "all_links": [
+    {
+     "outlet": "allAfrica",
+     "title": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+     "url": "https://allafrica.com/stories/202612230139.html",
+     "region": "africa"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Kenya officially Ebola-free: health ministry",
+     "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Kenya: Ebola outbreak over, says Health Ministry",
+     "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Kenya declares Ebola outbreak over after 42 days without new cases",
+     "url": "https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases",
+     "region": "mena"
+    },
+    {
+     "outlet": "allAfrica",
+     "title": "Kenya: Kenya Declares End to Ebola Outbreak After 42 Days Without New Cases",
+     "url": "https://allafrica.com/stories/202612230378.html",
+     "region": "africa"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Africanews",
+     "title": "Kenya declared Ebola-free after 42 days with no new infections",
+     "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+     "region": "africa"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+     "region": "global"
+    },
+    {
+     "outlet": "allAfrica",
+     "title": "Kenya: Kenya Ends Ebola Outbreak As Africa CDC Commends Response",
+     "url": "https://allafrica.com/stories/202612240181.html",
+     "region": "africa"
+    }
+   ]
+  },
+  {
+   "headline": "Suicide bombing at funeral in northwestern Pakistan kills dozens",
+   "summary": "A suicide bomber detonated an explosive vest among mourners at a funeral in northwestern Pakistan's Khyber Pakhtunkhwa province [0, 2, 3, 5]. Multiple sources report at least 27 people were killed and around 20 or dozens were wounded [0, 1, 2, 3, 5], while one source mentions at least 19 people killed with the toll possibly rising [6]. Officials describe it as one of the deadliest attacks in the country in recent years [0, 1, 5], occurring as security forces battle intensifying militancy in the border province [2, 3].",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A suicide bomber detonated an explosive vest at a funeral in northwestern Pakistan.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Suspected suicide blast at funeral kills 27 in NW Pakistan",
+       "url": "https://www.dailysabah.com/world/asia-pacific/suspected-suicide-blast-at-funeral-kills-27-in-nw-pakistan",
+       "region": "mena"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The attack occurred in the Khyber Pakhtunkhwa province.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+       "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Reports state at least 27 people were killed, while one report states at least 19 were killed.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Suspected suicide blast at funeral kills 27 in NW Pakistan",
+       "url": "https://www.dailysabah.com/world/asia-pacific/suspected-suicide-blast-at-funeral-kills-27-in-nw-pakistan",
+       "region": "mena"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+       "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Around 20 or dozens of people were wounded in the blast.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Suspected suicide blast at funeral kills 27 in NW Pakistan",
+       "url": "https://www.dailysabah.com/world/asia-pacific/suspected-suicide-blast-at-funeral-kills-27-in-nw-pakistan",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "fact": "Officials note the incident is one of the deadliest attacks in Pakistan in recent years.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Asia-Pacific outlets emphasize the confirmed death toll of at least 27 and specify the timing on Thursday or the specific province where the attack took place.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+       "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets highlight the severity of the attack in relation to recent years, regional militant activity, and note varying or potentially rising casualty figures.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+       "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The Middle Eastern and North African outlet frames the event as a suspected suicide blast in the frontier province.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Suspected suicide blast at funeral kills 27 in NW Pakistan",
+       "url": "https://www.dailysabah.com/world/asia-pacific/suspected-suicide-blast-at-funeral-kills-27-in-nw-pakistan",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The Americas outlet highlights the high casualty count and classifies the incident as one of the deadliest attacks in recent years.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+       "region": "americas"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "France 24",
+    "NPR World",
+    "South China Morning Post",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "region": "americas"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Suspected suicide blast at funeral kills 27 in NW Pakistan",
+     "url": "https://www.dailysabah.com/world/asia-pacific/suspected-suicide-blast-at-funeral-kills-27-in-nw-pakistan",
+     "region": "mena"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+     "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+     "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Poland and Finland Report Suspected Russian Airspace Violations",
+   "summary": "Poland and Finland reported separate suspected Russian airspace breaches [8]. In Poland, the army stated that a Russian drone breached its airspace on Saturday and crashed on its territory, potentially due to Ukrainian electronic warfare [0, 2, 5, 7]. Meanwhile, Finland's Defense Ministry reported a suspected airspace violation by a Russian military aircraft over the Gulf of Finland near Porvoo [1, 3, 6]. These incidents raised concerns regarding the spillover of the war in Ukraine into NATO nations [4, 8].",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A Russian drone breached Polish airspace on Saturday and crashed on its territory.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Poland says Russian drone crashed on its territory",
+       "url": "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Polish army says airspace breached by Russian drone",
+       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Poland says Russian drone crashed on its territory",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone violates Polish airspace before crashing, officials say",
+       "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Polish Army Says Airspace Breached by Russian Drone",
+       "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Polish officials indicated the drone likely entered Polish airspace due to Ukrainian electronic warfare measures.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone violates Polish airspace before crashing, officials say",
+       "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "fact": "Finland investigated a suspected airspace violation by a Russian military aircraft in the Gulf of Finland near Porvoo.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+       "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Finland reports suspected airspace breach by Russian military plane",
+       "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane",
+       "region": "mena"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Suspected Russian plane near Porvoo",
+       "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The incidents raised concerns about the war in Ukraine spilling over into NATO territory.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Poland says Russian drone crashed on its territory",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Poland and Finland report new Russian military airspace violations",
+       "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from this region focus on Poland's report of a crashed Russian drone and frame the incidents as part of rising tensions and broader airspace incursions along NATO's eastern flank.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Poland says Russian drone crashed on its territory",
+       "url": "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Poland says Russian drone crashed on its territory",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "europe_eurasia",
+     "region_label": "Europe & Eurasia",
+     "description": "Outlets from this region provide detailed accounts of both Finnish airspace investigations and Polish operational reports, noting specific locations and potential causes such as electronic warfare.",
+     "sources": [
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+       "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "Kyiv Independent",
+       "title": "Russian drone violates Polish airspace before crashing, officials say",
+       "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+       "region": "europe_eurasia"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "title": "Polish Army Says Airspace Breached by Russian Drone",
+       "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+       "region": "europe_eurasia"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets emphasize the broader security implications for NATO's eastern flank, reporting on both the Polish drone crash and the Finnish airspace incident.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Polish army says airspace breached by Russian drone",
+       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Suspected Russian plane near Porvoo",
+       "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+       "region": "global"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Poland and Finland report new Russian military airspace violations",
+       "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "This outlet focuses directly on Finland's Defense Ministry report regarding a suspected military plane intrusion off the coast of Porvoo.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Finland reports suspected airspace breach by Russian military plane",
+       "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "asia_pacific",
+    "europe_eurasia",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "Daily Sabah",
+    "France 24",
+    "Kyiv Independent",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Moscow Times"
+   ],
+   "all_links": [
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+     "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Polish army says airspace breached by Russian drone",
+     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Finland reports suspected airspace breach by Russian military plane",
+     "url": "https://www.dailysabah.com/world/europe/finland-reports-suspected-airspace-breach-by-russian-military-plane",
+     "region": "mena"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Russian drone violates Polish airspace before crashing, officials say",
+     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Suspected Russian plane near Porvoo",
+     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+     "region": "global"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Polish Army Says Airspace Breached by Russian Drone",
+     "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+     "region": "europe_eurasia"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "Pope Leo XIV Delivers Christmas Message Urging Peace and Highlighting Conflicts",
+   "summary": "In Christmas messages and holiday addresses, Pope Leo XIV prayed for a lasting peace, welcomed holiday ceasefires between Russia and Ukraine, and lamented the suffering of children affected by conflicts in Ukraine, Gaza, and Sudan. The pontiff also warned of the dangers of artificial intelligence and remembered the lonely and homeless.",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "Pope Leo XIV lamented the suffering of children in Ukraine, Gaza, and Sudan during his Christmas message.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+       "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+       "region": "americas"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+       "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The Pope welcomed holiday ceasefires for Ukraine and expressed hope for a permanent end to the war.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+       "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The pontiff urged the 'peace of Christmas' to spread globally during holiday masses and blessings.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Pope Leo XIV urges global peace as Ukraine observes Christmas truce",
+       "url": "https://www.dailysabah.com/world/europe/pope-leo-xiv-urges-global-peace-as-ukraine-observes-christmas-truce",
+       "region": "mena"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+       "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Pope Leo XIV also warned against the dangers of artificial intelligence.",
+     "sources": [
+      {
+       "outlet": "DW",
+       "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+       "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The outlet focuses on the Pope's lamentation of the suffering of children in Ukraine, Gaza, and Sudan.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+       "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The outlet emphasizes the Pope welcoming Christmas ceasefires and urging a permanent end to the war in Ukraine.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+       "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The outlet highlights the Pope urging global peace during an evening Mass as Ukraine observes a Christmas truce.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Pope Leo XIV urges global peace as Ukraine observes Christmas truce",
+       "url": "https://www.dailysabah.com/world/europe/pope-leo-xiv-urges-global-peace-as-ukraine-observes-christmas-truce",
+       "region": "mena"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Outlets focus on varying elements including calls for lasting peace, warnings about artificial intelligence, and prayers for children in conflict zones.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera English",
+       "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+       "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+       "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "NPR World",
+    "Straits Times (World)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+     "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Pope Leo XIV urges global peace as Ukraine observes Christmas truce",
+     "url": "https://www.dailysabah.com/world/europe/pope-leo-xiv-urges-global-peace-as-ukraine-observes-christmas-truce",
+     "region": "mena"
+    },
+    {
+     "outlet": "DW",
+     "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+     "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    }
+   ]
+  },
+  {
+   "headline": "US Lawmakers Pass New AI Chip Export Restrictions",
+   "summary": "US lawmakers have passed legislation to tighten export controls on artificial intelligence semiconductor chips following a scandal involving Nvidia. The measures, which aim to prevent China from accessing vital technology, have drawn criticism and threats of countermeasures from Beijing, as well as warnings from the European Union regarding restrictions on allies. Reports differ regarding whether the Senate or House passed specific bills and whether the legislation requires further congressional action or the president's signature.",
+   "confidence": "medium",
+   "key_facts": [
+    {
+     "fact": "US lawmakers unanimously passed legislation to tighten export controls on AI chips following an Nvidia scandal.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+       "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US lawmakers pass bill tightening AI chip exports to China",
+       "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US House approves chip export controls",
+       "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "China calls new U.S. chip export restrictions ‘egregious’",
+       "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+       "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "The measures aim to prevent China from accessing vital AI chips and increase congressional oversight.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "US: House approves restrictions on chip exports",
+       "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "China criticized the restrictions as egregious and threatened countermeasures or retaliatory measures.",
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US lawmakers pass bill tightening AI chip exports to China",
+       "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US House approves chip export controls",
+       "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "China calls new U.S. chip export restrictions ‘egregious’",
+       "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "China and EU criticise US move to restrict AI chip exports",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The European Union warned against restrictions on US allies.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US lawmakers pass bill tightening AI chip exports to China",
+       "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "China and EU criticise US move to restrict AI chip exports",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "Reports contain contradictory details regarding whether the Senate or House passed the bills, and whether the legislation goes to the House, requires additional votes, or is ready for the president.",
+     "sources": [
+      {
+       "outlet": "MercoPress",
+       "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+       "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "region": "americas"
+      },
+      {
+       "outlet": "Al Jazeera English",
+       "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "DW",
+       "title": "US: House approves restrictions on chip exports",
+       "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "US lawmakers pass bill tightening AI chip exports to China",
+       "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+       "region": "global"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
+       "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "Outlets from the region focus on the legislative steps taken by the US Senate and House, the potential backlash and pressure points with Beijing, and China's characterization of the restrictions as egregious.",
+     "sources": [
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "Straits Times (World)",
+       "title": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
+       "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "China calls new U.S. chip export restrictions ‘egregious’",
+       "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "The Hindu (International)",
+       "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+       "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global"
+   ],
+   "outlets": [
+    "Al Jazeera English",
+    "BBC World",
+    "DW",
+    "France 24",
+    "MercoPress",
+    "South China Morning Post",
+    "Straits Times (World)",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "MercoPress",
+     "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+     "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "region": "americas"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "DW",
+     "title": "US: House approves restrictions on chip exports",
+     "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "US lawmakers pass bill tightening AI chip exports to China",
+     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+     "region": "global"
+    },
+    {
+     "outlet": "Straits Times (World)",
+     "title": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
+     "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "US House approves chip export controls",
+     "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "China calls new U.S. chip export restrictions ‘egregious’",
+     "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+     "region": "asia_pacific"
+    }
+   ]
+  },
+  {
+   "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+   "summary": "A Boko Haram attack on a military patrol in the Lake Chad region killed 56 Chadian soldiers and wounded 145 others, according to the Chadian army [2, 3]. The army stated that more than 200 militants were also killed in the fighting [2]. The incident highlights ongoing transborder and jihadist violence affecting the region [0, 5, 6].",
+   "confidence": "high",
+   "key_facts": [
+    {
+     "fact": "A Boko Haram attack killed 56 Chadian soldiers and wounded 145 others during a military patrol.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+       "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+       "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+       "region": "global"
+      },
+      {
+       "outlet": "Daily Sabah",
+       "title": "Boko Haram kills 56 Chadian soldiers in deadly Lake Chad attack",
+       "url": "https://www.dailysabah.com/world/africa/boko-haram-kills-56-chadian-soldiers-in-deadly-lake-chad-attack",
+       "region": "mena"
+      },
+      {
+       "outlet": "DW",
+       "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+       "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attacks kill 56 in Chad",
+       "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The Chadian army reported that more than 200 Boko Haram militants died in the fighting.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+       "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+       "region": "asia_pacific"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+       "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attacks kill 56 in Chad",
+       "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "fact": "The attack occurred on December 24th in the Lake Chad region.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+       "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "fact": "Chad faces transborder threats and a resurgence of jihadist violence involving Nigeria-based armed groups.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Boko Haram attack kills dozens of Chadian soldiers",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+       "region": "americas"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attacks kill 56 in Chad",
+       "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+       "region": "global"
+      }
+     ]
+    }
+   ],
+   "framing": [
+    {
+     "region": "americas",
+     "region_label": "Americas",
+     "description": "The Americas outlet highlights Chad's general vulnerability to transborder attacks by Nigeria-based armed groups.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Boko Haram attack kills dozens of Chadian soldiers",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+       "region": "americas"
+      }
+     ]
+    },
+    {
+     "region": "asia_pacific",
+     "region_label": "Asia-Pacific",
+     "description": "The Asia-Pacific outlet emphasizes the specific date of the incident and details the death toll for both soldiers and militia members.",
+     "sources": [
+      {
+       "outlet": "The Hindu (International)",
+       "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+       "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+       "region": "asia_pacific"
+      }
+     ]
+    },
+    {
+     "region": "global",
+     "region_label": "Global / multilateral",
+     "description": "Global outlets focus on the immediate casualty figures reported by the army and frame the event within the broader context of regional jihadist violence.",
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+       "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+       "region": "global"
+      },
+      {
+       "outlet": "DW",
+       "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+       "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+       "region": "global"
+      },
+      {
+       "outlet": "BBC World",
+       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+       "region": "global"
+      },
+      {
+       "outlet": "France 24",
+       "title": "Boko Haram attacks kill 56 in Chad",
+       "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+       "region": "global"
+      }
+     ]
+    },
+    {
+     "region": "mena",
+     "region_label": "Middle East & North Africa",
+     "description": "The Middle East and North Africa outlet presents the event as a deadly attack by terrorists on a military patrol, citing the Chadian army.",
+     "sources": [
+      {
+       "outlet": "Daily Sabah",
+       "title": "Boko Haram kills 56 Chadian soldiers in deadly Lake Chad attack",
+       "url": "https://www.dailysabah.com/world/africa/boko-haram-kills-56-chadian-soldiers-in-deadly-lake-chad-attack",
+       "region": "mena"
+      }
+     ]
+    }
+   ],
+   "regions": [
+    "americas",
+    "asia_pacific",
+    "global",
+    "mena"
+   ],
+   "outlets": [
+    "BBC World",
+    "DW",
+    "Daily Sabah",
+    "France 24",
+    "NPR World",
+    "The Hindu (International)"
+   ],
+   "all_links": [
+    {
+     "outlet": "NPR World",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "region": "americas"
+    },
+    {
+     "outlet": "The Hindu (International)",
+     "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+     "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+     "region": "asia_pacific"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+     "region": "global"
+    },
+    {
+     "outlet": "Daily Sabah",
+     "title": "Boko Haram kills 56 Chadian soldiers in deadly Lake Chad attack",
+     "url": "https://www.dailysabah.com/world/africa/boko-haram-kills-56-chadian-soldiers-in-deadly-lake-chad-attack",
+     "region": "mena"
+    },
+    {
+     "outlet": "DW",
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+     "region": "global"
+    },
+    {
+     "outlet": "BBC World",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "region": "global"
+    },
+    {
+     "outlet": "France 24",
+     "title": "Boko Haram attacks kill 56 in Chad",
+     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "region": "global"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "story": 890,
+   "error": "no key fact with a valid citation"
+  }
+ ]
+}
